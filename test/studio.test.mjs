@@ -75,3 +75,27 @@ test('parallel work, cycle protection, blocked handoff',t=>{
  assert.equal(state.tasks.audit.status,'running')
  assert.equal(state.notes[0].text,'collect costs')
 })
+test('all eight gates and cascading invalidation',t=>{
+ const {s,cwd}=fixture(t)
+ const validator=path.resolve('skills/master-game-development/scripts/gate.mjs')
+ s('init','browser puzzle')
+ const phases=['research','design','prototype','slice','production','qa','release','live']
+ for(const task of phases){
+  const proof=task+'.log', report=task+'.json'
+  fs.writeFileSync(path.join(cwd,proof),'fixture')
+  fs.writeFileSync(path.join(cwd,report),JSON.stringify({
+   task,revision:'fixture',target:'test',command:'fixture',regression:'test',review:'synthetic',
+   blockers:[],checks:[{name:'fixture',observed:'ok',expected:'ok',pass:true,proof}],
+   metrics:[{name:'errors',unit:'count',actual:0,max:0}]
+  }))
+  s('start',task)
+  s('check',task,report,proof,'--',process.execPath,validator,task,report)
+  s('pass',task,report)
+ }
+ assert.deepEqual(JSON.parse(s('status')).verified,phases)
+ fs.appendFileSync(path.join(cwd,'design.log'),'change')
+ const status=JSON.parse(s('status'))
+ assert.deepEqual(status.verified,['research'])
+ assert.deepEqual(status.ready,['design'])
+ assert.equal(status.active.length,7)
+})
