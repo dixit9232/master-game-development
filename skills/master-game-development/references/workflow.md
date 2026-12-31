@@ -52,3 +52,17 @@ Write one report per task. Use the schema below with real values from the curren
 ```
 
 After real tests run `S check prototype qa/report.json qa/replay.log -- node <skill-directory>/scripts/gate.mjs prototype qa/report.json` then `S pass prototype qa/report.json qa/replay.log`. Include additional stable input paths before --. Use the same pattern for other gates. Only mark pass after substantive review.
+
+## Specialist assignments
+
+An existing v1 ledger remains readable. Start a ready task with a compact focus if its title is too broad. Start returns the procedures and writes the selection to tasks[ID].assignment. Brief is read-only and uses the stored IDs even if local project detection later changes. For older running tasks without an assignment it computes a recommendation. Note the selected IDs before proceeding. Check current files and versions again on resume. Reopen the affected task when its implementation contracts change.
+
+```sh
+S route "Unity gamepad navigation"
+S add focus qa production "Unity UI gamepad navigation"
+S start focus
+S brief focus
+S note routing "focus | unity-mcp-ui-layout via native editor | bridge unavailable"
+```
+
+Use the actual task report to distinguish assigned, applied, substituted and blocked work. For example, a menu test can list the selected UI skill, the observed focus sequence, platform and build, capture path, missed controls and next fix. Supplying a guide does not constitute a successful test. Preserve the full evidence files when transferring projects.

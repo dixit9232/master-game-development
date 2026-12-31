@@ -1,0 +1,3885 @@
+[
+  {
+    "id": "router",
+    "name": "router",
+    "stage": 1,
+    "category": "Orchestration & Routing",
+    "terms": [
+      "engine detection",
+      "skill routing"
+    ],
+    "bridge": false,
+    "file": "specialists/router/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "game-loop",
+    "name": "game-loop",
+    "stage": 1,
+    "category": "Autonomous Prototyping",
+    "terms": [
+      "prototype",
+      "playable",
+      "core loop"
+    ],
+    "bridge": false,
+    "file": "specialists/game-loop/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "game-docs",
+    "name": "game-docs",
+    "stage": 1,
+    "category": "Game Design Documents",
+    "terms": [
+      "gdd",
+      "tdd",
+      "game design document",
+      "brief"
+    ],
+    "bridge": false,
+    "file": "specialists/game-docs/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "claude-code-game-studios",
+    "name": "Claude-Code-Game-Studios",
+    "stage": 1,
+    "category": "Full Studio Workflow",
+    "terms": [
+      "roadmap",
+      "vertical slice",
+      "production plan"
+    ],
+    "bridge": false,
+    "file": "specialists/claude-code-game-studios/SKILL.md",
+    "guides": 66
+  },
+  {
+    "id": "balance-check",
+    "name": "balance-check",
+    "stage": 1,
+    "category": "Economy & Balance",
+    "terms": [
+      "balance",
+      "tuning",
+      "progression math"
+    ],
+    "bridge": false,
+    "file": "specialists/balance-check/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "game-design-hub",
+    "name": "game-design",
+    "stage": 1,
+    "category": "Core Loop Design",
+    "terms": [
+      "game design",
+      "pitch",
+      "concept"
+    ],
+    "bridge": false,
+    "file": "specialists/game-design-hub/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "platformer",
+    "name": "platformer",
+    "stage": 1,
+    "category": "Genre Blueprint",
+    "terms": [
+      "platformer",
+      "jump",
+      "coyote time"
+    ],
+    "bridge": false,
+    "file": "specialists/platformer/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "roguelike",
+    "name": "roguelike",
+    "stage": 1,
+    "category": "Genre Blueprint",
+    "terms": [
+      "roguelike",
+      "roguelite",
+      "dungeon"
+    ],
+    "bridge": false,
+    "file": "specialists/roguelike/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "game-development-orchestrator",
+    "name": "game-development (orchestrator)",
+    "stage": 1,
+    "category": "Platform Router",
+    "terms": [
+      "platform choice",
+      "engine selection"
+    ],
+    "bridge": false,
+    "file": "specialists/game-development-orchestrator/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "dialogue-systems-gamedev",
+    "name": "dialogue-systems",
+    "stage": 2,
+    "category": "Branching Dialogue",
+    "terms": [
+      "ink",
+      "yarn",
+      "dialogue graph"
+    ],
+    "bridge": false,
+    "file": "specialists/dialogue-systems-gamedev/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "dialogue-systems-ruwwww",
+    "name": "dialogue-systems (ruwwww)",
+    "stage": 2,
+    "category": "Branching Dialogue",
+    "terms": [
+      "dialogue systems",
+      "branching dialogue"
+    ],
+    "bridge": false,
+    "file": "specialists/dialogue-systems-ruwwww/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "visual-novel",
+    "name": "visual-novel",
+    "stage": 2,
+    "category": "Visual Novels & Dating Sims",
+    "terms": [
+      "visual novel",
+      "dating sim"
+    ],
+    "bridge": false,
+    "file": "specialists/visual-novel/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "novel-to-game",
+    "name": "novel-to-game",
+    "stage": 2,
+    "category": "Story Adaptation Pipeline",
+    "terms": [
+      "novel adaptation",
+      "adapt story"
+    ],
+    "bridge": false,
+    "file": "specialists/novel-to-game/SKILL.md",
+    "guides": 5
+  },
+  {
+    "id": "llm-npc-dialogue",
+    "name": "llm-npc-dialogue",
+    "stage": 2,
+    "category": "Dynamic AI NPCs",
+    "terms": [
+      "llm npc",
+      "npc memory"
+    ],
+    "bridge": false,
+    "file": "specialists/llm-npc-dialogue/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "npc-dialogue-writer-skill",
+    "name": "npc-dialogue-writer-skill",
+    "stage": 2,
+    "category": "Dialogue Writing",
+    "terms": [
+      "npc dialogue",
+      "barks"
+    ],
+    "bridge": false,
+    "file": "specialists/npc-dialogue-writer-skill/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "game-engine-architecture",
+    "name": "game-engine-architecture",
+    "stage": 3,
+    "category": "Engine Architecture",
+    "terms": [
+      "architecture",
+      "game engine",
+      "subsystems"
+    ],
+    "bridge": false,
+    "file": "specialists/game-engine-architecture/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "unity-ecs-patterns",
+    "name": "unity-ecs-patterns",
+    "stage": 3,
+    "category": "ECS / Data-Oriented Design",
+    "terms": [
+      "unity ecs",
+      "burst",
+      "jobs"
+    ],
+    "bridge": false,
+    "file": "specialists/unity-ecs-patterns/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "ecs-dots",
+    "name": "ecs-dots",
+    "stage": 3,
+    "category": "ECS / Data-Oriented Design",
+    "terms": [
+      "dots",
+      "entity command buffer"
+    ],
+    "bridge": false,
+    "file": "specialists/ecs-dots/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "unreal-engine-cpp-pro",
+    "name": "unreal-engine-cpp-pro",
+    "stage": 3,
+    "category": "UE5 C++ Architecture",
+    "terms": [
+      "unreal c++",
+      "uobject",
+      "garbage collection"
+    ],
+    "bridge": false,
+    "file": "specialists/unreal-engine-cpp-pro/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "unity-agent-plugin",
+    "name": "unity-agent-plugin (using-unity suite)",
+    "stage": 4,
+    "category": "Unity (Official)",
+    "terms": [
+      "unity editor",
+      "unity 6",
+      "unity project"
+    ],
+    "bridge": false,
+    "file": "specialists/unity-agent-plugin/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "unity-pipeline",
+    "name": "unity-pipeline",
+    "stage": 4,
+    "category": "Unity (Official CLI)",
+    "terms": [
+      "unity pipeline",
+      "unity cli"
+    ],
+    "bridge": false,
+    "file": "specialists/unity-pipeline/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "unity-agent-mcp",
+    "name": "unity-agent-mcp",
+    "stage": 4,
+    "category": "Unity (MCP Strategy)",
+    "terms": [
+      "unity agent mcp",
+      "unity bridge"
+    ],
+    "bridge": true,
+    "file": "specialists/unity-agent-mcp/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "unity-mcp-coplay",
+    "name": "unity-mcp & unity-mcp-orchestrator",
+    "stage": 4,
+    "category": "Unity (MCP Bridge)",
+    "terms": [
+      "coplay",
+      "unity mcp"
+    ],
+    "bridge": true,
+    "file": "specialists/unity-mcp-coplay/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "unity-animation",
+    "name": "unity-animation",
+    "stage": 4,
+    "category": "Unity",
+    "terms": [
+      "animator",
+      "unity animation",
+      "blend tree"
+    ],
+    "bridge": false,
+    "file": "specialists/unity-animation/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "unreal-mcp",
+    "name": "unreal-mcp",
+    "stage": 4,
+    "category": "Unreal Engine (Official)",
+    "terms": [
+      "unreal mcp",
+      "unreal editor"
+    ],
+    "bridge": true,
+    "file": "specialists/unreal-mcp/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "unreal-skill",
+    "name": "unreal-skill",
+    "stage": 4,
+    "category": "Unreal Engine (Official)",
+    "terms": [
+      "unreal skill",
+      "ue toolset"
+    ],
+    "bridge": true,
+    "file": "specialists/unreal-skill/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "unreal-engine-skills",
+    "name": "unreal-engine-skills (27–31 UE 5.8 C++ skills)",
+    "stage": 4,
+    "category": "Unreal Engine 5.8",
+    "terms": [
+      "unreal",
+      "ue5",
+      "uproject"
+    ],
+    "bridge": false,
+    "file": "specialists/unreal-engine-skills/SKILL.md",
+    "guides": 31
+  },
+  {
+    "id": "cli-anything-unrealinsights",
+    "name": "cli-anything-unrealinsights",
+    "stage": 4,
+    "category": "Unreal Engine Profiling",
+    "terms": [
+      "unreal insights",
+      "utrace"
+    ],
+    "bridge": false,
+    "file": "specialists/cli-anything-unrealinsights/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "godotprompter",
+    "name": "GodotPrompter (59 skills, 9 agents)",
+    "stage": 4,
+    "category": "Godot 4.3–4.8",
+    "terms": [
+      "godot",
+      "gdscript",
+      "godot 4"
+    ],
+    "bridge": false,
+    "file": "specialists/godotprompter/SKILL.md",
+    "guides": 60
+  },
+  {
+    "id": "game-dev-agentic-skills",
+    "name": "Game-Dev-Agentic-Skills (Godot 4.7+ & Bevy 0.20+)",
+    "stage": 4,
+    "category": "Godot & Bevy (Rust)",
+    "terms": [
+      "bevy",
+      "godot architecture"
+    ],
+    "bridge": false,
+    "file": "specialists/game-dev-agentic-skills/SKILL.md",
+    "guides": 184
+  },
+  {
+    "id": "godot-gdscript-patterns",
+    "name": "godot-gdscript-patterns",
+    "stage": 4,
+    "category": "Godot 4",
+    "terms": [
+      "gdscript",
+      "signals",
+      "godot patterns"
+    ],
+    "bridge": false,
+    "file": "specialists/godot-gdscript-patterns/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "godot-animation",
+    "name": "godot-animation",
+    "stage": 4,
+    "category": "Godot 4",
+    "terms": [
+      "animationtree",
+      "animationplayer",
+      "godot animation"
+    ],
+    "bridge": false,
+    "file": "specialists/godot-animation/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "cli-anything-godot",
+    "name": "cli-anything-godot",
+    "stage": 4,
+    "category": "Godot CLI",
+    "terms": [
+      "godot cli",
+      "godot export"
+    ],
+    "bridge": false,
+    "file": "specialists/cli-anything-godot/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "mcp-godot-script-integration",
+    "name": "Godot Script Integration (MCP)",
+    "stage": 4,
+    "category": "Godot MCP",
+    "terms": [
+      "godot script integration",
+      "script reload"
+    ],
+    "bridge": true,
+    "file": "specialists/mcp-godot-script-integration/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "phaser-official",
+    "name": "phaserjs/phaser Official Skills (8 skills)",
+    "stage": 4,
+    "category": "Phaser 4 (Web/HTML5)",
+    "terms": [
+      "phaser",
+      "phaser 4"
+    ],
+    "bridge": false,
+    "file": "specialists/phaser-official/SKILL.md",
+    "guides": 33
+  },
+  {
+    "id": "phaser-design-patterns",
+    "name": "phaser-design-patterns",
+    "stage": 4,
+    "category": "Phaser 3 (Web/HTML5)",
+    "terms": [
+      "phaser 3",
+      "phaser scenes"
+    ],
+    "bridge": false,
+    "file": "specialists/phaser-design-patterns/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "threejs-skills",
+    "name": "threejs-animation (cloudai-x/threejs-skills)",
+    "stage": 4,
+    "category": "Three.js / WebGPU",
+    "terms": [
+      "threejs animation",
+      "animationmixer"
+    ],
+    "bridge": false,
+    "file": "specialists/threejs-skills/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "threejs-game-skills",
+    "name": "threejs-gameplay-systems & threejs-aaa-graphics-builder",
+    "stage": 4,
+    "category": "Three.js Games",
+    "terms": [
+      "threejs",
+      "three.js",
+      "three js"
+    ],
+    "bridge": false,
+    "file": "specialists/threejs-game-skills/SKILL.md",
+    "guides": 2
+  },
+  {
+    "id": "pixijs-skills",
+    "name": "pixijs & pixijs-3d",
+    "stage": 4,
+    "category": "PixiJS v8 (Official)",
+    "terms": [
+      "pixijs",
+      "pixi.js",
+      "pixi"
+    ],
+    "bridge": false,
+    "file": "specialists/pixijs-skills/SKILL.md",
+    "guides": 3
+  },
+  {
+    "id": "playcanvas-skills",
+    "name": "playcanvas/skills",
+    "stage": 4,
+    "category": "PlayCanvas (Official)",
+    "terms": [
+      "playcanvas"
+    ],
+    "bridge": false,
+    "file": "specialists/playcanvas-skills/SKILL.md",
+    "guides": 16
+  },
+  {
+    "id": "game-engine-copilot",
+    "name": "game-engine (awesome-copilot)",
+    "stage": 4,
+    "category": "HTML5 / Canvas / WebGL",
+    "terms": [
+      "canvas",
+      "html5",
+      "browser game",
+      "webgl"
+    ],
+    "bridge": false,
+    "file": "specialists/game-engine-copilot/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "roblox-luau",
+    "name": "roblox-luau",
+    "stage": 4,
+    "category": "Roblox (Luau)",
+    "terms": [
+      "roblox",
+      "luau"
+    ],
+    "bridge": true,
+    "file": "specialists/roblox-luau/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "luau-best-practices",
+    "name": "luau-best-practices",
+    "stage": 4,
+    "category": "Roblox (Luau)",
+    "terms": [
+      "luau types",
+      "luau lint"
+    ],
+    "bridge": false,
+    "file": "specialists/luau-best-practices/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "ebitengineer",
+    "name": "ebitengineer",
+    "stage": 4,
+    "category": "Ebitengine (Go)",
+    "terms": [
+      "ebitengine",
+      "ebiten"
+    ],
+    "bridge": false,
+    "file": "specialists/ebitengineer/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "msw-scripting",
+    "name": "msw-scripting (Official 6-skill suite)",
+    "stage": 4,
+    "category": "MapleStory Worlds (.mlua)",
+    "terms": [
+      "maplestory worlds",
+      "mlua"
+    ],
+    "bridge": true,
+    "file": "specialists/msw-scripting/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "spritekit-tabletopkit",
+    "name": "spritekit & tabletopkit",
+    "stage": 4,
+    "category": "Apple iOS / visionOS",
+    "terms": [
+      "spritekit",
+      "tabletopkit"
+    ],
+    "bridge": false,
+    "file": "specialists/spritekit-tabletopkit/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "pixel-art-studio",
+    "name": "pixel-art-studio",
+    "stage": 5,
+    "category": "Pixel Art (Local)",
+    "terms": [
+      "pixel art",
+      "pixel grid"
+    ],
+    "bridge": false,
+    "file": "specialists/pixel-art-studio/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "pixel-art-summer",
+    "name": "pixel-art (SummerEngine)",
+    "stage": 5,
+    "category": "Pixel Art Consistency",
+    "terms": [
+      "pixel palette",
+      "pixel consistency"
+    ],
+    "bridge": false,
+    "file": "specialists/pixel-art-summer/SKILL.md",
+    "guides": 2
+  },
+  {
+    "id": "pixel-art-antigravity",
+    "name": "pixel-art (skills-for-antigravity)",
+    "stage": 5,
+    "category": "Retro Pixel Craft",
+    "terms": [
+      "pixel critique",
+      "retro art"
+    ],
+    "bridge": false,
+    "file": "specialists/pixel-art-antigravity/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "agent-sprite-forge",
+    "name": "agent-sprite-forge",
+    "stage": 5,
+    "category": "2D Asset & Map Pipeline",
+    "terms": [
+      "sprite forge",
+      "spritesheet",
+      "tilemap"
+    ],
+    "bridge": false,
+    "file": "specialists/agent-sprite-forge/SKILL.md",
+    "guides": 5
+  },
+  {
+    "id": "krita-mcp",
+    "name": "krita-mcp",
+    "stage": 5,
+    "category": "2D Painting (Krita)",
+    "terms": [
+      "krita"
+    ],
+    "bridge": true,
+    "file": "specialists/krita-mcp/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "create-game-assets",
+    "name": "create-game-assets",
+    "stage": 5,
+    "category": "Asset Production & Licensing",
+    "terms": [
+      "game assets",
+      "art direction",
+      "asset inventory"
+    ],
+    "bridge": false,
+    "file": "specialists/create-game-assets/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "blender-agent-studio",
+    "name": "blender-agent-studio",
+    "stage": 5,
+    "category": "3D Modeling (Blender)",
+    "terms": [
+      "blender",
+      "blender studio"
+    ],
+    "bridge": true,
+    "file": "specialists/blender-agent-studio/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "blender-assembly",
+    "name": "blender-assembly",
+    "stage": 5,
+    "category": "3D Precision (Blender MCP)",
+    "terms": [
+      "blender assembly",
+      "mesh alignment"
+    ],
+    "bridge": true,
+    "file": "specialists/blender-assembly/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "pixelfx",
+    "name": "pixelfx",
+    "stage": 6,
+    "category": "Code-Driven Pixel VFX",
+    "terms": [
+      "pixel vfx",
+      "pixelfx"
+    ],
+    "bridge": false,
+    "file": "specialists/pixelfx/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "live2d-automation",
+    "name": "live2d-automation",
+    "stage": 6,
+    "category": "2D Rigging (Live2D)",
+    "terms": [
+      "live2d"
+    ],
+    "bridge": true,
+    "file": "specialists/live2d-automation/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "rive-official",
+    "name": "rive",
+    "stage": 6,
+    "category": "Interactive Vector Animation",
+    "terms": [
+      "rive"
+    ],
+    "bridge": false,
+    "file": "specialists/rive-official/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "mixamo-mcp",
+    "name": "mixamo-mcp",
+    "stage": 6,
+    "category": "3D Auto-Rigging (Mixamo)",
+    "terms": [
+      "mixamo"
+    ],
+    "bridge": true,
+    "file": "specialists/mixamo-mcp/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "game-ui-ux",
+    "name": "game-ui-ux",
+    "stage": 7,
+    "category": "Game HUD & Menus",
+    "terms": [
+      "hud",
+      "menu",
+      "gamepad",
+      "game ui"
+    ],
+    "bridge": false,
+    "file": "specialists/game-ui-ux/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "accessibility-engineering",
+    "name": "accessibility-engineering",
+    "stage": 7,
+    "category": "Accessibility (WCAG 2.2)",
+    "terms": [
+      "wcag",
+      "screen reader",
+      "accessibility"
+    ],
+    "bridge": false,
+    "file": "specialists/accessibility-engineering/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "designsystems-one",
+    "name": "DesignSystems.one AI-ready Skills (10 skills)",
+    "stage": 7,
+    "category": "Design Tokens & Systems",
+    "terms": [
+      "design tokens",
+      "design system",
+      "figma"
+    ],
+    "bridge": false,
+    "file": "specialists/designsystems-one/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "gsap-core",
+    "name": "gsap-core (+ 6 sibling GSAP skills)",
+    "stage": 7,
+    "category": "UI Motion (Official)",
+    "terms": [
+      "gsap",
+      "ui motion"
+    ],
+    "bridge": false,
+    "file": "specialists/gsap-core/SKILL.md",
+    "guides": 8
+  },
+  {
+    "id": "fmod-studio-mcp",
+    "name": "fmod-studio-mcp",
+    "stage": 8,
+    "category": "Audio Middleware (FMOD)",
+    "terms": [
+      "fmod"
+    ],
+    "bridge": true,
+    "file": "specialists/fmod-studio-mcp/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "wwise-mcp",
+    "name": "Wwise-MCP",
+    "stage": 8,
+    "category": "Audio Middleware (Wwise)",
+    "terms": [
+      "wwise"
+    ],
+    "bridge": true,
+    "file": "specialists/wwise-mcp/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "audio-design",
+    "name": "audio-design",
+    "stage": 8,
+    "category": "Audio Architecture",
+    "terms": [
+      "sound design",
+      "audio",
+      "mixing"
+    ],
+    "bridge": false,
+    "file": "specialists/audio-design/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "game-audio-director",
+    "name": "game-audio-director",
+    "stage": 8,
+    "category": "Audio Direction",
+    "terms": [
+      "sound bible",
+      "audio direction"
+    ],
+    "bridge": false,
+    "file": "specialists/game-audio-director/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "web-audio-synth-transport",
+    "name": "web-audio-synth-transport",
+    "stage": 8,
+    "category": "Web Audio / Tone.js",
+    "terms": [
+      "web audio",
+      "audiocontext",
+      "transport"
+    ],
+    "bridge": false,
+    "file": "specialists/web-audio-synth-transport/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "procedural-composer",
+    "name": "procedural-composer",
+    "stage": 8,
+    "category": "Procedural Chiptune",
+    "terms": [
+      "chiptune",
+      "procedural music"
+    ],
+    "bridge": false,
+    "file": "specialists/procedural-composer/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "strudel",
+    "name": "strudel",
+    "stage": 8,
+    "category": "Live-Coded Music",
+    "terms": [
+      "strudel"
+    ],
+    "bridge": false,
+    "file": "specialists/strudel/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "sonic-pi-mcp",
+    "name": "sonic-pi-mcp & mcp-sonic-pi",
+    "stage": 8,
+    "category": "Live-Coded Music (Sonic Pi)",
+    "terms": [
+      "sonic pi"
+    ],
+    "bridge": true,
+    "file": "specialists/sonic-pi-mcp/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "game-ai",
+    "name": "game-ai",
+    "stage": 9,
+    "category": "Game AI & Pathfinding",
+    "terms": [
+      "game ai",
+      "npc behavior",
+      "pathfinding",
+      "enemy ai"
+    ],
+    "bridge": false,
+    "file": "specialists/game-ai/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "ai-behavior-trees-utility-ai",
+    "name": "ai-behavior-trees-utility-ai",
+    "stage": 9,
+    "category": "Behavior Trees & Utility AI",
+    "terms": [
+      "behavior tree",
+      "utility ai",
+      "goap"
+    ],
+    "bridge": false,
+    "file": "specialists/ai-behavior-trees-utility-ai/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "unreal-behavior-trees",
+    "name": "unreal-behavior-trees",
+    "stage": 9,
+    "category": "Unreal Engine AI",
+    "terms": [
+      "unreal behavior tree",
+      "blackboard"
+    ],
+    "bridge": false,
+    "file": "specialists/unreal-behavior-trees/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "physics-engine",
+    "name": "physics-engine",
+    "stage": 9,
+    "category": "Physics Solvers",
+    "terms": [
+      "physics engine",
+      "collision",
+      "rigid body"
+    ],
+    "bridge": false,
+    "file": "specialists/physics-engine/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "unity-physics",
+    "name": "unity-physics",
+    "stage": 9,
+    "category": "Unity Physics",
+    "terms": [
+      "unity physics",
+      "rigidbody",
+      "physics2d"
+    ],
+    "bridge": false,
+    "file": "specialists/unity-physics/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "shader-programming",
+    "name": "shader-programming",
+    "stage": 9,
+    "category": "GLSL / HLSL Shaders",
+    "terms": [
+      "shader",
+      "glsl",
+      "hlsl"
+    ],
+    "bridge": false,
+    "file": "specialists/shader-programming/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "shader-art-coding",
+    "name": "shader-skills (shader-art-coding v3.0.0)",
+    "stage": 9,
+    "category": "Procedural GLSL / WebGL2",
+    "terms": [
+      "shader art",
+      "procedural shader"
+    ],
+    "bridge": false,
+    "file": "specialists/shader-art-coding/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "shader-graph-best-practices",
+    "name": "shader-graph-best-practices",
+    "stage": 9,
+    "category": "Unity Shader Graph",
+    "terms": [
+      "shader graph",
+      "shader variants"
+    ],
+    "bridge": false,
+    "file": "specialists/shader-graph-best-practices/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "shader-graph-kinglet",
+    "name": "shader-graph (kinglet-unity)",
+    "stage": 9,
+    "category": "Unity URP/HDRP Shaders",
+    "terms": [
+      "urp shader",
+      "hdrp shader"
+    ],
+    "bridge": false,
+    "file": "specialists/shader-graph-kinglet/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "migrate-birp-to-urp",
+    "name": "migrate-birp-to-urp",
+    "stage": 9,
+    "category": "Render Pipeline Migration",
+    "terms": [
+      "birp",
+      "urp migration"
+    ],
+    "bridge": false,
+    "file": "specialists/migrate-birp-to-urp/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "procedural-gen",
+    "name": "procedural-gen",
+    "stage": 9,
+    "category": "Procedural Generation",
+    "terms": [
+      "procedural generation",
+      "procedural terrain",
+      "seed"
+    ],
+    "bridge": false,
+    "file": "specialists/procedural-gen/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "procedural-generation-amey",
+    "name": "procedural-generation (Amey-Thakur)",
+    "stage": 9,
+    "category": "Procedural Worlds",
+    "terms": [
+      "world generation",
+      "procedural world"
+    ],
+    "bridge": false,
+    "file": "specialists/procedural-generation-amey/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "game-visuals",
+    "name": "game-visuals",
+    "stage": 9,
+    "category": "Lighting & VFX",
+    "terms": [
+      "lighting",
+      "vfx",
+      "visual polish"
+    ],
+    "bridge": false,
+    "file": "specialists/game-visuals/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "colyseus-skill",
+    "name": "colyseus (colyseus/skill)",
+    "stage": 10,
+    "category": "Node.js Multiplayer (Official)",
+    "terms": [
+      "colyseus"
+    ],
+    "bridge": false,
+    "file": "specialists/colyseus-skill/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "edgegap-matchmaking",
+    "name": "edgegap-matchmaking",
+    "stage": 10,
+    "category": "Matchmaking Architecture",
+    "terms": [
+      "edgegap",
+      "matchmaking",
+      "backfill"
+    ],
+    "bridge": false,
+    "file": "specialists/edgegap-matchmaking/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "godot-multiplayer",
+    "name": "godot-multiplayer",
+    "stage": 10,
+    "category": "Godot 4 Networking",
+    "terms": [
+      "godot multiplayer",
+      "enetwork",
+      "enet"
+    ],
+    "bridge": false,
+    "file": "specialists/godot-multiplayer/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "godot-multiplayer-networking",
+    "name": "godot-multiplayer-networking",
+    "stage": 10,
+    "category": "Godot Hardened Netcode",
+    "terms": [
+      "godot networking",
+      "godot rpc"
+    ],
+    "bridge": false,
+    "file": "specialists/godot-multiplayer-networking/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "roblox-networking-datastores",
+    "name": "roblox-networking & roblox-datastores",
+    "stage": 10,
+    "category": "Roblox Remotes & Persistence",
+    "terms": [
+      "roblox datastore",
+      "roblox networking",
+      "remoteevent"
+    ],
+    "bridge": false,
+    "file": "specialists/roblox-networking-datastores/SKILL.md",
+    "guides": 2
+  },
+  {
+    "id": "multiplayer-netcode",
+    "name": "multiplayer-netcode",
+    "stage": 10,
+    "category": "Core Netcode Theory",
+    "terms": [
+      "multiplayer",
+      "netcode",
+      "co op",
+      "networking",
+      "rollback"
+    ],
+    "bridge": false,
+    "file": "specialists/multiplayer-netcode/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "unity-multiplayer-networking",
+    "name": "unity-multiplayer-networking",
+    "stage": 10,
+    "category": "Unity Netcode",
+    "terms": [
+      "unity multiplayer",
+      "netcode for gameobjects",
+      "photon",
+      "fishnet"
+    ],
+    "bridge": false,
+    "file": "specialists/unity-multiplayer-networking/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "performance-optimization",
+    "name": "performance-optimization",
+    "stage": 11,
+    "category": "Cross-Engine Profiling",
+    "terms": [
+      "fps drop",
+      "frame time",
+      "optimization",
+      "performance"
+    ],
+    "bridge": false,
+    "file": "specialists/performance-optimization/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "unity-build-size",
+    "name": "unity-build-size",
+    "stage": 11,
+    "category": "Unity Optimization",
+    "terms": [
+      "unity build size",
+      "asset stripping"
+    ],
+    "bridge": false,
+    "file": "specialists/unity-build-size/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "web-game-playtest",
+    "name": "web-game-playtest",
+    "stage": 11,
+    "category": "Automated Playtesting",
+    "terms": [
+      "web playtest",
+      "browser test",
+      "web game"
+    ],
+    "bridge": false,
+    "file": "specialists/web-game-playtest/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "godot-gdscript-headless-testing",
+    "name": "godot-gdscript-headless-testing",
+    "stage": 11,
+    "category": "Godot Automated QA",
+    "terms": [
+      "godot testing",
+      "headless godot",
+      "gdunit"
+    ],
+    "bridge": false,
+    "file": "specialists/godot-gdscript-headless-testing/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "game-qa-playable",
+    "name": "game-qa (PlayableIntelligence/game-creator)",
+    "stage": 11,
+    "category": "5-Phase Browser Game QA",
+    "terms": [
+      "browser qa",
+      "game qa"
+    ],
+    "bridge": false,
+    "file": "specialists/game-qa-playable/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "unity-test-framework",
+    "name": "unity-test-framework",
+    "stage": 11,
+    "category": "Unity Automated QA",
+    "terms": [
+      "unity test",
+      "editmode",
+      "playmode"
+    ],
+    "bridge": false,
+    "file": "specialists/unity-test-framework/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "playwright-game-testing",
+    "name": "playwright-game-testing",
+    "stage": 11,
+    "category": "Playwright Game QA",
+    "terms": [
+      "playwright"
+    ],
+    "bridge": false,
+    "file": "specialists/playwright-game-testing/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "skill-sentry-visual-qa",
+    "name": "skill-sentry-visual-qa",
+    "stage": 11,
+    "category": "Visual Regression QA (Official)",
+    "terms": [
+      "visual qa",
+      "screenshot diff"
+    ],
+    "bridge": false,
+    "file": "specialists/skill-sentry-visual-qa/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "trailofbits-skills",
+    "name": "trailofbits/skills (Security Audit Suite)",
+    "stage": 11,
+    "category": "Security & Auditing (Official)",
+    "terms": [
+      "defensive review",
+      "dependency review"
+    ],
+    "bridge": false,
+    "file": "specialists/trailofbits-skills/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "awesome-game-security",
+    "name": "awesome-game-security (9 security skills)",
+    "stage": 11,
+    "category": "Game Security & Anti-Cheat Research",
+    "terms": [
+      "game security",
+      "threat model",
+      "anti cheat"
+    ],
+    "bridge": false,
+    "file": "specialists/awesome-game-security/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "anti-cheat-kernel-analysis",
+    "name": "anti-cheat-kernel-analysis",
+    "stage": 11,
+    "category": "Kernel Anti-Cheat Analysis",
+    "terms": [
+      "kernel anti cheat",
+      "driver compatibility"
+    ],
+    "bridge": false,
+    "file": "specialists/anti-cheat-kernel-analysis/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "smart-contracts-auditor",
+    "name": "smart-contracts-auditor-skill",
+    "stage": 11,
+    "category": "Web3 Game Security",
+    "terms": [
+      "web3",
+      "smart contract"
+    ],
+    "bridge": false,
+    "file": "specialists/smart-contracts-auditor/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "steam-publish",
+    "name": "steam-publish",
+    "stage": 12,
+    "category": "Steam Publishing",
+    "terms": [
+      "steam publish",
+      "steam depot",
+      "steam release"
+    ],
+    "bridge": false,
+    "file": "specialists/steam-publish/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "itch-publish-pipelines",
+    "name": "itch-publish, godot-export, unity-build-pipeline & unreal-packaging",
+    "stage": 12,
+    "category": "CI/CD & Indie Publishing",
+    "terms": [
+      "itch.io",
+      "itch publish",
+      "packaging",
+      "export build"
+    ],
+    "bridge": false,
+    "file": "specialists/itch-publish-pipelines/SKILL.md",
+    "guides": 4
+  },
+  {
+    "id": "game-deploy-playdotfun",
+    "name": "game-deploy & playdotfun",
+    "stage": 12,
+    "category": "Web Deployment & Monetization",
+    "terms": [
+      "playdotfun",
+      "web deploy"
+    ],
+    "bridge": false,
+    "file": "specialists/game-deploy-playdotfun/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "google-play-quegenx",
+    "name": "google-play",
+    "stage": 12,
+    "category": "Google Play Deployment",
+    "terms": [
+      "google play",
+      "android release"
+    ],
+    "bridge": false,
+    "file": "specialists/google-play-quegenx/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "revenuecat-play-billing",
+    "name": "RevenueCat/play-billing-skills (45 skills)",
+    "stage": 12,
+    "category": "Android IAP & Billing (Official)",
+    "terms": [
+      "revenuecat",
+      "billing",
+      "purchases",
+      "subscription"
+    ],
+    "bridge": false,
+    "file": "specialists/revenuecat-play-billing/SKILL.md",
+    "guides": 45
+  },
+  {
+    "id": "indie-game-marketing-skills",
+    "name": "indie-game-marketing-skills (5 Steam GTM skills)",
+    "stage": 12,
+    "category": "Steam Marketing & Trailers",
+    "terms": [
+      "steam marketing",
+      "market research",
+      "competitors",
+      "trailer"
+    ],
+    "bridge": false,
+    "file": "specialists/indie-game-marketing-skills/SKILL.md",
+    "guides": 5
+  },
+  {
+    "id": "launch-checklist",
+    "name": "launch-checklist & release-checklist",
+    "stage": 12,
+    "category": "Release Gates",
+    "terms": [
+      "launch checklist",
+      "release checklist",
+      "ship"
+    ],
+    "bridge": false,
+    "file": "specialists/launch-checklist/SKILL.md",
+    "guides": 2
+  },
+  {
+    "id": "app-store-optimization",
+    "name": "app-store-optimization",
+    "stage": 12,
+    "category": "Mobile ASO",
+    "terms": [
+      "aso",
+      "app store optimization"
+    ],
+    "bridge": false,
+    "file": "specialists/app-store-optimization/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "app-store-listing",
+    "name": "app-store-listing",
+    "stage": 12,
+    "category": "Store Listing Copy",
+    "terms": [
+      "app store listing",
+      "store description"
+    ],
+    "bridge": false,
+    "file": "specialists/app-store-listing/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "jolt-physics-jeo",
+    "name": "jolt-physics (jeo-skills)",
+    "stage": 9,
+    "category": "AAA Physics (Jolt)",
+    "terms": [
+      "jolt physics",
+      "jolt"
+    ],
+    "bridge": false,
+    "file": "specialists/jolt-physics-jeo/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "upbge-jolt",
+    "name": "upbge-jolt",
+    "stage": 9,
+    "category": "AAA Physics (Jolt / UPBGE)",
+    "terms": [
+      "upbge"
+    ],
+    "bridge": false,
+    "file": "specialists/upbge-jolt/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "godot-physics-3d-jolt",
+    "name": "godot-physics-3d (Jolt / Ragdoll / Vehicle)",
+    "stage": 9,
+    "category": "AAA Physics (Godot 3D / Jolt)",
+    "terms": [
+      "godot joints",
+      "godot vehicle",
+      "physics 3d"
+    ],
+    "bridge": false,
+    "file": "specialists/godot-physics-3d-jolt/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "godot-physics-jolt",
+    "name": "godot-physics (with Jolt integration)",
+    "stage": 9,
+    "category": "Godot Physics / Jolt",
+    "terms": [
+      "godot physics",
+      "godot jolt"
+    ],
+    "bridge": false,
+    "file": "specialists/godot-physics-jolt/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "rapier-physics",
+    "name": "rapier (dimforge/rapier operator)",
+    "stage": 9,
+    "category": "AAA Physics (Rapier / Rust)",
+    "terms": [
+      "rapier"
+    ],
+    "bridge": false,
+    "file": "specialists/rapier-physics/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "bevy-physics-3d",
+    "name": "bevy-physics-3d",
+    "stage": 9,
+    "category": "ECS 3D Physics (Bevy)",
+    "terms": [
+      "bevy physics",
+      "avian"
+    ],
+    "bridge": false,
+    "file": "specialists/bevy-physics-3d/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "physics-tuning",
+    "name": "physics-tuning",
+    "stage": 9,
+    "category": "Simulation Stability",
+    "terms": [
+      "physics tuning",
+      "jitter",
+      "tunneling"
+    ],
+    "bridge": false,
+    "file": "specialists/physics-tuning/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "gg-engine-physics-adapter",
+    "name": "gg-engine-physics-adapter (Jolt/Box2D/Bullet/Rapier)",
+    "stage": 9,
+    "category": "Multi-Backend Physics (WASM)",
+    "terms": [
+      "gg engine",
+      "physics adapter"
+    ],
+    "bridge": false,
+    "file": "specialists/gg-engine-physics-adapter/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "libgdx-box2d",
+    "name": "libgdx-box2d",
+    "stage": 9,
+    "category": "2D Physics (Box2D)",
+    "terms": [
+      "libgdx",
+      "box2d"
+    ],
+    "bridge": false,
+    "file": "specialists/libgdx-box2d/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "ragdoll-physics",
+    "name": "ragdoll-physics",
+    "stage": 9,
+    "category": "Ragdoll Simulation",
+    "terms": [
+      "ragdoll"
+    ],
+    "bridge": false,
+    "file": "specialists/ragdoll-physics/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "physics-rendering-expert",
+    "name": "physics-rendering-expert",
+    "stage": 9,
+    "category": "GPU Compute Physics & Optics",
+    "terms": [
+      "gpu physics",
+      "compute solver"
+    ],
+    "bridge": false,
+    "file": "specialists/physics-rendering-expert/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "physika-baking",
+    "name": "physika",
+    "stage": 9,
+    "category": "Destruction, Cloth & Fluid Baking",
+    "terms": [
+      "physika",
+      "physics baking"
+    ],
+    "bridge": false,
+    "file": "specialists/physika-baking/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "slang-shader-engineer",
+    "name": "slang-shader-engineer",
+    "stage": 9,
+    "category": "AAA Shaders (Slang / DX12 / Vulkan / Metal)",
+    "terms": [
+      "slang",
+      "shader translation"
+    ],
+    "bridge": false,
+    "file": "specialists/slang-shader-engineer/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "renderdoc-gpu-debug",
+    "name": "renderdoc-gpu-debug (renderdoc-skill)",
+    "stage": 11,
+    "category": "GPU Frame Debugger (RenderDoc)",
+    "terms": [
+      "renderdoc",
+      "gpu capture"
+    ],
+    "bridge": true,
+    "file": "specialists/renderdoc-gpu-debug/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "cli-anything-renderdoc",
+    "name": "cli-anything-renderdoc",
+    "stage": 11,
+    "category": "Headless GPU Debugger (RenderDoc)",
+    "terms": [
+      "renderdoc cli",
+      "rdc"
+    ],
+    "bridge": false,
+    "file": "specialists/cli-anything-renderdoc/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "nsight-graphics-analyzer",
+    "name": "nsight-graphics-analyzer",
+    "stage": 11,
+    "category": "GPU Profiler (NVIDIA Nsight)",
+    "terms": [
+      "nsight"
+    ],
+    "bridge": false,
+    "file": "specialists/nsight-graphics-analyzer/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "metal-gpu-debug",
+    "name": "metal-gpu-debug (metal-ai-skill)",
+    "stage": 11,
+    "category": "GPU Debugger (Apple Metal / MoltenVK)",
+    "terms": [
+      "metal capture",
+      "moltenvk"
+    ],
+    "bridge": true,
+    "file": "specialists/metal-gpu-debug/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "metal-shader-expert",
+    "name": "metal-shader-expert",
+    "stage": 9,
+    "category": "Apple Metal Shaders (MSL)",
+    "terms": [
+      "msl",
+      "metal shader"
+    ],
+    "bridge": false,
+    "file": "specialists/metal-shader-expert/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "gpu-info-skill",
+    "name": "gpu-info (DX12 & Vulkan Caps)",
+    "stage": 11,
+    "category": "GPU Capability Inspection",
+    "terms": [
+      "gpu capabilities",
+      "dx12",
+      "vulkan caps"
+    ],
+    "bridge": false,
+    "file": "specialists/gpu-info-skill/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "vulkan-compute",
+    "name": "vulkan-compute",
+    "stage": 9,
+    "category": "Vulkan Compute & SPIR-V",
+    "terms": [
+      "vulkan compute",
+      "spir v"
+    ],
+    "bridge": false,
+    "file": "specialists/vulkan-compute/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "vulkan-pipeline",
+    "name": "vulkan",
+    "stage": 9,
+    "category": "Vulkan Graphics Pipeline",
+    "terms": [
+      "vulkan pipeline",
+      "vulkan"
+    ],
+    "bridge": false,
+    "file": "specialists/vulkan-pipeline/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "webgpu-wgsl",
+    "name": "webgpu (Raw WebGPU & WGSL)",
+    "stage": 9,
+    "category": "WebGPU / WGSL",
+    "terms": [
+      "webgpu",
+      "wgsl"
+    ],
+    "bridge": false,
+    "file": "specialists/webgpu-wgsl/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "threejs-asset-pipeline",
+    "name": "threejs-asset-pipeline (Draco / Meshopt / KTX2)",
+    "stage": 11,
+    "category": "3D Asset Compression",
+    "terms": [
+      "meshopt",
+      "draco",
+      "ktx2"
+    ],
+    "bridge": false,
+    "file": "specialists/threejs-asset-pipeline/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "threejs-gltf-loading",
+    "name": "threejs-gltf-loading",
+    "stage": 3,
+    "category": "Compressed glTF Runtime",
+    "terms": [
+      "gltf",
+      "gltfloader",
+      "glb"
+    ],
+    "bridge": false,
+    "file": "specialists/threejs-gltf-loading/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "threejs-webgpu-jolt",
+    "name": "three.js-skills (WebGPU + TSL + Jolt 1.1.0 WASM)",
+    "stage": 9,
+    "category": "WebGPU / TSL / Jolt Physics",
+    "terms": [
+      "tsl",
+      "threejs jolt"
+    ],
+    "bridge": false,
+    "file": "specialists/threejs-webgpu-jolt/SKILL.md",
+    "guides": 29
+  },
+  {
+    "id": "3d-graphics-physics-vr",
+    "name": "3d-graphics (Jolt / Rapier / Ammo / VR)",
+    "stage": 9,
+    "category": "3D Graphics & VR Physics",
+    "terms": [
+      "xr",
+      "vr",
+      "ar",
+      "virtual reality",
+      "augmented reality"
+    ],
+    "bridge": false,
+    "file": "specialists/3d-graphics-physics-vr/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "ue59-nanite-lumen-megalights",
+    "name": "nanite-geometry, lumen-lighting, megalights-shadows, substrate-materials & tsr-upscaling-post",
+    "stage": 9,
+    "category": "AAA UE 5.9 Rendering Suite",
+    "terms": [
+      "nanite",
+      "lumen",
+      "megalights",
+      "substrate",
+      "tsr"
+    ],
+    "bridge": false,
+    "file": "specialists/ue59-nanite-lumen-megalights/SKILL.md",
+    "guides": 5
+  },
+  {
+    "id": "ue59-chaos-cloth-physics",
+    "name": "chaos-cloth-physics",
+    "stage": 9,
+    "category": "AAA UE 5.9 Chaos Physics",
+    "terms": [
+      "chaos",
+      "cloth",
+      "destruction"
+    ],
+    "bridge": false,
+    "file": "specialists/ue59-chaos-cloth-physics/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "ue59-metahuman-animation",
+    "name": "metahuman-characters & animation-systems (Motion Matching / UAF)",
+    "stage": 6,
+    "category": "AAA UE 5.9 Characters & Motion Matching",
+    "terms": [
+      "metahuman",
+      "motion matching"
+    ],
+    "bridge": false,
+    "file": "specialists/ue59-metahuman-animation/SKILL.md",
+    "guides": 2
+  },
+  {
+    "id": "ue59-shipping-pso-perforce",
+    "name": "shipping-platform-validation, shader-compilation-pso & source-control-team-workflow",
+    "stage": 11,
+    "category": "AAA UE 5.9 Shipping, PSO & Perforce",
+    "terms": [
+      "pso",
+      "horde",
+      "shader hitch"
+    ],
+    "bridge": false,
+    "file": "specialists/ue59-shipping-pso-perforce/SKILL.md",
+    "guides": 3
+  },
+  {
+    "id": "ue58-gas-mass-iris",
+    "name": "ue-gameplay-abilities (GAS), ue-mass-entity & ue-networking-replication (Iris)",
+    "stage": 3,
+    "category": "AAA UE 5.8 Gameplay & Netcode",
+    "terms": [
+      "iris",
+      "mass entity",
+      "gameplay abilities"
+    ],
+    "bridge": false,
+    "file": "specialists/ue58-gas-mass-iris/SKILL.md",
+    "guides": 3
+  },
+  {
+    "id": "ue58-state-trees-mover",
+    "name": "ue-state-trees & ue-mover",
+    "stage": 9,
+    "category": "AAA UE 5.8 AI & Rollback Movement",
+    "terms": [
+      "state tree",
+      "mover"
+    ],
+    "bridge": false,
+    "file": "specialists/ue58-state-trees-mover/SKILL.md",
+    "guides": 2
+  },
+  {
+    "id": "ue58-sequencer-world-save",
+    "name": "ue-sequencer-cinematics, ue-world-level-streaming & ue-serialization-savegames",
+    "stage": 4,
+    "category": "AAA UE 5.8 Open World & Cinematics",
+    "terms": [
+      "sequencer",
+      "world partition",
+      "unreal save"
+    ],
+    "bridge": false,
+    "file": "specialists/ue58-sequencer-world-save/SKILL.md",
+    "guides": 3
+  },
+  {
+    "id": "unreal-pcg-landscape-ik",
+    "name": "unreal-pcg, unreal-landscape & unreal-control-rig-ik",
+    "stage": 5,
+    "category": "AAA UE 5.8 Terrain, PCG & Control Rig",
+    "terms": [
+      "unreal pcg",
+      "landscape",
+      "control rig"
+    ],
+    "bridge": false,
+    "file": "specialists/unreal-pcg-landscape-ik/SKILL.md",
+    "guides": 3
+  },
+  {
+    "id": "unreal-niagara-cpp-bp",
+    "name": "unreal-niagara, unreal-cpp-gameplay & unreal-blueprints",
+    "stage": 4,
+    "category": "Unreal Engine 5.9 Core",
+    "terms": [
+      "niagara",
+      "blueprint",
+      "unreal gameplay"
+    ],
+    "bridge": false,
+    "file": "specialists/unreal-niagara-cpp-bp/SKILL.md",
+    "guides": 3
+  },
+  {
+    "id": "unreal-gas-maystudios",
+    "name": "unreal-gas",
+    "stage": 4,
+    "category": "Unreal Engine GAS",
+    "terms": [
+      "unreal gas",
+      "ability system"
+    ],
+    "bridge": false,
+    "file": "specialists/unreal-gas-maystudios/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "o3de-mcp",
+    "name": "o3de-headless-and-editor-automation (o3de-mcp)",
+    "stage": 4,
+    "category": "Open 3D Engine (O3DE)",
+    "terms": [
+      "o3de",
+      "open 3d engine"
+    ],
+    "bridge": true,
+    "file": "specialists/o3de-mcp/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "cryengine-skill",
+    "name": "cryengine",
+    "stage": 4,
+    "category": "CryEngine (C++ / SVOGI)",
+    "terms": [
+      "cryengine",
+      "svogi"
+    ],
+    "bridge": false,
+    "file": "specialists/cryengine-skill/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "sdl3-porter",
+    "name": "sdl3-porter",
+    "stage": 3,
+    "category": "Custom C/C++ Engines (SDL3)",
+    "terms": [
+      "sdl3",
+      "sdl2 migration"
+    ],
+    "bridge": false,
+    "file": "specialists/sdl3-porter/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "godot-3d-essentials",
+    "name": "godot-3d-essentials",
+    "stage": 4,
+    "category": "Godot 4 3D",
+    "terms": [
+      "godot 3d",
+      "node3d"
+    ],
+    "bridge": false,
+    "file": "specialists/godot-3d-essentials/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "bevy-ecs-gamedev",
+    "name": "bevy-ecs",
+    "stage": 4,
+    "category": "Bevy (Rust ECS)",
+    "terms": [
+      "bevy",
+      "bevy ecs"
+    ],
+    "bridge": false,
+    "file": "specialists/bevy-ecs-gamedev/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "game-developer-jeffallan",
+    "name": "game-developer",
+    "stage": 3,
+    "category": "Cross-Engine AAA Systems",
+    "terms": [
+      "game architecture",
+      "frame budget"
+    ],
+    "bridge": false,
+    "file": "specialists/game-developer-jeffallan/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "blender-retopology-uv",
+    "name": "blender-retopology-uv",
+    "stage": 5,
+    "category": "AAA 3D Retopology & UVs",
+    "terms": [
+      "retopology",
+      "uv",
+      "lightmap"
+    ],
+    "bridge": false,
+    "file": "specialists/blender-retopology-uv/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "blender-pbr-materials",
+    "name": "blender-pbr-materials",
+    "stage": 5,
+    "category": "AAA 3D PBR Materials",
+    "terms": [
+      "pbr",
+      "trim sheet",
+      "blender materials"
+    ],
+    "bridge": false,
+    "file": "specialists/blender-pbr-materials/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "blender-animation-el4cteo",
+    "name": "blender-animation (Mocap Retarget & Root Motion)",
+    "stage": 6,
+    "category": "AAA 3D Animation (Blender)",
+    "terms": [
+      "retarget",
+      "root motion",
+      "mocap"
+    ],
+    "bridge": false,
+    "file": "specialists/blender-animation-el4cteo/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "blender-core-pipeline",
+    "name": "blender-core (+ baking, LODs, rigging, facial shapekeys, terrain & rendering)",
+    "stage": 5,
+    "category": "AAA Blender Pipeline Suite",
+    "terms": [
+      "blender export",
+      "lod",
+      "baking",
+      "shapekeys"
+    ],
+    "bridge": false,
+    "file": "specialists/blender-core-pipeline/SKILL.md",
+    "guides": 28
+  },
+  {
+    "id": "blender-godot-export",
+    "name": "blender-godot-export",
+    "stage": 5,
+    "category": "Blender → Godot 3D Export",
+    "terms": [
+      "blender godot",
+      "glb export"
+    ],
+    "bridge": true,
+    "file": "specialists/blender-godot-export/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "game-assets-lfs-perforce",
+    "name": "game-assets (Git LFS & Perforce)",
+    "stage": 5,
+    "category": "Binary Asset Version Control",
+    "terms": [
+      "git lfs",
+      "perforce",
+      "binary assets"
+    ],
+    "bridge": false,
+    "file": "specialists/game-assets-lfs-perforce/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "game-ai-unity63",
+    "name": "game-ai (Unity 6.3 C# NavMesh & Steering)",
+    "stage": 9,
+    "category": "Unity 6.3 Game AI",
+    "terms": [
+      "navmesh",
+      "unity ai",
+      "unity steering"
+    ],
+    "bridge": false,
+    "file": "specialists/game-ai-unity63/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "game-multiplayer-netcode-basics",
+    "name": "game-multiplayer-netcode-basics",
+    "stage": 10,
+    "category": "Authoritative Netcode & QA",
+    "terms": [
+      "latency",
+      "desync",
+      "replication"
+    ],
+    "bridge": false,
+    "file": "specialists/game-multiplayer-netcode-basics/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "localize-aaa",
+    "name": "localize (AAA i18n, LQA, RTL & VO Pipeline)",
+    "stage": 11,
+    "category": "Localization & LQA",
+    "terms": [
+      "localization",
+      "i18n",
+      "rtl",
+      "translation"
+    ],
+    "bridge": false,
+    "file": "specialists/localize-aaa/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "game-audio-antigravity",
+    "name": "game-audio (FMOD / Wwise / Spatial Audio)",
+    "stage": 8,
+    "category": "AAA Audio Architecture",
+    "terms": [
+      "spatial audio",
+      "occlusion"
+    ],
+    "bridge": false,
+    "file": "specialists/game-audio-antigravity/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "tools-unity-wwise",
+    "name": "tools-unity-wwise",
+    "stage": 8,
+    "category": "Unity Wwise Integration",
+    "terms": [
+      "unity wwise",
+      "ak sound engine"
+    ],
+    "bridge": false,
+    "file": "specialists/tools-unity-wwise/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "accessibility-games",
+    "name": "accessibility-games",
+    "stage": 7,
+    "category": "Game Accessibility",
+    "terms": [
+      "game accessibility",
+      "remapping",
+      "colorblind",
+      "captions"
+    ],
+    "bridge": false,
+    "file": "specialists/accessibility-games/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "dcc-asset-polyhaven",
+    "name": "dcc-asset-polyhaven",
+    "stage": 5,
+    "category": "CC0 Asset Library (Poly Haven)",
+    "terms": [
+      "polyhaven",
+      "hdri"
+    ],
+    "bridge": true,
+    "file": "specialists/dcc-asset-polyhaven/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "poly-haven-mcp",
+    "name": "Poly-Haven-MCP",
+    "stage": 5,
+    "category": "CC0 Asset Library (Poly Haven)",
+    "terms": [
+      "poly haven"
+    ],
+    "bridge": true,
+    "file": "specialists/poly-haven-mcp/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "mcp-for-blender",
+    "name": "mcp-for-blender (ahujasid/blender-mcp)",
+    "stage": 5,
+    "category": "Viral Reels 3D & Poly Haven",
+    "terms": [
+      "blender mcp",
+      "bpy"
+    ],
+    "bridge": true,
+    "file": "specialists/mcp-for-blender/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "dcc-asset-ambientcg",
+    "name": "dcc-asset-ambientcg",
+    "stage": 5,
+    "category": "CC0 PBR Materials (ambientCG)",
+    "terms": [
+      "ambientcg"
+    ],
+    "bridge": true,
+    "file": "specialists/dcc-asset-ambientcg/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "dcc-asset-kenney",
+    "name": "dcc-asset-kenney",
+    "stage": 5,
+    "category": "CC0 Asset Library (Kenney.nl)",
+    "terms": [
+      "kenney"
+    ],
+    "bridge": true,
+    "file": "specialists/dcc-asset-kenney/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "dcc-asset-quaternius",
+    "name": "dcc-asset-quaternius",
+    "stage": 5,
+    "category": "CC0 Asset Library (Quaternius)",
+    "terms": [
+      "quaternius"
+    ],
+    "bridge": true,
+    "file": "specialists/dcc-asset-quaternius/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "poly-pizza-mcp",
+    "name": "Poly-Pizza-MCP",
+    "stage": 5,
+    "category": "CC0 Asset Library (Poly Pizza)",
+    "terms": [
+      "poly pizza"
+    ],
+    "bridge": true,
+    "file": "specialists/poly-pizza-mcp/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "freesound-mcp-server",
+    "name": "freesound-mcp-server",
+    "stage": 8,
+    "category": "CC0 / CC SFX Library",
+    "terms": [
+      "freesound",
+      "foley"
+    ],
+    "bridge": true,
+    "file": "specialists/freesound-mcp-server/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "freesound-mcp-mushan",
+    "name": "@mushan_bit/freesound-mcp",
+    "stage": 8,
+    "category": "CC0 / CC SFX Library",
+    "terms": [
+      "mushan",
+      "freesound credits"
+    ],
+    "bridge": true,
+    "file": "specialists/freesound-mcp-mushan/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "sketchfab-mcp-server",
+    "name": "sketchfab-mcp-server",
+    "stage": 5,
+    "category": "Free 3D Model Library (Sketchfab)",
+    "terms": [
+      "sketchfab"
+    ],
+    "bridge": true,
+    "file": "specialists/sketchfab-mcp-server/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "dsh-game-assets",
+    "name": "dsh-game-assets",
+    "stage": 5,
+    "category": "Multi-Source CC0 Asset Pipeline",
+    "terms": [
+      "asset sourcing",
+      "asset licenses"
+    ],
+    "bridge": false,
+    "file": "specialists/dsh-game-assets/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "blender-geometry-nodes",
+    "name": "blender-geometry-nodes",
+    "stage": 5,
+    "category": "Procedural Geometry Nodes",
+    "terms": [
+      "geometry nodes",
+      "scatter"
+    ],
+    "bridge": false,
+    "file": "specialists/blender-geometry-nodes/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "blender-mcp-enhanced",
+    "name": "blender-mcp-enhanced",
+    "stage": 5,
+    "category": "Procedural Geometry Nodes",
+    "terms": [
+      "blender mcp enhanced"
+    ],
+    "bridge": true,
+    "file": "specialists/blender-mcp-enhanced/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "dcc-mcp-blender",
+    "name": "dcc-mcp-blender (DCC Buddy for Blender)",
+    "stage": 5,
+    "category": "Blender 4.5+ Full DCC MCP",
+    "terms": [
+      "dcc buddy",
+      "blender batch",
+      "vdb"
+    ],
+    "bridge": true,
+    "file": "specialists/dcc-mcp-blender/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "bmcp-blender",
+    "name": "bMCP",
+    "stage": 5,
+    "category": "Blender 4.2+ Lightweight MCP",
+    "terms": [
+      "bmcp"
+    ],
+    "bridge": true,
+    "file": "specialists/bmcp-blender/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "jeo-terrain3d-voxel-material",
+    "name": "terrain3d, material-maker & godot-voxel-tools (jeo-skills)",
+    "stage": 5,
+    "category": "Procedural Terrain, Materials & Voxels",
+    "terms": [
+      "terrain3d",
+      "voxel terrain",
+      "clipmap"
+    ],
+    "bridge": false,
+    "file": "specialists/jeo-terrain3d-voxel-material/SKILL.md",
+    "guides": 3
+  },
+  {
+    "id": "jeo-effekseer-recast-ozz",
+    "name": "recast-navigation, ozz-animation, effekseer & the-forge (jeo-skills)",
+    "stage": 9,
+    "category": "AAA NavMesh, Rigging, VFX & Rendering",
+    "terms": [
+      "recast",
+      "ozz",
+      "the forge"
+    ],
+    "bridge": false,
+    "file": "specialists/jeo-effekseer-recast-ozz/SKILL.md",
+    "guides": 4
+  },
+  {
+    "id": "dcc-mcp-material-maker",
+    "name": "dcc-mcp-material-maker",
+    "stage": 5,
+    "category": "Procedural PBR Materials",
+    "terms": [
+      "material maker"
+    ],
+    "bridge": true,
+    "file": "specialists/dcc-mcp-material-maker/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "effekseer-ai",
+    "name": "effekseer-ai",
+    "stage": 5,
+    "category": "Open-Source Particle VFX",
+    "terms": [
+      "effekseer"
+    ],
+    "bridge": true,
+    "file": "specialists/effekseer-ai/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "godot-ai-terrain3d",
+    "name": "Godot-AI-Terrain3D",
+    "stage": 4,
+    "category": "Godot Terrain & Worlds",
+    "terms": [
+      "godot terrain3d"
+    ],
+    "bridge": true,
+    "file": "specialists/godot-ai-terrain3d/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "blockbench-mcp-project",
+    "name": "blockbench-mcp-project & blockbench-mcp-plugin",
+    "stage": 5,
+    "category": "Low-Poly & Voxel 3D Modeling",
+    "terms": [
+      "blockbench",
+      "voxel character"
+    ],
+    "bridge": true,
+    "file": "specialists/blockbench-mcp-project/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "blockbench-mcp-sosadly",
+    "name": "blockbench-mcp (sosadly)",
+    "stage": 5,
+    "category": "Low-Poly & Voxel 3D Modeling",
+    "terms": [
+      "blockbench sosadly"
+    ],
+    "bridge": true,
+    "file": "specialists/blockbench-mcp-sosadly/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "mcp-blockbench-gpl",
+    "name": "mcp-blockbench",
+    "stage": 5,
+    "category": "Low-Poly & Voxel 3D Modeling",
+    "terms": [
+      "mcp blockbench gpl"
+    ],
+    "bridge": true,
+    "file": "specialists/mcp-blockbench-gpl/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "tiled-mcp",
+    "name": "TiledMCP",
+    "stage": 5,
+    "category": "2D Tilemaps & Procedural Levels",
+    "terms": [
+      "tiled",
+      "tmx",
+      "tiled map"
+    ],
+    "bridge": true,
+    "file": "specialists/tiled-mcp/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "magicavoxel-mcp",
+    "name": "magicavoxel-mcp",
+    "stage": 5,
+    "category": "Voxel Asset Generation",
+    "terms": [
+      "magicavoxel",
+      "vox"
+    ],
+    "bridge": true,
+    "file": "specialists/magicavoxel-mcp/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "voxel-mcp",
+    "name": "voxel-mcp (107 tools)",
+    "stage": 5,
+    "category": "Voxel Asset Generation",
+    "terms": [
+      "voxel mcp",
+      "voxel environment"
+    ],
+    "bridge": true,
+    "file": "specialists/voxel-mcp/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "blender-gis",
+    "name": "blender-gis",
+    "stage": 5,
+    "category": "Real-World Terrain & City GIS",
+    "terms": [
+      "blender gis",
+      "osm",
+      "elevation"
+    ],
+    "bridge": false,
+    "file": "specialists/blender-gis/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "cesiumjs-skills",
+    "name": "cesiumjs-skills (14-skill suite)",
+    "stage": 4,
+    "category": "3D Globe, Terrain & 3D Tiles",
+    "terms": [
+      "cesium",
+      "3d tiles",
+      "geospatial"
+    ],
+    "bridge": false,
+    "file": "specialists/cesiumjs-skills/SKILL.md",
+    "guides": 15
+  },
+  {
+    "id": "mcp-unity-codergamester",
+    "name": "CoderGamester/mcp-unity",
+    "stage": 4,
+    "category": "Viral Reels Unity MCP",
+    "terms": [
+      "codergamester"
+    ],
+    "bridge": true,
+    "file": "specialists/mcp-unity-codergamester/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "unreal-mcp-chongdashu",
+    "name": "chongdashu/unreal-mcp",
+    "stage": 4,
+    "category": "Viral Reels Unreal MCP",
+    "terms": [
+      "chongdashu"
+    ],
+    "bridge": true,
+    "file": "specialists/unreal-mcp-chongdashu/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "enginewire-unreal-mcp",
+    "name": "EngineWire (ChiR24/Unreal_mcp)",
+    "stage": 4,
+    "category": "AAA Unreal Editor MCP",
+    "terms": [
+      "enginewire"
+    ],
+    "bridge": true,
+    "file": "specialists/enginewire-unreal-mcp/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "unreal-engine-mcp-flopperam",
+    "name": "flopperam/unreal-engine-mcp (Local Community)",
+    "stage": 4,
+    "category": "Viral Reels Unreal MCP",
+    "terms": [
+      "flopperam"
+    ],
+    "bridge": true,
+    "file": "specialists/unreal-engine-mcp-flopperam/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "unreal-mcp-kvick",
+    "name": "kvick-games/UnrealMCP",
+    "stage": 4,
+    "category": "Unreal Editor MCP",
+    "terms": [
+      "kvick"
+    ],
+    "bridge": true,
+    "file": "specialists/unreal-mcp-kvick/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "godot-mcp-coding-solo",
+    "name": "Coding-Solo/godot-mcp",
+    "stage": 4,
+    "category": "Viral Reels Godot MCP",
+    "terms": [
+      "coding solo",
+      "godot mcp"
+    ],
+    "bridge": true,
+    "file": "specialists/godot-mcp-coding-solo/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "godot-mcp-bradypp",
+    "name": "bradypp/godot-mcp",
+    "stage": 4,
+    "category": "Godot Editor & CI MCP",
+    "terms": [
+      "bradypp"
+    ],
+    "bridge": true,
+    "file": "specialists/godot-mcp-bradypp/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "gopeak-godot-mcp",
+    "name": "GoPeak (HaD0Yun/Doyunha-Gopeak)",
+    "stage": 4,
+    "category": "Viral Reels Godot + CC0 MCP",
+    "terms": [
+      "gopeak"
+    ],
+    "bridge": true,
+    "file": "specialists/gopeak-godot-mcp/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "godlink-godot-mcp",
+    "name": "Godlink MCP (tomyud1/godot-mcp)",
+    "stage": 4,
+    "category": "Godot Editor MCP",
+    "terms": [
+      "godlink"
+    ],
+    "bridge": true,
+    "file": "specialists/godlink-godot-mcp/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "godot-ai-hi-godot",
+    "name": "hi-godot/godot-ai",
+    "stage": 4,
+    "category": "Godot 4.7+ Editor Bridge",
+    "terms": [
+      "hi godot"
+    ],
+    "bridge": true,
+    "file": "specialists/godot-ai-hi-godot/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "godot-mcp-ee0pdt",
+    "name": "ee0pdt/Godot-MCP",
+    "stage": 4,
+    "category": "Godot Editor MCP",
+    "terms": [
+      "ee0pdt"
+    ],
+    "bridge": true,
+    "file": "specialists/godot-mcp-ee0pdt/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "playcanvas-editor-mcp-server",
+    "name": "@playcanvas/editor-mcp-server",
+    "stage": 4,
+    "category": "WebGL / PlayCanvas MCP",
+    "terms": [
+      "playcanvas editor"
+    ],
+    "bridge": true,
+    "file": "specialists/playcanvas-editor-mcp-server/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "mcp-roblox-docs",
+    "name": "mcp-roblox-docs",
+    "stage": 4,
+    "category": "Roblox Studio & Open Cloud",
+    "terms": [
+      "roblox docs",
+      "open cloud"
+    ],
+    "bridge": true,
+    "file": "specialists/mcp-roblox-docs/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "godogen-engine-assets",
+    "name": "Godogen (htdt/godogen)",
+    "stage": 4,
+    "category": "Multi-Engine & Local-GPU Pipeline",
+    "terms": [
+      "godogen"
+    ],
+    "bridge": false,
+    "file": "specialists/godogen-engine-assets/SKILL.md",
+    "guides": 2
+  },
+  {
+    "id": "codixel-pixel-art",
+    "name": "Codixel (mankidev/codixel)",
+    "stage": 5,
+    "category": "Code-Generated Pixel Art & VFX",
+    "terms": [
+      "codixel"
+    ],
+    "bridge": false,
+    "file": "specialists/codixel-pixel-art/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "ai-game-art-pipeline-skill",
+    "name": "ai-game-art-pipeline-skill",
+    "stage": 5,
+    "category": "Sprite-Sheet & Asset QA Pipeline",
+    "terms": [
+      "chroma key",
+      "contact sheet",
+      "sprite cleanup"
+    ],
+    "bridge": false,
+    "file": "specialists/ai-game-art-pipeline-skill/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "twine-mcp",
+    "name": "twine-mcp",
+    "stage": 2,
+    "category": "Interactive Fiction MCP",
+    "terms": [
+      "twine",
+      "interactive fiction"
+    ],
+    "bridge": true,
+    "file": "specialists/twine-mcp/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "renpy-standalone-skill",
+    "name": "renpy (standalone skill)",
+    "stage": 2,
+    "category": "Visual Novel Scripting Skill",
+    "terms": [
+      "renpy",
+      "ren py"
+    ],
+    "bridge": false,
+    "file": "specialists/renpy-standalone-skill/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "gimp-mcp",
+    "name": "gimp-mcp",
+    "stage": 5,
+    "category": "GIMP 3.x Image Editing MCP",
+    "terms": [
+      "gimp"
+    ],
+    "bridge": true,
+    "file": "specialists/gimp-mcp/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "inkscape-mcp",
+    "name": "inkscape-mcp",
+    "stage": 5,
+    "category": "Inkscape Vector Graphics MCP",
+    "terms": [
+      "inkscape",
+      "svg"
+    ],
+    "bridge": true,
+    "file": "specialists/inkscape-mcp/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "pixelorama-mcp",
+    "name": "Pixelorama-MCP",
+    "stage": 5,
+    "category": "Pixelorama Pixel Art MCP",
+    "terms": [
+      "pixelorama"
+    ],
+    "bridge": true,
+    "file": "specialists/pixelorama-mcp/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "libresprite-mcp",
+    "name": "LibreSprite-MCP",
+    "stage": 5,
+    "category": "LibreSprite Pixel Art MCP",
+    "terms": [
+      "libresprite"
+    ],
+    "bridge": true,
+    "file": "specialists/libresprite-mcp/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "ldtk-type-generator",
+    "name": "ldtk-type-generator",
+    "stage": 5,
+    "category": "LDtk Level Data Skill",
+    "terms": [
+      "ldtk"
+    ],
+    "bridge": false,
+    "file": "specialists/ldtk-type-generator/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "openusd-mcp",
+    "name": "openusd-mcp",
+    "stage": 5,
+    "category": "OpenUSD Scene Inspection MCP",
+    "terms": [
+      "openusd",
+      "usd stage"
+    ],
+    "bridge": true,
+    "file": "specialists/openusd-mcp/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "3d-asset-processing-mcp",
+    "name": "3d-asset-processing-mcp",
+    "stage": 5,
+    "category": "glTF / gltf-transform MCP",
+    "terms": [
+      "gltf compression",
+      "glb optimization"
+    ],
+    "bridge": true,
+    "file": "specialists/3d-asset-processing-mcp/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "shadereye",
+    "name": "shadereye",
+    "stage": 5,
+    "category": "GLSL/WGSL/HLSL Shader MCP",
+    "terms": [
+      "shadereye",
+      "shader preview"
+    ],
+    "bridge": true,
+    "file": "specialists/shadereye/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "openscad-mcp-server",
+    "name": "OpenSCAD-MCP-Server",
+    "stage": 5,
+    "category": "OpenSCAD Parametric 3D MCP",
+    "terms": [
+      "openscad",
+      "parametric mesh"
+    ],
+    "bridge": true,
+    "file": "specialists/openscad-mcp-server/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "openscad-mcp-sergiu",
+    "name": "openscad-mcp (sergiudanstan)",
+    "stage": 5,
+    "category": "OpenSCAD Analysis & Export MCP",
+    "terms": [
+      "openscad sergiu"
+    ],
+    "bridge": true,
+    "file": "specialists/openscad-mcp-sergiu/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "godot-shaders",
+    "name": "godot-shaders",
+    "stage": 5,
+    "category": "Godot Shader Authoring Skill",
+    "terms": [
+      "godot shader",
+      "gdshader"
+    ],
+    "bridge": false,
+    "file": "specialists/godot-shaders/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "threejs-animation",
+    "name": "threejs-animation",
+    "stage": 6,
+    "category": "Three.js / WebGPU Animation",
+    "terms": [
+      "threejs skeletal",
+      "morph targets"
+    ],
+    "bridge": false,
+    "file": "specialists/threejs-animation/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "animation-tree-summer",
+    "name": "animation-tree (SummerEngine)",
+    "stage": 6,
+    "category": "Godot AnimationTree Skill",
+    "terms": [
+      "animation tree",
+      "animationtree transition"
+    ],
+    "bridge": false,
+    "file": "specialists/animation-tree-summer/SKILL.md",
+    "guides": 2
+  },
+  {
+    "id": "blender-grease-pencil",
+    "name": "blender-grease-pencil",
+    "stage": 6,
+    "category": "Blender Grease Pencil 2D/3D",
+    "terms": [
+      "grease pencil"
+    ],
+    "bridge": false,
+    "file": "specialists/blender-grease-pencil/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "spine-mcp",
+    "name": "spine-mcp (Pure-Python Rigging)",
+    "stage": 6,
+    "category": "Spine 2D Skeleton Rigging MCP",
+    "terms": [
+      "spine",
+      "skeletal 2d"
+    ],
+    "bridge": true,
+    "file": "specialists/spine-mcp/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "godot-ui-control",
+    "name": "godot-ui-control",
+    "stage": 7,
+    "category": "Godot Control & Theme UI",
+    "terms": [
+      "godot ui",
+      "control node",
+      "godot hud"
+    ],
+    "bridge": false,
+    "file": "specialists/godot-ui-control/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "unity-mcp-ui-layout",
+    "name": "unity-mcp-ui-layout",
+    "stage": 7,
+    "category": "Unity UI Toolkit & UGUI Skill",
+    "terms": [
+      "ugui",
+      "ui toolkit",
+      "unity ui"
+    ],
+    "bridge": true,
+    "file": "specialists/unity-mcp-ui-layout/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "imgui-ui-ux-engineering",
+    "name": "imgui-ui-ux-engineering",
+    "stage": 7,
+    "category": "Dear ImGui Engineering Skill",
+    "terms": [
+      "dear imgui",
+      "imgui layout"
+    ],
+    "bridge": false,
+    "file": "specialists/imgui-ui-ux-engineering/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "mcp-audacity",
+    "name": "an3-audacity-mcp (mcp-audacity)",
+    "stage": 8,
+    "category": "Audacity 3.x Audio Editing MCP",
+    "terms": [
+      "audacity"
+    ],
+    "bridge": true,
+    "file": "specialists/mcp-audacity/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "supercollider-mcp",
+    "name": "SuperColliderMCP",
+    "stage": 8,
+    "category": "SuperCollider Synthesis MCP",
+    "terms": [
+      "supercollider"
+    ],
+    "bridge": true,
+    "file": "specialists/supercollider-mcp/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "puredata-mcp",
+    "name": "PureData-MCP",
+    "stage": 8,
+    "category": "Pure Data Live-Patching MCP",
+    "terms": [
+      "pure data",
+      "dsp graph"
+    ],
+    "bridge": true,
+    "file": "specialists/puredata-mcp/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "plinkfx",
+    "name": "plinkfx",
+    "stage": 8,
+    "category": "Web Audio Procedural SFX Skill",
+    "terms": [
+      "plinkfx",
+      "procedural sfx"
+    ],
+    "bridge": false,
+    "file": "specialists/plinkfx/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "tonejs-skill",
+    "name": "tonejs-skill",
+    "stage": 8,
+    "category": "Tone.js Web Audio Skill",
+    "terms": [
+      "tone.js",
+      "tonejs"
+    ],
+    "bridge": false,
+    "file": "specialists/tonejs-skill/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "midi-file-mcp",
+    "name": "midi-file-mcp",
+    "stage": 8,
+    "category": "MIDI Parsing & Editing MCP",
+    "terms": [
+      "midi"
+    ],
+    "bridge": true,
+    "file": "specialists/midi-file-mcp/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "love2d-mcp",
+    "name": "love2d-mcp",
+    "stage": 4,
+    "category": "LÖVE2D MCP Server",
+    "terms": [
+      "love2d",
+      "love 2d"
+    ],
+    "bridge": true,
+    "file": "specialists/love2d-mcp/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "defold-mcp-fulviuus",
+    "name": "defold-mcp (Fulviuus)",
+    "stage": 4,
+    "category": "Defold MCP Server",
+    "terms": [
+      "defold",
+      "defold build"
+    ],
+    "bridge": true,
+    "file": "specialists/defold-mcp-fulviuus/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "defold-mcp-zrnge",
+    "name": "defold-mcp (zrnge)",
+    "stage": 4,
+    "category": "Defold MCP Server",
+    "terms": [
+      "defold patch",
+      "zrnge"
+    ],
+    "bridge": true,
+    "file": "specialists/defold-mcp-zrnge/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "myra-mcp",
+    "name": "Myra.Mcp",
+    "stage": 3,
+    "category": "MonoGame / FNA / Stride UI MCP",
+    "terms": [
+      "myra",
+      "monogame",
+      "fna",
+      "stride"
+    ],
+    "bridge": true,
+    "file": "specialists/myra-mcp/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "nested-display-mcp",
+    "name": "nested-display-mcp",
+    "stage": 4,
+    "category": "Raylib / SDL / GLFW Display MCP",
+    "terms": [
+      "nested display",
+      "raylib",
+      "sdl window"
+    ],
+    "bridge": true,
+    "file": "specialists/nested-display-mcp/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "babylon-mcp",
+    "name": "babylon-mcp",
+    "stage": 4,
+    "category": "Babylon.js Docs MCP",
+    "terms": [
+      "babylonjs",
+      "babylon.js"
+    ],
+    "bridge": true,
+    "file": "specialists/babylon-mcp/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "babylonjs-mcp",
+    "name": "babylonjs-mcp",
+    "stage": 4,
+    "category": "Babylon.js Live Scene MCP",
+    "terms": [
+      "babylon scene"
+    ],
+    "bridge": true,
+    "file": "specialists/babylonjs-mcp/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "aframe-webxr",
+    "name": "aframe-webxr",
+    "stage": 4,
+    "category": "A-Frame WebXR Skill",
+    "terms": [
+      "aframe",
+      "a frame",
+      "webxr"
+    ],
+    "bridge": false,
+    "file": "specialists/aframe-webxr/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "meta-quest-agentic-tools",
+    "name": "meta-quest/agentic-tools (OpenXR / WebXR)",
+    "stage": 4,
+    "category": "OpenXR / WebXR / Horizon OS",
+    "terms": [
+      "meta quest",
+      "openxr",
+      "quest headset"
+    ],
+    "bridge": true,
+    "file": "specialists/meta-quest-agentic-tools/SKILL.md",
+    "guides": 56
+  },
+  {
+    "id": "create-excalibur-mcp",
+    "name": "create-excalibur (ex mcp)",
+    "stage": 4,
+    "category": "Excalibur.js Official MCP",
+    "terms": [
+      "excalibur"
+    ],
+    "bridge": true,
+    "file": "specialists/create-excalibur-mcp/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "construct3-mcp",
+    "name": "construct3-mcp",
+    "stage": 4,
+    "category": "Construct 3 MCP Server",
+    "terms": [
+      "construct 3",
+      "construct3"
+    ],
+    "bridge": true,
+    "file": "specialists/construct3-mcp/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "gdevelop-mcp-server",
+    "name": "gdevelop-mcp-server",
+    "stage": 4,
+    "category": "GDevelop Local MCP Server",
+    "terms": [
+      "gdevelop"
+    ],
+    "bridge": true,
+    "file": "specialists/gdevelop-mcp-server/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "pygame-core",
+    "name": "pygame-core",
+    "stage": 4,
+    "category": "Pygame-CE Core Skill",
+    "terms": [
+      "pygame",
+      "pygame ce"
+    ],
+    "bridge": false,
+    "file": "specialists/pygame-core/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "pygame-headless-test-and-release",
+    "name": "pygame-headless-test-and-release",
+    "stage": 4,
+    "category": "Pygame Testing & Release Skill",
+    "terms": [
+      "pygame release",
+      "pygame test"
+    ],
+    "bridge": false,
+    "file": "specialists/pygame-headless-test-and-release/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "panda3d-cli-skill",
+    "name": "panda3d-cli (p3d/SKILL.md)",
+    "stage": 4,
+    "category": "Panda3D CLI Skill",
+    "terms": [
+      "panda3d"
+    ],
+    "bridge": false,
+    "file": "specialists/panda3d-cli-skill/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "pico-8-mcp",
+    "name": "pico-8-mcp",
+    "stage": 4,
+    "category": "PICO-8 MCP & Skill",
+    "terms": [
+      "pico 8",
+      "pico8"
+    ],
+    "bridge": true,
+    "file": "specialists/pico-8-mcp/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "gb-studio-agent",
+    "name": "gb-studio-agent",
+    "stage": 4,
+    "category": "GB Studio / GBA ROM MCP",
+    "terms": [
+      "gb studio",
+      "game boy"
+    ],
+    "bridge": true,
+    "file": "specialists/gb-studio-agent/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "rpgmaker-mv-ultimate-mcp",
+    "name": "RpgMakerMVUltimate-MCP",
+    "stage": 4,
+    "category": "RPG Maker MV MCP & Skill",
+    "terms": [
+      "rpg maker mv",
+      "rpgmaker mv"
+    ],
+    "bridge": true,
+    "file": "specialists/rpgmaker-mv-ultimate-mcp/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "rpgmaker-xp-mcp",
+    "name": "rpgmaker-xp-mcp",
+    "stage": 4,
+    "category": "RPG Maker XP MCP & Guide",
+    "terms": [
+      "rpg maker xp",
+      "rpgmaker xp"
+    ],
+    "bridge": true,
+    "file": "specialists/rpgmaker-xp-mcp/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "gamemaker-mcp-server",
+    "name": "GameMaker-MCP-Server",
+    "stage": 4,
+    "category": "GameMaker YYP MCP Server",
+    "terms": [
+      "gamemaker",
+      "gml"
+    ],
+    "bridge": true,
+    "file": "specialists/gamemaker-mcp-server/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "solar2d-mcp",
+    "name": "solar2d-mcp",
+    "stage": 4,
+    "category": "Solar2D Simulator MCP",
+    "terms": [
+      "solar2d"
+    ],
+    "bridge": true,
+    "file": "specialists/solar2d-mcp/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "renpy-mcp-fracturedring",
+    "name": "renpy-mcp (RPBuilder)",
+    "stage": 4,
+    "category": "Ren'Py MCP & Story GUI",
+    "terms": [
+      "renpy mcp",
+      "rpbuilder"
+    ],
+    "bridge": true,
+    "file": "specialists/renpy-mcp-fracturedring/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "cocos-mcp-romarogov",
+    "name": "cocos-mcp (RomaRogov)",
+    "stage": 4,
+    "category": "Cocos Creator Editor MCP",
+    "terms": [
+      "cocos creator",
+      "cocos"
+    ],
+    "bridge": true,
+    "file": "specialists/cocos-mcp-romarogov/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "imgui-mcp",
+    "name": "imgui-mcp",
+    "stage": 9,
+    "category": "Dear ImGui Live UI MCP",
+    "terms": [
+      "imgui mcp",
+      "debug overlay"
+    ],
+    "bridge": true,
+    "file": "specialists/imgui-mcp/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "entity-component-system-amey",
+    "name": "entity-component-system (Flecs / EnTT / Bevy)",
+    "stage": 3,
+    "category": "ECS Architecture Skill",
+    "terms": [
+      "ecs",
+      "entity component system",
+      "flecs",
+      "entt"
+    ],
+    "bridge": false,
+    "file": "specialists/entity-component-system-amey/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "godot-csharp",
+    "name": "godot-csharp",
+    "stage": 4,
+    "category": "Godot 4 C# / .NET Skill",
+    "terms": [
+      "godot csharp",
+      "godot c#",
+      "godot net"
+    ],
+    "bridge": false,
+    "file": "specialists/godot-csharp/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "game-economy-designer",
+    "name": "game-economy-designer",
+    "stage": 1,
+    "category": "Economy & Progression Balancing",
+    "terms": [
+      "game economy",
+      "monetization",
+      "currency",
+      "sinks"
+    ],
+    "bridge": false,
+    "file": "specialists/game-economy-designer/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "level-design-gamedev",
+    "name": "level-design",
+    "stage": 1,
+    "category": "Level Design & Soft-Lock Gating",
+    "terms": [
+      "level design",
+      "graybox",
+      "blockout"
+    ],
+    "bridge": false,
+    "file": "specialists/level-design-gamedev/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "game-feel-gamedev",
+    "name": "game-feel",
+    "stage": 1,
+    "category": "Game Feel & Juice",
+    "terms": [
+      "game feel",
+      "hit stop",
+      "camera shake",
+      "input latency"
+    ],
+    "bridge": false,
+    "file": "specialists/game-feel-gamedev/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "rpg-genre-gamedev",
+    "name": "rpg (Progression & Combat Math)",
+    "stage": 1,
+    "category": "RPG Genre Balancing",
+    "terms": [
+      "rpg",
+      "xp curve",
+      "combat math"
+    ],
+    "bridge": false,
+    "file": "specialists/rpg-genre-gamedev/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "godot-genre-metroidvania",
+    "name": "godot-genre-metroidvania",
+    "stage": 1,
+    "category": "Metroidvania Genre Skill",
+    "terms": [
+      "metroidvania",
+      "ability gate"
+    ],
+    "bridge": false,
+    "file": "specialists/godot-genre-metroidvania/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "hybrid-prototype",
+    "name": "hybrid-prototype",
+    "stage": 1,
+    "category": "Rapid Discovery Prototyping",
+    "terms": [
+      "hybrid prototype",
+      "hypothesis"
+    ],
+    "bridge": false,
+    "file": "specialists/hybrid-prototype/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "godot-save-load-systems",
+    "name": "godot-save-load-systems",
+    "stage": 3,
+    "category": "Save/Load Persistence (Godot)",
+    "terms": [
+      "godot save",
+      "save load",
+      "save migration"
+    ],
+    "bridge": false,
+    "file": "specialists/godot-save-load-systems/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "bevy-save-load",
+    "name": "bevy-save-load",
+    "stage": 3,
+    "category": "Save/Load Persistence (Bevy)",
+    "terms": [
+      "bevy save",
+      "serde",
+      "ron"
+    ],
+    "bridge": false,
+    "file": "specialists/bevy-save-load/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "nakama-mcp",
+    "name": "nakama-mcp",
+    "stage": 10,
+    "category": "Nakama Self-Hosted MCP",
+    "terms": [
+      "nakama"
+    ],
+    "bridge": true,
+    "file": "specialists/nakama-mcp/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "spacetimedb-mcp-server",
+    "name": "spacetimedb-mcp-server",
+    "stage": 10,
+    "category": "SpacetimeDB MCP Server",
+    "terms": [
+      "spacetimedb mcp",
+      "spacetime reducer"
+    ],
+    "bridge": true,
+    "file": "specialists/spacetimedb-mcp-server/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "game-mcp-spacetime",
+    "name": "game-mcp-spacetime",
+    "stage": 10,
+    "category": "SpacetimeDB Read-Only MCP",
+    "terms": [
+      "spacetime schema",
+      "spacetime inspection"
+    ],
+    "bridge": true,
+    "file": "specialists/game-mcp-spacetime/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "spacetimedb-skills",
+    "name": "spacetimedb-skills (20-skill suite)",
+    "stage": 10,
+    "category": "SpacetimeDB Agent Skills",
+    "terms": [
+      "spacetimedb"
+    ],
+    "bridge": false,
+    "file": "specialists/spacetimedb-skills/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "godot-genre-battle-royale",
+    "name": "godot-genre-battle-royale (100+ Peer ENet)",
+    "stage": 10,
+    "category": "High-Player ENet Server",
+    "terms": [
+      "battle royale",
+      "relevancy"
+    ],
+    "bridge": false,
+    "file": "specialists/godot-genre-battle-royale/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "ue-networking-and-replication",
+    "name": "ue-networking-and-replication",
+    "stage": 10,
+    "category": "UE5 Property Replication",
+    "terms": [
+      "unreal replication",
+      "unreal networking"
+    ],
+    "bridge": false,
+    "file": "specialists/ue-networking-and-replication/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "cloudflare-durable-objects",
+    "name": "durable-objects (Cloudflare)",
+    "stage": 10,
+    "category": "Cloudflare Durable Objects",
+    "terms": [
+      "durable objects",
+      "cloudflare workers"
+    ],
+    "bridge": false,
+    "file": "specialists/cloudflare-durable-objects/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "socket-io-client-mcp",
+    "name": "socket-io-client (MCP)",
+    "stage": 10,
+    "category": "Socket.IO Testing MCP",
+    "terms": [
+      "socket.io",
+      "socket io"
+    ],
+    "bridge": true,
+    "file": "specialists/socket-io-client-mcp/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "dcc-mcp-tracy",
+    "name": "dcc-mcp-tracy",
+    "stage": 11,
+    "category": "Tracy Profiler MCP",
+    "terms": [
+      "tracy"
+    ],
+    "bridge": true,
+    "file": "specialists/dcc-mcp-tracy/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "unreal-insights-mcp-hive",
+    "name": "Unreal-Insights-MCP-Hive",
+    "stage": 11,
+    "category": "Unreal Insights .utrace MCP",
+    "terms": [
+      "insights mcp",
+      "unreal trace"
+    ],
+    "bridge": true,
+    "file": "specialists/unreal-insights-mcp-hive/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "unity-profiler-mcp",
+    "name": "unity-profiler-mcp",
+    "stage": 11,
+    "category": "Unity Profiler MCP",
+    "terms": [
+      "unity profiler",
+      "gc allocation"
+    ],
+    "bridge": true,
+    "file": "specialists/unity-profiler-mcp/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "unity-open-mcp-profiler",
+    "name": "Unity-Open-MCP (profiler_capture)",
+    "stage": 11,
+    "category": "Unity Profiler MCP Tool",
+    "terms": [
+      "unity open mcp",
+      "profiler capture"
+    ],
+    "bridge": true,
+    "file": "specialists/unity-open-mcp-profiler/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "coplaydev-unity-profiler",
+    "name": "MCP for Unity (manage_profiler)",
+    "stage": 11,
+    "category": "Unity Profiler & Memory MCP",
+    "terms": [
+      "manage profiler",
+      "coplay profiler"
+    ],
+    "bridge": true,
+    "file": "specialists/coplaydev-unity-profiler/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "godot-debugging-profiling",
+    "name": "godot-debugging-profiling",
+    "stage": 11,
+    "category": "Godot Profiler & CI QA",
+    "terms": [
+      "godot profiler",
+      "godot debugging"
+    ],
+    "bridge": false,
+    "file": "specialists/godot-debugging-profiling/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "sentry-mcp",
+    "name": "sentry-mcp (@sentry/mcp-server)",
+    "stage": 11,
+    "category": "Sentry Crash Reporting MCP",
+    "terms": [
+      "sentry",
+      "crash triage"
+    ],
+    "bridge": true,
+    "file": "specialists/sentry-mcp/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "game-testing-pranesh",
+    "name": "game-testing (Deterministic QA)",
+    "stage": 11,
+    "category": "Automated Game QA Skill",
+    "terms": [
+      "regression",
+      "automated testing",
+      "deterministic test"
+    ],
+    "bridge": false,
+    "file": "specialists/game-testing-pranesh/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "game-testing-polish",
+    "name": "game-testing-polish",
+    "stage": 11,
+    "category": "Game QA & Release Gates",
+    "terms": [
+      "qa",
+      "playtesting",
+      "polish",
+      "quality gate"
+    ],
+    "bridge": false,
+    "file": "specialists/game-testing-polish/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "godot-game-studio-agent",
+    "name": "godot-game-studio-agent",
+    "stage": 11,
+    "category": "Evidence-Based Godot QA",
+    "terms": [
+      "godot playtest",
+      "godot qa"
+    ],
+    "bridge": false,
+    "file": "specialists/godot-game-studio-agent/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "macos-to-steam-deck",
+    "name": "macos-to-steam-deck",
+    "stage": 11,
+    "category": "Steam Deck / Proton QA",
+    "terms": [
+      "steam deck",
+      "proton"
+    ],
+    "bridge": false,
+    "file": "specialists/macos-to-steam-deck/SKILL.md",
+    "guides": 1
+  },
+  {
+    "id": "linux-platform-security",
+    "name": "linux-platform-security (SteamOS / Proton)",
+    "stage": 11,
+    "category": "SteamOS / Proton Security",
+    "terms": [
+      "steamos",
+      "linux security"
+    ],
+    "bridge": false,
+    "file": "specialists/linux-platform-security/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "game-ci-pipeline",
+    "name": "game-ci-pipeline",
+    "stage": 11,
+    "category": "Game CI/CD Pipeline Skill",
+    "terms": [
+      "ci",
+      "build automation",
+      "ci cd"
+    ],
+    "bridge": false,
+    "file": "specialists/game-ci-pipeline/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "steamworks-mcp",
+    "name": "steamworks-mcp",
+    "stage": 12,
+    "category": "Steamworks & Store Release",
+    "terms": [
+      "steamworks",
+      "steam store"
+    ],
+    "bridge": true,
+    "file": "specialists/steamworks-mcp/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "steam-mcp-sandraschi",
+    "name": "steam-mcp (SteamCMD & Workshop)",
+    "stage": 12,
+    "category": "SteamCMD & Workshop MCP",
+    "terms": [
+      "steamcmd",
+      "steampipe"
+    ],
+    "bridge": true,
+    "file": "specialists/steam-mcp-sandraschi/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "steam-mcp-praeses0",
+    "name": "steam-mcp (Linux Workshop / 74 tools)",
+    "stage": 12,
+    "category": "Steam Library & Workshop MCP",
+    "terms": [
+      "steam workshop",
+      "linux workshop"
+    ],
+    "bridge": true,
+    "file": "specialists/steam-mcp-praeses0/SKILL.md",
+    "guides": 0
+  },
+  {
+    "id": "dcc-itchio",
+    "name": "dcc-itchio (Butler CLI Publishing)",
+    "stage": 12,
+    "category": "itch.io Butler CLI Publishing",
+    "terms": [
+      "butler",
+      "itch io",
+      "itchio"
+    ],
+    "bridge": true,
+    "file": "specialists/dcc-itchio/SKILL.md",
+    "guides": 0
+  }
+]

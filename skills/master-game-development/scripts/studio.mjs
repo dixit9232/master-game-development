@@ -1,3 +1,4 @@
+import {route,instructions,catalog,brief,guides} from './router.mjs'
 import {validate} from './gate.mjs'
 import fs from 'node:fs'
 import path from 'node:path'
@@ -51,6 +52,17 @@ function main(){
   state={version:1,idea,profiles:Object.keys(routes).filter(k=>routes[k].test(idea)),tasks:{},notes:[]}
   phases.forEach(([key,title],i)=>state.tasks[key]={title,deps:i?[phases[i-1][0]]:[],status:'pending'})
  }
+ if(cmd==='guides'){console.log(JSON.stringify(guides(id,args.join(' '))));return}
+ if(cmd==='catalog'){
+  const search=[id,...args].filter(Boolean).join(' ').toLowerCase()
+  console.log(JSON.stringify(catalog.filter(x=>!search||[x.id,x.name,x.category,...x.terms].join(' ').toLowerCase().includes(search)).map(x=>x.id)))
+  return
+ }
+ if(cmd==='read'){console.log(instructions(id));return}
+ if(cmd==='route'){
+  console.log(JSON.stringify(route([id,...args].filter(Boolean).join(' '),state?.idea),null,2))
+  return
+ }
  requireThat(state,'Run init first or restore history from backup')
  const tasks=state.tasks, has=k=>Object.hasOwn(tasks,k)
  function invalidate(key){
@@ -70,6 +82,12 @@ function main(){
  }
  const ready=t=>t.deps.every(k=>tasks[k].status==='verified')
  const t=tasks[id]
+ if(cmd==='brief'){
+  requireThat(has(id)&&t.status==='running','Expected a running task')
+  const assignment=t.assignment||route(t.title,state.idea,id)
+  console.log(JSON.stringify({assignment,procedures:brief(assignment)},null,2))
+  return
+ }
  let failed=false
  if(cmd==='add'){
   const [gate,deplist,...title]=args
@@ -93,6 +111,8 @@ function main(){
    requireThat(ready(t),'Prerequisites incomplete')
    if(cmd==='start'){
     requireThat(t.status!=='verified','Reopen first')
+    const phase=phases.some(([key])=>key===id)?id:''
+    t.assignment=route(args.join(' ')||(phase?'':t.title),state.idea,phase)
     t.status='running';delete t.reason;delete t.check;delete t.inputs
    }else{
     requireThat(t.status==='running','Start task first')
@@ -133,6 +153,8 @@ function main(){
  const entries=Object.entries(tasks)
  console.log(JSON.stringify(cmd==='show'?state:{
   rev:state.rev,recovered,profiles:state.profiles,
+  procedures:cmd==='start'?brief(t.assignment):undefined,
+  assignments:Object.fromEntries(entries.filter(([,v])=>v.status==='running'&&v.assignment).map(([k,v])=>[k,v.assignment])),
   active:entries.filter(([,v])=>!['pending','verified'].includes(v.status)).map(([k,v])=>[k,v.status,v.reason||v.check?.ok]),
   ready:entries.filter(([,v])=>ready(v)&&['pending','stale'].includes(v.status)).map(([k])=>k),
   verified:entries.filter(([,v])=>v.status==='verified').map(([k])=>k),latest:state.notes.slice(-2)

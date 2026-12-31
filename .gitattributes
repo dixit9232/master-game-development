@@ -1,0 +1,2 @@
+skills/master-game-development/library/** -text linguist-vendored
+*.mjs text eol=lf

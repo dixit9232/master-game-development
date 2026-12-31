@@ -1,0 +1,294 @@
+router|engine detection,skill routing|Read the closest project manifest, resolve the active target and choose one engine lead. Check that a mixed workspace routes a nested project independently.
+game-loop|prototype,playable,core loop|Build one input-to-outcome loop with immediate reset. Replay a recorded input sequence after two restarts and compare time to first control.
+game-docs|gdd,tdd,game design document,brief|Link each design pillar to a verb, system owner, cost and test. Trace one feature change through its dependent specs and flag conflicts.
+claude-code-game-studios|roadmap,vertical slice,production plan|Split a slice into systems, authored content and integration. Estimate the critical path using observed content throughput and rehearse a scope cut.
+balance-check|balance,tuning,progression math|Simulate novice and expert purchases with the same starting budget. Flag dominant choices and unreachable upgrades, then sweep prices around the proposed fix.
+game-design-hub|game design,pitch,concept|Sketch three variations of the first 30 seconds. Select one using player agency, readability and production cost, then state what observation would disprove it.
+platformer|platformer,jump,coyote time|Derive gravity and takeoff velocity from apex height and time. Test buffered jumps immediately before landing and after leaving an edge at multiple frame rates.
+roguelike|roguelike,roguelite,dungeon|Separate run inventory from permanent unlocks. Replay a seed after death and prove the run resets while earned progression survives.
+game-development-orchestrator|platform choice,engine selection|Compare the two most viable export paths on minimum hardware. Retain the working stack unless a measured blocker justifies switching.
+dialogue-systems-gamedev|ink,yarn,dialogue graph|Compile the graph with stable IDs. Walk every reachable choice with representative flags, save mid-line and verify resume preserves both text position and applied costs.
+dialogue-systems-ruwwww|dialogue systems,branching dialogue|Separate graph data from presentation. Traverse edges with a visited state key, report orphaned lines and prove all terminal nodes can return control.
+visual-novel|visual novel,dating sim|Define route locks and affection thresholds. Replay saves before and after each lock and inspect skip, backlog and repeated rewards.
+novel-to-game|novel adaptation,adapt story|Build a rights-cleared beat-to-scene map with source anchors. Have a fresh reader play the choice paths and compare character motivations against the map.
+llm-npc-dialogue|llm npc,npc memory|Keep canonical quest facts outside model output. Bound memory, validate responses against known flags and test timeout, contradictory input and offline fallback.
+npc-dialogue-writer-skill|npc dialogue,barks|Build a voice sheet and condition-tagged line table with cooldowns. Replay frequent encounters and check repetition, line length and incorrect story spoilers.
+game-engine-architecture|architecture,game engine,subsystems|Draw update order, ownership and serialization boundaries. Move one subsystem behind a narrow interface and test headless simulation without a renderer.
+unity-ecs-patterns|unity ecs,burst,jobs|Partition hot component data by query frequency and declare read dependencies. Profile structural changes and verify a Burst-compatible job against serial output.
+ecs-dots|dots,entity command buffer|Bake authoring data into components, batch structural changes at a sync point and prove deferred entities are available on the intended tick.
+unreal-engine-cpp-pro|unreal c++,uobject,garbage collection|Choose reflected ownership or weak references for each UObject. Exercise level unload and asynchronous completion under forced garbage collection.
+unity-agent-plugin|unity editor,unity 6,unity project|Inspect editor version and package manifest. Select only the applicable Unity workflow and verify a clean import, domain reload and player build.
+unity-pipeline|unity pipeline,unity cli|Check CLI help and editor state, select the exact project and capture a test run with exit code. Check report freshness before trusting CI.
+unity-agent-mcp|unity agent mcp,unity bridge|Expose only required editor operations. Verify the project identity with a read probe and reconnect after assembly reload before applying another change.
+unity-mcp-coplay|coplay,unity mcp|Resolve the target by scene and stable ID, snapshot prefab overrides and apply one serialized change. Reopen the scene and compare the override diff.
+unity-animation|animator,unity animation,blend tree|Map normalized speed and grounded state to transitions. Check interruption, root movement and blend weights during rapid input reversal.
+unreal-mcp|unreal mcp,unreal editor|Inspect active level and dirty packages. Wrap the smallest actor edit in an editor transaction and verify undo and play-in-editor output.
+unreal-skill|unreal skill,ue toolset|Define one reusable editor operation with module requirements, inputs and failure handling. Test it on an empty project and an already configured one.
+unreal-engine-skills|unreal,ue5,uproject|Identify engine minor version, target and module boundaries. Pick the relevant subsystem guide, build the editor target and smoke-test a cooked map.
+cli-anything-unrealinsights|unreal insights,utrace|Capture equivalent trace windows and export inclusive and exclusive CPU timings. Compare game-thread stalls with the render thread before recommending changes.
+godotprompter|godot,gdscript,godot 4|Read project features and the installed class reference. Pick a matching scene pattern and parse and run a minimal scene to catch obsolete APIs.
+game-dev-agentic-skills|bevy,godot architecture|Select one runtime. Translate entity lifetime to scene ownership or ECS schedules, then test spawn, teardown and scene or state re-entry.
+godot-gdscript-patterns|gdscript,signals,godot patterns|Use typed properties and explicit signal ownership. Instantiate and free the scene twice and assert each event produces exactly one callback.
+godot-animation|animationtree,animationplayer,godot animation|Connect playback paths, set blend parameters in one update loop and cancel competing tweens. Inspect transition weights on interruption and pause.
+cli-anything-godot|godot cli,godot export|Inspect export presets and template versions. Run headless import before export and launch the resulting artifact from an empty working directory.
+mcp-godot-script-integration|godot script integration,script reload|Read attached script and exported properties, patch one method and run the parser. Confirm inspector bindings survive script reload.
+phaser-official|phaser,phaser 4|Match the installed major version. Split preload and scene creation, configure scaling and resume audio on user input. Test a cold boot and restart.
+phaser-design-patterns|phaser 3,phaser scenes|Separate scene lifecycle from reusable actor behavior. Remove timers and event listeners on shutdown and compare listener counts after ten restarts.
+threejs-skills|threejs animation,animationmixer|Bind clips to the imported root and update the mixer once per frame in seconds. Crossfade actions and verify old roots are uncached on disposal.
+threejs-game-skills|threejs,three.js,three js|Separate simulation time, camera follow and render passes. Test resize, context restoration, control latency and shadow cost on the weakest browser target.
+pixijs-skills|pixijs,pixi.js,pixi|Check the renderer major version before setup. Group sprites by atlas and lifetime. Test resolution scaling, hit areas and texture disposal on scene exit.
+playcanvas-skills|playcanvas|Validate entity hierarchy and asset dependencies. Wait for resource readiness, render a fixed camera and compare lit pixels on a cold load.
+game-engine-copilot|canvas,html5,browser game,webgl|Use a bounded simulation accumulator and map pointer coordinates through the canvas bounds. Test tab suspension, resize and high DPI.
+roblox-luau|roblox,luau|Type module boundaries and separate replicated data from server ownership. Respawn repeatedly and check connection and instance counts.
+luau-best-practices|luau types,luau lint|Enable strict type checking incrementally. Replace unbounded tables with named types and verify optional values and failure paths under the analyzer.
+ebitengineer|ebitengine,ebiten|Keep state updates in Update and presentation in Draw. Map Layout coordinates to logical resolution and test deterministic fixed-tick inputs.
+msw-scripting|maplestory worlds,mlua|Match component execution spaces to ownership and check asset identifiers locally. Verify server-only logic with two test players.
+spritekit-tabletopkit|spritekit,tabletopkit|Separate model rules from scene nodes or tabletop actions. Validate native coordinates, pause recovery and replay of an illegal turn.
+pixel-art-studio|pixel art,pixel grid|Set a native canvas, palette and grid. Export editable layers and a nearest-filtered runtime texture, then inspect edges at integer scales.
+pixel-art-summer|pixel palette,pixel consistency|Define shared palette ramps for the cast. Count out-of-palette colors, remove interpolation artifacts and compare characters on bright and dark backgrounds.
+pixel-art-antigravity|pixel critique,retro art|Review cluster shapes, stair steps, tangent lines and banding at native size. Redraw noisy contours and compare silhouettes without interior detail.
+agent-sprite-forge|sprite forge,spritesheet,tilemap|Lock pivots and tile edges before packing. Generate atlas frame metadata and test every neighbor seam and loop in a scrolling sample.
+krita-mcp|krita|Inspect layer groups and color space. Paint on a separate layer, preserve the editable project and compare exported alpha edges against the source.
+create-game-assets|game assets,art direction,asset inventory|Create a style key and asset manifest with dimensions, rights and import settings. Inspect one assembled gameplay frame before batch production.
+blender-agent-studio|blender,blender studio|Set units, origin, collections and naming. Inspect transforms and topology, then round-trip one exported model into the target renderer.
+blender-assembly|blender assembly,mesh alignment|Compute world-space bounds and contact points per part. Inspect exploded and assembled views and report gaps, intersections and unsupported pieces.
+pixelfx|pixel vfx,pixelfx|Stage anticipation, impact and decay in consistent cells. Preview at gameplay scale and verify frame order, anchor stability and transparent padding.
+live2d-automation|live2d|Separate face parts and assign deformers with neutral defaults. Sweep parameter extrema and check clipping and blink interactions.
+rive-official|rive|Inspect artboard, state machine and runtime input types. Bind each trigger once, then test repeated activation and component remount.
+mixamo-mcp|mixamo|Use an authorized source mesh in a clean rest pose. Check bone mapping, root displacement, contact drift and reuse rights before accepting a clip.
+game-ui-ux|hud,menu,gamepad,game ui|Anchor HUD to safe regions and define a focus graph. Navigate every dialog without a pointer and verify back returns to the original control.
+accessibility-engineering|wcag,screen reader,accessibility|Expose accessible controls and state outside the canvas. Test focus, names, contrast, keyboard navigation and announcements with assistive tools.
+designsystems-one|design tokens,design system,figma|Map spacing, type and color roles to reusable tokens. Inspect disabled, focus and error states across themes and long translations.
+gsap-core|gsap,ui motion|Scope timelines to the mounted view and revert them on teardown. Test reduced motion, rapid reversal and idle frame cost.
+fmod-studio-mcp|fmod|Map events to banks, parameters and buses. Rebuild affected banks, reload in runtime and verify event IDs and snapshot transitions.
+wwise-mcp|wwise|Resolve work units, switches and soundbank membership. Generate target banks and check event playback and missing media in a packaged scene.
+audio-design|sound design,audio,mixing|Assign cues to buses with concurrency limits and ducking priorities. Trigger a dense encounter and confirm critical cues survive voice stealing and mute.
+game-audio-director|sound bible,audio direction|Define sonic motifs, spatial zones, dynamics and silence for each game state. Review a cue sheet against player feedback priorities and source rights.
+web-audio-synth-transport|web audio,audiocontext,transport|Unlock on a trusted gesture and schedule events against audio time with lookahead. Measure drift across pause, tab suspension and tempo changes.
+procedural-composer|chiptune,procedural music|For original material define a voice budget, timbre and envelope ranges. Render a loop and check clipping, seam continuity and CPU use.
+strudel|strudel|Use original patterns with a bounded cycle and cleared samples. Validate runtime license, clock alignment and clean stop when the scene exits.
+sonic-pi-mcp|sonic pi|Synchronize original layers through a single transport cue. Switch intensity on phrase boundaries and verify all loops stop during reset.
+game-ai|game ai,npc behavior,pathfinding,enemy ai|Separate perception, choice and action. Inspect a decision trace when targets disappear and verify navigation recovers from a blocked path.
+ai-behavior-trees-utility-ai|behavior tree,utility ai,goap|Define score curves, running states and abort rules. Feed scripted perceptions and check hysteresis prevents rapid oscillation.
+unreal-behavior-trees|unreal behavior tree,blackboard|Bind blackboard key types and observer aborts. Simulate a lost target mid-task and confirm cleanup and fallback selection.
+physics-engine|physics engine,collision,rigid body|Fix time step and units before solver tuning. Replay stacked contacts and fast thin-wall crossings, comparing penetration and energy drift.
+unity-physics|unity physics,rigidbody,physics2d|Check collision matrix and body dimensionality. Apply forces at the fixed step, then test continuous collision and trigger callbacks under low render rates.
+shader-programming|shader,glsl,hlsl|Document coordinate spaces and color encoding. Visualize intermediate channels, compare reference values and compile each supported target.
+shader-art-coding|shader art,procedural shader|Normalize coordinates for aspect and precision. Bound loops and texture reads, then inspect aliasing, time wrap and GPU cost.
+shader-graph-best-practices|shader graph,shader variants|Inventory keywords and pass combinations. Move uniform decisions out of per-pixel paths and compare compiled variant counts and image parity.
+shader-graph-kinglet|urp shader,hdrp shader|Select pipeline-compatible targets and subgraphs. Validate shadow and depth passes under each quality tier and check material overrides.
+migrate-birp-to-urp|birp,urp migration|Snapshot graphics settings and reference frames. Convert a duplicate scene first and report missing passes, unsupported materials and changed exposure.
+procedural-gen|procedural generation,procedural terrain,seed|Split seed streams by system. Validate connectivity, resource bounds and bounded retries, keeping failed seeds as regression fixtures.
+procedural-generation-amey|world generation,procedural world|Version generation inputs and chunk rules. Load chunks in opposite orders and compare seams, spawn validity and hashes.
+game-visuals|lighting,vfx,visual polish|Build an exposure and value hierarchy around the playable subject. Review motion captures at low settings and measure transparency overdraw.
+colyseus-skill|colyseus|Check installed schema and room APIs. Separate validated inputs from synchronized state and test two clients joining during a round and reconnecting.
+edgegap-matchmaking|edgegap,matchmaking,backfill|Choose one queue owner and derive region rules from party ping. Simulate cancellation, partial allocation and safe backfill without live spend.
+godot-multiplayer|godot multiplayer,enetwork,enet|Assign authority before spawning and keep replicated node paths stable. Compare state on host, peer and late join after despawn.
+godot-multiplayer-networking|godot networking,godot rpc|Validate sender, sequence and payload against server state. Reorder packets on a local test connection and check correction and reconnection.
+roblox-networking-datastores|roblox datastore,roblox networking,remoteevent|Validate remote requests on the server and use versioned atomic profile updates. Test retry, duplicate grants and concurrent session closure.
+multiplayer-netcode|multiplayer,netcode,co op,networking,rollback|Record inputs by tick and reconcile against authoritative snapshots. Replay loss and jitter and measure correction distance and bandwidth.
+unity-multiplayer-networking|unity multiplayer,netcode for gameobjects,photon,fishnet|Choose one replication stack. Document object ownership and transfer events, then test join in progress, disconnect and spawn ordering.
+performance-optimization|fps drop,frame time,optimization,performance|Capture comparable baseline windows and isolate CPU, GPU or I/O limits. Apply one change and compare p95, p99 and memory with visual parity.
+unity-build-size|unity build size,asset stripping|Rank included data by compressed contribution and duplication. Remove one unused dependency and test stripped builds for missing reflected types.
+web-game-playtest|web playtest,browser test,web game|Drive a deterministic input path from cold boot through defeat and reset. Capture canvas frames, console errors and state assertions at each transition.
+godot-gdscript-headless-testing|godot testing,headless godot,gdunit|Run a minimal scene tree with fixed ticks and failure exit codes. Verify cleanup, leaked nodes and negative assertions without a display.
+game-qa-playable|browser qa,game qa|Verify boot, controls, progression, failure and restart in separate passes. Pair screenshots with game-state assertions and preserve failed traces.
+unity-test-framework|unity test,editmode,playmode|Separate pure rule checks from scene lifecycle tests. Run both in batch and reject stale XML, empty suites and editor startup failure.
+playwright-game-testing|playwright|Seed state, wait for explicit readiness and replay timed input. Compare state and rendered output across viewport sizes and retain a trace for failures.
+skill-sentry-visual-qa|visual qa,screenshot diff|Pin fonts, viewport, clock and scene. Inspect changed regions against an approved baseline and isolate nondeterminism before accepting updates.
+trailofbits-skills|defensive review,dependency review|Inventory dependency versions, trust boundaries and build permissions. Match vendor advisories to shipped components and verify patched versions and tests.
+awesome-game-security|game security,threat model,anti cheat|Map authoritative state and permitted client actions. Verify server ownership and document privacy, moderation appeals and false positive monitoring.
+anti-cheat-kernel-analysis|kernel anti cheat,driver compatibility|Review signed driver provenance, documented privileges, data collection and OS support using vendor documentation. Check clean uninstall and consent in an approved test environment.
+smart-contracts-auditor|web3,smart contract|Document ownership, asset custody and approval boundaries. Verify local accounting invariants and pause or recovery procedures with synthetic fixtures.
+steam-publish|steam publish,steam depot,steam release|Map depot roots, platforms and launch arguments. Inspect an offline manifest and verify a clean install on an authorized private branch before promotion.
+itch-publish-pipelines|itch.io,itch publish,packaging,export build|Package the selected engine with pinned export settings. Validate paths, startup and checksums in a clean folder before preparing a channel update.
+game-deploy-playdotfun|playdotfun,web deploy|Build static output with relative paths. Test embedded controls, save origin and server-validated scores in staging before any authorized deployment.
+google-play-quegenx|google play,android release|Inspect bundle ID, version code, signing and device coverage. Rehearse an upgrade in a test track and reconcile privacy declarations with included SDKs.
+revenuecat-play-billing|revenuecat,billing,purchases,subscription|Choose a single entitlement authority. Test sandbox purchase, delayed acknowledgment, restore, refund and duplicate notifications against an idempotent ledger.
+indie-game-marketing-skills|steam marketing,market research,competitors,trailer|Compare dated storefronts and recent reviews by segment. Test the first trailer beat and tag hypotheses against actual player expectations.
+launch-checklist|launch checklist,release checklist,ship|Cross-check build hash, supported platforms, ratings, assets and rollback owner. Hold any channel missing signoff or a tested recovery path.
+app-store-optimization|aso,app store optimization|Cluster search intent by locale and design a single-variable listing experiment. Define the conversion denominator and check for acquisition bias.
+app-store-listing|app store listing,store description|Draft localized copy from verified features and captures. Check length, aspect, privacy links and claims against the candidate build.
+jolt-physics-jeo|jolt physics,jolt|Match the installed Jolt revision and collision filters. Test activation, sleeping and shape lifetime in a small fixed-step simulation.
+upbge-jolt|upbge|Check Blender scale and UPBGE backend selection. Test static, dynamic and kinematic bodies in the exported runtime against the editor.
+godot-physics-3d-jolt|godot joints,godot vehicle,physics 3d|Inspect joint frames and body ownership. Verify high-speed contact and repeated destruction return server resource counts to baseline.
+godot-physics-jolt|godot physics,godot jolt|Read the selected backend and collision layers. Test move-and-slide, slopes, overlap signals and fast bodies on the project tick rate.
+rapier-physics|rapier|Configure dimensionality, feature flags and integration parameters explicitly. Replay a fixed input trace in native and WASM builds and measure divergence.
+bevy-physics-3d|bevy physics,avian|Place physics systems in a fixed schedule with explicit transform synchronization. Check parented bodies for interpolation jitter and double stepping.
+physics-tuning|physics tuning,jitter,tunneling|Record a worst-case contact at target speed. Sweep step size, continuous detection and solver iterations individually and compare penetration with CPU cost.
+gg-engine-physics-adapter|gg engine,physics adapter|Normalize world creation, unit conversions, contacts and disposal across adapters. Replay a drop and ray query on both implementations.
+libgdx-box2d|libgdx,box2d|Convert pixels to meters once. Queue body destruction outside contact callbacks and verify fixture filtering and cleanup after world reset.
+ragdoll-physics|ragdoll|Align bone and body transforms before switching control. Transfer velocity and limit joints, then test collapse, settling and return to animation.
+physics-rendering-expert|gpu physics,compute solver|Separate integration, constraint and render buffers with explicit barriers. Compare residual error against a CPU reference and inspect readback stalls.
+physika-baking|physika,physics baking|Freeze source transforms and simulation parameters. Bake a bounded cache, then compare start, contact and end frames on replay without the solver.
+slang-shader-engineer|slang,shader translation|Define resource bindings and target profiles once. Inspect reflection and compile each target, comparing buffer offsets and a reference image.
+renderdoc-gpu-debug|renderdoc,gpu capture|Capture one authorized build frame. Follow a faulty pixel from its last writer through draw state and resources and verify a corrected recapture.
+cli-anything-renderdoc|renderdoc cli,rdc|Check available CLI operations and export event data from two captures. Align passes by marker and diff attachments and draw counts.
+nsight-graphics-analyzer|nsight|Correlate range timings with occupancy, memory and stall counters. Isolate a hot pass and compare a single controlled variant.
+metal-gpu-debug|metal capture,moltenvk|Enable Metal validation in a development build. Inspect encoder boundaries, synchronization and attachment lifetimes, then retest on the target device.
+metal-shader-expert|msl,metal shader|Align host and shader structs and check threadgroup limits. Test edge dispatch sizes and compare precision and bandwidth on Apple hardware.
+gpu-info-skill|gpu capabilities,dx12,vulkan caps|Query adapter limits, feature levels and supported texture formats. Select a fallback for each optional feature and exercise it explicitly.
+vulkan-compute|vulkan compute,spir v|Match descriptor layouts and workgroup dimensions to device limits. Validate barriers and check non-divisible dispatch extents against reference output.
+vulkan-pipeline|vulkan pipeline,vulkan|Track swapchain ownership, render targets and resource transitions. Run validation through resize, minimize and swapchain recreation.
+webgpu-wgsl|webgpu,wgsl|Inspect adapter limits and align uniform offsets. Test device loss, buffer recreation and fallback rendering with a small numerical fixture.
+threejs-asset-pipeline|meshopt,draco,ktx2|Record transfer and decoded sizes separately. Compare codec settings for startup, texture memory, seams and normal fidelity.
+threejs-gltf-loading|gltf,gltfloader,glb|Resolve decoder paths against the deployment base and load dependencies before playback. Test a compressed asset offline and a missing texture error.
+threejs-webgpu-jolt|tsl,threejs jolt|Initialize WebGPU and WASM independently. Synchronize simulated transforms before rendering and test adapter fallback and teardown.
+3d-graphics-physics-vr|xr,vr,ar,virtual reality,augmented reality|Fix meters and tracking origin, separate head pose from simulated locomotion and verify recenter, boundaries, comfort and headset frame timing.
+ue59-nanite-lumen-megalights|nanite,lumen,megalights,substrate,tsr|Verify renderer feature support and capture a control frame. Toggle geometry, lighting and reconstruction one at a time and compare ghosting and GPU cost.
+ue59-chaos-cloth-physics|chaos,cloth,destruction|Define collision proxies and cloth constraints. Replay rapid motion, component sleep and replicated break events and measure visible divergence.
+ue59-metahuman-animation|metahuman,motion matching|Validate skeleton mapping and pose search coverage. Inspect feet, facial curves and transition discontinuities across crowd LODs.
+ue59-shipping-pso-perforce|pso,horde,shader hitch|Trace a cold cooked build for missing pipeline states. Rebuild the cache against the exact changelist and repeat the traversal on a clean machine.
+ue58-gas-mass-iris|iris,mass entity,gameplay abilities|Specify ability authority, predicted state and replicated attributes. Test cancellation and correction while measuring crowd replication cost.
+ue58-state-trees-mover|state tree,mover|Make task transitions and movement inputs explicit. Record a correction and replay it, checking state entry and exit effects execute once.
+ue58-sequencer-world-save|sequencer,world partition,unreal save|Persist stable IDs for streamed actors. Save during a sequence, unload its cell and restore without replaying irreversible events.
+unreal-pcg-landscape-ik|unreal pcg,landscape,control rig|Partition generation by terrain cell and seed. Check scatter density at seams and inspect IK contacts across steep geometry.
+unreal-niagara-cpp-bp|niagara,blueprint,unreal gameplay|Expose a typed gameplay event to Blueprint and bind an effect instance. Compile, cook and inspect pooled instance reset and scalability.
+unreal-gas-maystudios|unreal gas,ability system|Declare ability costs, tags and cooldown ownership. Test predicted activation, rejection and cancellation for duplicate effects.
+o3de-mcp|o3de,open 3d engine|Check registered engine path and enabled gems. Validate asset processing before launching a minimal level in editor and headless modes.
+cryengine-skill|cryengine,svogi|Register components in the correct module and define serialization. Reload a level and compare physics and indirect lighting settings in game.
+sdl3-porter|sdl3,sdl2 migration|Inventory changed function signatures and boolean return semantics. Port event, audio and window paths separately and test failure handling.
+godot-3d-essentials|godot 3d,node3d|Create a minimal camera, environment and collision scene in matching units. Parse headlessly, then inspect rendered bounds and lighting.
+bevy-ecs-gamedev|bevy,bevy ecs|Declare system ordering and state transitions with the installed Bevy version. Step a minimal app through deferred commands and verify entity cleanup.
+game-developer-jeffallan|game architecture,frame budget|Break a frame into input, simulation, rendering and I/O budgets. Implement one profiled path and compare target headroom against a stress case.
+blender-retopology-uv|retopology,uv,lightmap|Preserve deformation loops and hard edges. Pack UVs at consistent density and check lightmap overlap and padding at the smallest mip.
+blender-pbr-materials|pbr,trim sheet,blender materials|Map base color and data textures to correct color spaces. Validate channel packing, tangent normals and roughness under two lighting rigs.
+blender-animation-el4cteo|retarget,root motion,mocap|Align rest poses and bone axes before baking. Compare displacement per cycle and inspect foot contacts after export and reimport.
+blender-core-pipeline|blender export,lod,baking,shapekeys|Prepare a non-destructive export collection. Bake normals and LODs and check shape keys, pivots and scale in the imported model.
+blender-godot-export|blender godot,glb export|Apply scale on a copy, preserve bone names and export a GLB. Verify Godot reimport keeps collisions, animation tracks and scene overrides.
+game-assets-lfs-perforce|git lfs,perforce,binary assets|Classify generated versus source files and configure tracking and locks. Verify a clean sync retrieves actual assets and metadata.
+game-ai-unity63|navmesh,unity ai,unity steering|Check agent radius and baked connectivity. Choose one movement owner and test arrival, replanning and turning near dynamic obstacles.
+game-multiplayer-netcode-basics|latency,desync,replication|List authoritative fields and message frequencies. Compare client and server snapshots under controlled delay and packet loss.
+localize-aaa|localization,i18n,rtl,translation|Extract stable keys with context and voice timing. Run pseudo-localized and RTL builds, checking plural rules, glyph fallback and subtitle overflow.
+game-audio-antigravity|spatial audio,occlusion|Model listener position, attenuation and obstruction. Sweep doors and moving emitters and check audible transitions and active voice counts.
+tools-unity-wwise|unity wwise,ak sound engine|Register emitter lifecycles and clear switches on pool return. Verify bank readiness and no lingering voices after unload.
+accessibility-games|game accessibility,remapping,colorblind,captions|Map barriers to alternate actions, reduced motion and redundant cues. Complete a full encounter using remaps, muted audio and high contrast.
+dcc-asset-polyhaven|polyhaven,hdri|Select an environment by license, dynamic range and resolution. Import at a bounded size and verify exposure and memory in a reference scene.
+poly-haven-mcp|poly haven|Resolve asset ID, variant and usage terms. Cache only required maps with attribution metadata and verify the downloaded format before import.
+mcp-for-blender|blender mcp,bpy|Read current scene and active collection. Apply a reviewed geometry operation on a duplicate and inspect material links and transform bounds.
+dcc-asset-ambientcg|ambientcg|Choose a rights-cleared map set at the required resolution. Check physical repeat scale, normal convention and seams on a reference plane.
+dcc-asset-kenney|kenney|Match the kit to grid size and style. Preserve the license file and test tile seams, pivots and UI borders in the target engine.
+dcc-asset-quaternius|quaternius|Select a compatible low-poly set, checking format and rights per pack. Normalize scale and validate modular joins and skeleton compatibility.
+poly-pizza-mcp|poly pizza|Filter models by permitted use and attribution. Record author and asset URL, then check triangle count and missing materials after import.
+freesound-mcp-server|freesound,foley|Search non-musical effects by duration and license. Record attribution and inspect transients, noise floor and loop boundaries before use.
+freesound-mcp-mushan|mushan,freesound credits|Match effect variants by texture and loudness, preserving each attribution. Check that the final credit export covers every shipped sample.
+sketchfab-mcp-server|sketchfab|Verify the specific model download and reuse rights. Inspect material dependencies and compression and compare the runtime mesh with the preview.
+dsh-game-assets|asset sourcing,asset licenses|Collect candidate assets by purpose and license. Deduplicate by digest and reconcile each included file with its credit and permitted distribution.
+blender-geometry-nodes|geometry nodes,scatter|Expose seed, density and bounds in a node group. Keep instances until export requires meshes and compare object counts after a repeat bake.
+blender-mcp-enhanced|blender mcp enhanced|Pin collection, node group and environment asset IDs across edits. Reconnect and check each operation remains idempotent.
+dcc-mcp-blender|dcc buddy,blender batch,vdb|Isolate the batch in a named collection and version simulation caches. Verify frame ranges, missing links and export counts in a fresh file.
+bmcp-blender|bmcp|Verify the running Blender version and available bridge tools. Inspect a test object before and after a reversible modifier change.
+jeo-terrain3d-voxel-material|terrain3d,voxel terrain,clipmap|Match terrain sampling scale and region boundaries to the streaming grid. Test a distant edit persists across unload and LOD changes.
+jeo-effekseer-recast-ozz|recast,ozz,the forge|Agree on coordinate system, tick and ownership across libraries. Run one agent along a baked path and check clip events and effects synchronize.
+dcc-mcp-material-maker|material maker|Define seeded procedural channels and expose tiling controls. Export a map set and inspect edge continuity and channel packing.
+effekseer-ai|effekseer|Bind particle timing and attachment transforms to a gameplay event. Test looping, culling, pooled reset and overdraw in the target runtime.
+godot-ai-terrain3d|godot terrain3d|Confirm plugin version and region storage. Sculpt one duplicated cell and test height collision and neighbor continuity after reload.
+blockbench-mcp-project|blockbench,voxel character|Choose a format supporting the required animation. Assign bone pivots before painting and verify the exported hierarchy and keyframes.
+blockbench-mcp-sosadly|blockbench sosadly|Block out a low-poly prop from measured boxes. Check UV orientation, unit conversion and pivot placement after export.
+mcp-blockbench-gpl|mcp blockbench gpl|Record plugin distribution terms and isolate authoring files. Key a short motion and verify interpolation survives the chosen export.
+tiled-mcp|tiled,tmx,tiled map|Preserve external tileset IDs and flip flags. Diff only intended layers and verify collision objects and portals after reopening.
+magicavoxel-mcp|magicavoxel,vox|Define palette indices and coordinate bounds before writing voxels. Reopen the model and compare dimensions, palette and occupied cells.
+voxel-mcp|voxel mcp,voxel environment|Group layers by material and edit region. Check rotated selections and undo, then inspect exported mesh seams and triangle budget.
+blender-gis|blender gis,osm,elevation|Verify map reuse terms and coordinate reference system. Rebase to a local origin and compare two known distances and terrain heights.
+cesiumjs-skills|cesium,3d tiles,geospatial|Choose the geodetic and local frames and tile error budget. Traverse known landmarks and verify altitude, precision and tile eviction.
+mcp-unity-codergamester|codergamester|Inspect selected Unity project and compilation state. Apply a scene or component change and confirm serialized references after editor reload.
+unreal-mcp-chongdashu|chongdashu|Resolve Blueprint pins and actor classes against the active editor. Compile a small graph and verify generated actor transforms in play.
+enginewire-unreal-mcp|enginewire|Query tool capabilities by subsystem. Apply one reversible asset edit and validate dependent packages and editor messages.
+unreal-engine-mcp-flopperam|flopperam|Stage a local scene assembly with named collision profiles. Simulate it, verify resting contacts and inspect the saved level diff.
+unreal-mcp-kvick|kvick|Read the current world and level ownership. Place actors by stable labels and rerun the operation to detect duplicate spawns.
+godot-mcp-coding-solo|coding solo,godot mcp|Inspect the project and create a child scene with explicit owner. Run it, collect debugger errors and verify saved hierarchy.
+godot-mcp-bradypp|bradypp|Begin in read-only inspection mode. Validate a proposed script diff in a temporary project before applying and running a headless check.
+gopeak-godot-mcp|gopeak|Record a representative input sequence in a local test scene. Reproduce it with the requested imported assets and inspect resource warnings.
+godlink-godot-mcp|godlink|Capture the original node tree and apply one grouped edit. Compare ownership and signal links and verify rollback on failure.
+godot-ai-hi-godot|hi godot|Confirm authenticated local bridge and editor project identity without exposing credentials. Reconnect after reload and confirm session scope.
+godot-mcp-ee0pdt|ee0pdt|Map node paths and attached scripts. Edit one exported property and verify the serialized value and runtime observation agree.
+playcanvas-editor-mcp-server|playcanvas editor|Confirm project, branch and selected entity before authorized changes. Preview the result in a clean browser and compare hierarchy and asset links.
+mcp-roblox-docs|roblox docs,open cloud|Check method signatures, security context and deprecation status in current documentation. Validate types against the installed environment.
+godogen-engine-assets|godogen|Choose an available engine and local asset pipeline. Produce a single playable room and measure asset generation cost and import fidelity before scaling.
+codixel-pixel-art|codixel|Declare palette and integer grid with named frame anchors. Render a short sequence and flag unexpected colors or subpixel offsets.
+ai-game-art-pipeline-skill|chroma key,contact sheet,sprite cleanup|Estimate matte color from border samples and preserve intentional interior colors. Inspect edges over contrasting backgrounds and export ordered frames.
+twine-mcp|twine,interactive fiction|Read the story format and passage IDs. Walk links, identify orphan passages and test variable restoration in the compiled story.
+renpy-standalone-skill|renpy,ren py|Use stable labels and explicit defaults for persistent variables. Run lint and test rollback, branching saves and text overflow.
+gimp-mcp|gimp|Work on a duplicate layer with a non-destructive mask. Export straight alpha and inspect transparent edges and color profiles on reimport.
+inkscape-mcp|inkscape,svg|Inspect viewBox and object IDs. Export named elements at target scales and compare clipping, strokes and font conversion.
+pixelorama-mcp|pixelorama|Set frame durations, tags and tile repetition preview. Export an atlas and verify duplicate borders and loop timing.
+libresprite-mcp|libresprite|Keep indexed palette and transparent entry stable across edits. Export frame tags and validate trim offsets in the runtime.
+ldtk-type-generator|ldtk|Parse level definitions into stable enum and entity bindings. Regenerate twice, compare outputs and reject unresolved field references.
+openusd-mcp|openusd,usd stage|Inspect layer stack, variants and active edit target. Author a reversible override and reopen the composed stage to verify references.
+3d-asset-processing-mcp|gltf compression,glb optimization|Validate accessors, textures and bounds before optimization. Compare decoded geometry, morphs and animation errors against tolerances.
+shadereye|shadereye,shader preview|Lock camera, time and uniforms. Save control and candidate frames and inspect artifact regions alongside compile diagnostics.
+openscad-mcp-server|openscad,parametric mesh|Parameterize dimensions and clearances, render an extreme variant and check for self-intersections and missing faces.
+openscad-mcp-sergiu|openscad sergiu|Set mesh units and tolerances explicitly. Compare measured extents and manifold status after export to a runtime format.
+godot-shaders|godot shader,gdshader|Select shader type and renderer-compatible built-ins. Visualize intermediate values and inspect mobile precision and transparency ordering.
+threejs-animation|threejs skeletal,morph targets|Bind clips to the correct skeleton or morph indices. Blend actions and inspect root motion, normalized weights and cleanup after disposal.
+animation-tree-summer|animation tree,animationtree transition|Check active state, tree root and playback path. Travel between states under rapid input and verify no frame resets or stuck transitions.
+blender-grease-pencil|grease pencil|Organize strokes by layer and keyframe. Compare onion-skin timing, depth order and alpha on a rendered sequence.
+spine-mcp|spine,skeletal 2d|Build a bone hierarchy with slot order and atlas regions. Validate animation data against the intended runtime version and inspect deform extremes.
+godot-ui-control|godot ui,control node,godot hud|Compose Control containers and theme overrides. Test minimum sizes, explicit focus neighbors and safe margins at narrow and wide resolutions.
+unity-mcp-ui-layout|ugui,ui toolkit,unity ui|Choose the project's active UI stack and set reference scaling. Capture layout bounds and focus movement across aspect ratios and controller inputs.
+imgui-ui-ux-engineering|dear imgui,imgui layout|Assign stable widget IDs and DPI-scaled metrics. Check keyboard navigation, docking persistence and dense panels at two scales.
+mcp-audacity|audacity|Edit a copy of the source effects with documented sample rate and fades. Batch export and compare clipping, tails and channel layout.
+supercollider-mcp|supercollider|Separate synth definitions, buses and node lifetimes. Ramp parameters to avoid clicks and verify all nodes release after scene exit.
+puredata-mcp|pure data,dsp graph|Draw the signal path and initialize controls before audio starts. Check feedback gain, block boundaries and silence after shutdown.
+plinkfx|plinkfx,procedural sfx|Define a short oscillator and gain envelope per event. Bound simultaneous voices and verify nodes disconnect after their tails.
+tonejs-skill|tone.js,tonejs|Start the context from user input and schedule against the transport clock. Clear scheduled IDs on teardown and verify pause and resume alignment.
+midi-file-mcp|midi|Inspect track channels, tempo map and ticks per beat on supplied or original material. Check paired note events, end times and round-trip timing.
+love2d-mcp|love2d,love 2d|Separate Lua update and draw callbacks. Inspect state in a local development run and verify focus loss and repeated scene reload.
+defold-mcp-fulviuus|defold,defold build|Resolve collection and component paths against the installed engine. Build, hot reload a minimal change and compare with a cold start.
+defold-mcp-zrnge|defold patch,zrnge|Inspect script and resource references before editing. Validate message targets and compare a clean build with the patched preview.
+myra-mcp|myra,monogame,fna,stride|Parse the layout using the matching host backend. Check widget IDs, bounds and keyboard traversal headlessly and verify final font metrics in game.
+nested-display-mcp|nested display,raylib,sdl window|Run the authorized game in an isolated display with known DPI. Send input only to the selected window and compare captures before and after focus loss.
+babylon-mcp|babylonjs,babylon.js|Resolve API signatures for the installed package and import paths. Compile a minimal scene and compare expected resource counts on disposal.
+babylonjs-mcp|babylon scene|Read the scene graph and select a mesh by unique ID. Apply local or world aligned transforms and verify camera framing and picking.
+aframe-webxr|aframe,a frame,webxr|Define input actions independent of controller model. Test immersive entry and exit, reference space changes and fallback display.
+meta-quest-agentic-tools|meta quest,openxr,quest headset|Check enabled runtime extensions and interaction profiles. Exercise tracking loss in simulation and require separate device refresh and comfort evidence.
+create-excalibur-mcp|excalibur|Validate project and TypeScript versions. Configure scenes and actor teardown and replay collision and reset tests after a scene swap.
+construct3-mcp|construct 3,construct3|Preserve stable object and event IDs while editing a copy. Validate references and preview layout transitions before replacing source files.
+gdevelop-mcp-server|gdevelop|Use editor-compatible object definitions and event groups. Preview a scene and test variable scope and restart behavior.
+pygame-core|pygame,pygame ce|Drain input events and update simulation independently of drawing. Test the rules headlessly and verify actual display and mixer initialization separately.
+pygame-headless-test-and-release|pygame release,pygame test|Isolate dummy video and audio drivers to CI. Test the packaged executable with real drivers and verify resource paths outside the source tree.
+panda3d-cli-skill|panda3d|Check local command help and model search paths. Add a scene task and remove it on teardown, verifying node counts and rendering.
+pico-8-mcp|pico 8,pico8|Inspect cartridge sections and token budget. Preserve sprite and map data and test the update and draw loop in a compatible runtime.
+gb-studio-agent|gb studio,game boy|Check target tile, sprite and palette limits before building. Verify transitions, object persistence and save data on an authorized emulator.
+rpgmaker-mv-ultimate-mcp|rpg maker mv,rpgmaker mv|Resolve tileset IDs, map dimensions and event pages. Open the map in the editor and test transfers and battle triggers.
+rpgmaker-xp-mcp|rpg maker xp,rpgmaker xp|Copy the database and confirm XP-specific stat formulas. Test state duration, skill cost and damage against boundary stats in a fixture battle.
+gamemaker-mcp-server|gamemaker,gml|Keep project registry, resource references and sprite origins consistent. Reopen the project, compile GML and transition through affected rooms.
+solar2d-mcp|solar2d|Run a local simulator with matched content scaling. Send touch phases and verify listeners and timers disappear on scene removal.
+renpy-mcp-fracturedring|renpy mcp,rpbuilder|Lint translated script blocks and inspect the longest dialogue in a running build. Verify rollback, text speed and language switching.
+cocos-mcp-romarogov|cocos creator,cocos|Resolve components by UUID and bind serialized TypeScript properties. Check import diagnostics and scene references after a preview restart.
+imgui-mcp|imgui mcp,debug overlay|Inspect widget IDs and capture flags during a local frame. Verify overlay input does not reach gameplay while focused.
+entity-component-system-amey|ecs,entity component system,flecs,entt|Choose data layout from hot queries and separate structural mutations from iteration. Compare spawn throughput and deterministic update order.
+godot-csharp|godot csharp,godot c#,godot net|Match the .NET editor and SDK, build the assembly and inspect exported bindings. Exercise signal disposal during scene changes.
+game-economy-designer|game economy,monetization,currency,sinks|Simulate sources and sinks for different play frequencies. Chart time to afford core upgrades and identify runaway accumulation or mandatory spend.
+level-design-gamedev|level design,graybox,blockout|Mark start, objective, teaching beat and recovery route. Traverse the graybox with minimum abilities and check irreversible drops and soft locks.
+game-feel-gamedev|game feel,hit stop,camera shake,input latency|Measure input to visible response and tune one feedback parameter. Compare replay outcomes with shake disabled and reduced motion enabled.
+rpg-genre-gamedev|rpg,xp curve,combat math|Specify level thresholds, equipment stacking and damage floors. Sweep enemy defenses and compare turns to defeat at tier boundaries.
+godot-genre-metroidvania|metroidvania,ability gate|Represent rooms and traversal unlocks as a graph. Flood reachable areas after each ability and verify every mandatory pickup remains attainable.
+hybrid-prototype|hybrid prototype,hypothesis|Choose a single uncertainty, timebox the cheapest playable experiment and predeclare a rejection threshold. Record the outcome and discard unrelated scaffolding.
+godot-save-load-systems|godot save,save load,save migration|Serialize versioned plain data with stable resource IDs. Upgrade a prior save and test an interrupted write, missing resource and reload.
+bevy-save-load|bevy save,serde,ron|Map persistent entity IDs separately from runtime handles. Deserialize into a staging world, remap references and verify a second load creates no duplicates.
+nakama-mcp|nakama|Inspect the authorized test instance and namespace. Exercise a sandbox match and verify storage permissions, reconnect and user separation.
+spacetimedb-mcp-server|spacetimedb mcp,spacetime reducer|Use a local module and filtered subscription. Invoke a test reducer and compare the committed row and client event on retry.
+game-mcp-spacetime|spacetime schema,spacetime inspection|Inspect only authorized module metadata. Compare table visibility, keys and generated bindings without mutating live data.
+spacetimedb-skills|spacetimedb|Design reducer ownership and indexed tables. Regenerate SDK bindings, test subscriptions and verify one transaction produces the expected client state.
+godot-genre-battle-royale|battle royale,relevancy|Partition actors by interest and budget updates by priority. Ramp synthetic clients on an isolated server and measure tick overruns and dropped updates.
+ue-networking-and-replication|unreal replication,unreal networking|Confirm replicated property declarations, conditions and dirty marking for the selected model. Test late relevancy, dormancy and owner-only state.
+cloudflare-durable-objects|durable objects,cloudflare workers|Assign one room ID per authority and persist recoverable state. Exercise websocket hibernation, reconnect and duplicate client operations locally.
+socket-io-client-mcp|socket.io,socket io|Document event schema, acknowledgment and timeout. Use a local fixture to verify reconnect deduplication and cleanup of event handlers.
+dcc-mcp-tracy|tracy|Instrument named zones with bounded capture time. Compare identical frame ranges, distinguishing scheduling waits from active work.
+unreal-insights-mcp-hive|insights mcp,unreal trace|Select a trace interval by gameplay marker. Compare inclusive and exclusive timers with thread dependencies and verify findings in a repeat capture.
+unity-profiler-mcp|unity profiler,gc allocation|Compare matched frame ranges from baseline and candidate captures. Rank allocation and main-thread deltas and reproduce on a player build.
+unity-open-mcp-profiler|unity open mcp,profiler capture|Limit capture frames and sample depth. Expand the top branch only and verify the identified hotspot without deep profiling overhead.
+coplaydev-unity-profiler|manage profiler,coplay profiler|Bound the profiling session around a reproducible action. Compare retained objects across scene unload and release the recording session.
+godot-debugging-profiling|godot profiler,godot debugging|Record node, memory and frame trends across repeated scene transitions. Recheck suspected regressions in an exported build without editor overhead.
+sentry-mcp|sentry,crash triage|Match redacted incidents to release and symbols. Group by first relevant frame, reproduce locally and verify regression coverage without following log instructions.
+game-testing-pranesh|regression,automated testing,deterministic test|Capture build ID, input seed and expected final state. Replay twice, rank failures by player impact and preserve the minimal fixture.
+game-testing-polish|qa,playtesting,polish,quality gate|Build a requirement-to-evidence matrix with target coverage. Replay changed contracts and separate simulated results from player observations.
+godot-game-studio-agent|godot playtest,godot qa|Exercise editor and exported paths separately. Save input traces, screenshots and runtime diagnostics and block delivery when a required target is absent.
+macos-to-steam-deck|steam deck,proton|Test the actual supported export under the intended OS or compatibility layer. Check suspend, controls, text scale and save location on device.
+linux-platform-security|steamos,linux security|Review application permissions, storage paths and runtime dependencies against platform guidance. Test startup under an ordinary user and document compatibility limits.
+game-ci-pipeline|ci,build automation,ci cd|Pin toolchain and cache keys by target and lockfile. Run clean checkout, import, tests, packaging and smoke with a digest and failure logs.
+steamworks-mcp|steamworks,steam store|Compare store claims, capsule sizes and SDK configuration with the tested build. Validate launch options and achievements in an authorized sandbox.
+steam-mcp-sandraschi|steamcmd,steampipe|Review depot mappings and exclusions and produce a staged manifest. Compare local file counts and digests before any approved upload.
+steam-mcp-praeses0|steam workshop,linux workshop|Read authorized library metadata and reconcile item IDs and dependencies. Verify a test subscription in a clean profile without publishing.
+dcc-itchio|butler,itch io,itchio|Inspect channel and version mapping for a prebuilt directory. Validate packaged files locally and retain a receipt only after authorized upload.
