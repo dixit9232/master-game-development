@@ -1,5 +1,9 @@
 # Persistent workflow
 
+For a new project follow [managed planning and evidence](management.md). Existing v1 and v2 ledgers remain readable. Use `S next` and its returned action on older projects. Older tasks use the compatibility commands below. New managed tasks, including feature additions, use step and a generated template. Keep the same history directory. The recovery protocol applies to both.
+
+## Legacy task commands
+
 Use one ledger per project root. S denotes the bundled script in SKILL.md. Commands take literal arguments. Replace example names with project inputs.
 
 ```sh
@@ -18,7 +22,7 @@ S reopen migration
 
 A new task becomes a prerequisite of the named gate. The third argument lists comma-separated task IDs or - for none. Add a parent before its children. Example hierarchy is qa → migration → inventory. Use lowercase IDs. Start a blocked task to retry. Start a running task again only to discard its previous check. Check runs one reviewed executable with arguments, no shell, up to 30 minutes. Use a project test script to aggregate suites. On Windows use node with a script path for npm wrappers. Check without file arguments omits the -- separator. Prefer listing stable source, test, lock and build-manifest inputs. Hashing reads each file into memory, so track a small verified digest manifest for large assets. Keep secrets out of command arguments, notes and evidence.
 
-A failed check persists its exit code and cannot pass. For every built-in milestone pass requires the JSON gate report below as its first file. Custom tasks accept ordinary evidence. Pass binds nonempty project files to a successful check. Include the gate report, tested build digest and relevant outputs. Commands enforce sequencing, file integrity and exit codes. The agent must assess relevance, report contents and review quality. For documentation gates run a concrete validator for required sections, broken references, missing decisions and unresolved assumptions. For manual gates also validate the recorded observations against thresholds. Never use a no-op command. Do not rewrite earlier evidence files during unrelated tasks.
+A failed check persists its exit code and cannot pass. For every built-in milestone pass requires the JSON gate report below as its first file. Only legacy custom tasks accept ordinary evidence. Pass binds nonempty project files to a successful check. Include the gate report, tested build digest and relevant outputs. Commands enforce sequencing, file integrity and exit codes. The agent must assess relevance, report contents and review quality. For documentation gates run a concrete validator for required sections, broken references, missing decisions and unresolved assumptions. For manual gates also validate the recorded observations against thresholds. Never use a no-op command. Do not rewrite earlier evidence files during unrelated tasks.
 
 Status reports computed stale work and dependents when tracked files change. Show provides the full state. Untracked edits, newly added sources, remote settings and toolchain changes require manual comparison. Record a build manifest and compare before every resume. Keep stable design contracts separate from evolving implementation. Reopen from the first impacted decision, retaining unrelated valid branches.
 
@@ -53,7 +57,7 @@ Write one report per task. Use the schema below with real values from the curren
 
 After real tests run `S check prototype qa/report.json qa/replay.log -- node <skill-directory>/scripts/gate.mjs prototype qa/report.json` then `S pass prototype qa/report.json qa/replay.log`. Include additional stable input paths before --. Use the same pattern for other gates. Only mark pass after substantive review.
 
-## Specialist assignments
+## Legacy specialist assignments
 
 An existing v1 ledger remains readable. Start a ready task with a compact focus if its title is too broad. Start returns the procedures and writes the selection to tasks[ID].assignment. Brief is read-only and uses the stored IDs even if local project detection later changes. For older running tasks without an assignment it computes a recommendation. Note the selected IDs before proceeding. Check current files and versions again on resume. Reopen the affected task when its implementation contracts change.
 
@@ -67,7 +71,7 @@ S note routing "focus | unity-mcp-ui-layout via native editor | bridge unavailab
 
 Use the actual task report to distinguish assigned, applied, substituted and blocked work. For example, a menu test can list the selected UI skill, the observed focus sequence, platform and build, capture path, missed controls and next fix. Supplying a guide does not constitute a successful test. Preserve the full evidence files when transferring projects.
 
-## Choosing and resuming work
+## Choosing and resuming legacy work
 
 Run `S next` to inspect the next action. It favors a ready running task, then stale work, then pending work. For equally ready candidates the number of downstream tasks breaks ties. This is a scheduling hint. Check priority, budget and actual changes first. If no task is available, review blocked IDs and the complete flag. Do not reopen a finished gate just to produce work.
 

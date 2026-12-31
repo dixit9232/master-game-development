@@ -181,3 +181,9 @@ export function guides(id,query){
  const lock=library??=JSON.parse(fs.readFileSync(new URL('library/lock.json',home)))
  return lock.filter(x=>x.entries.includes(id)&&norm(x.source).includes(norm(query))).map(x=>'library/'+x.path)
 }
+
+// Shared by the managed planner and the compatibility CLI.
+export {detect,mentioned,positive,norm,has,leads}
+export function engineFor(id){
+ return index.find(x=>x.row.id===id)?.target??engines.find(e=>leads[e]===id)??null
+}

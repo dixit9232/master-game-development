@@ -1,9 +1,9 @@
 {
   "name":"master-game-development",
-  "version":"2.1.0",
+  "version":"3.0.0",
   "description":"Project-local game production skill and checkpoint runner",
   "bin":{"game-studio":"install.mjs"},
   "files":["install.mjs","skills"],
-  "scripts":{"test":"node --test","build":"node tools/build.mjs && node tools/report.mjs"},
+  "scripts":{"benchmark":"node tools/benchmark.mjs","test":"node --test","build":"node tools/build.mjs && node tools/report.mjs"},
   "engines":{"node":">=18"}
 }
