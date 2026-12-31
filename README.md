@@ -1,6 +1,6 @@
 # Master Game Development
 
-One master skill manages **294 specialist workflows across 12 disciplines**. [Browse the complete coverage matrix](COVERAGE.md). Start with a pitch, resume a production build or investigate one failing mechanic. The agent selects relevant guides and tools. A dependency-free Node runner records decisions, tracks prerequisites and invalidates changed evidence.
+One master skill manages **494 specialist workflows across 12 disciplines**. [Browse the complete coverage matrix](COVERAGE.md). Start with a pitch, resume a production build or investigate one failing mechanic. The agent selects relevant guides and tools. A dependency-free Node runner records decisions, tracks prerequisites and invalidates changed evidence.
 
 ## Install or upgrade
 
@@ -17,8 +17,8 @@ The command upgrades unchanged files from v1, preserves extra files, and reports
 ### What gets installed
 
 - One [master](skills/master-game-development/SKILL.md) with a dependency-free router, checkpoint runner and evidence validator.
-- One task-specific `specialists/<directory-id>/SKILL.md` for **each of the 294 rows**. These are local implementations, including adapter instructions for editor bridges. Keeping them within the master lets it load only the relevant procedures. The twelve directory groups describe disciplines, while the eight production milestones describe when work is checked.
-- **746 pinned upstream skill documents from 88 repositories** supporting 167 of those entries, with [source paths, hashes and licenses](skills/master-game-development/library/lock.json). Suites may contribute multiple guides, and some entries share them. The other 127 entries use locally written procedures only. Directory descriptions and upstream version or verification claims are historical metadata.
+- One task-specific `specialists/<directory-id>/SKILL.md` for every entry in the original 294-row directory and [200 additions](RESEARCH.md). These are local implementations, including adapter instructions for editor bridges. Keeping them within the master lets it load only the relevant procedures. The twelve directory groups describe disciplines, while the eight production milestones describe when work is checked.
+- **1,073 pinned documents from 118 repositories** (1,048 skill guides and 25 PixiJS reference pages) supporting 320 of those entries, with [source paths, hashes and licenses](skills/master-game-development/library/lock.json). Suites may contribute multiple guides, and some entries share them. The other 174 entries use locally written procedures only. Directory descriptions and upstream version or verification claims are historical metadata.
 - No third-party setup scripts, editor plugins, MCP servers, engines, paid APIs, accounts or credentials are provisioned. The agent checks the environment before using a live integration and records unavailable capabilities. Security workflows focus on defensive assurance. A local procedure does not guarantee parity with every upstream feature.
 
 ## Start a game
@@ -29,7 +29,7 @@ The skill directs the agent to research the opportunity, document assumptions, p
 
 ## How the master selects work
 
-The agent starts each ready task with its objective. The script ranks the phase, task terms, project markers and engine, persists up to five selected IDs and returns their procedures. It reads only the needed guides. The agent handles tooling, applies the procedures and records outcomes in gate evidence. Routing is heuristic and should be checked against project constraints. A specific ID resolves exactly.
+The agent starts each ready task with its objective. For example, a Unity co-op tower defense request with save slots and navigation gets separate specialists for waves, persistence, multiplayer and pathfinding. Each selection has a reason, and additional matches are saved for later pages. The router checks common exclusions and prioritizes engine-specific matches over generic alternatives. The script ranks the phase, task terms, project markers and engine, persists up to five selected IDs and returns their procedures. It reads only the needed guides. The agent handles tooling, applies the procedures and records outcomes in gate evidence. Routing is heuristic and should be checked against project constraints. A specific ID resolves exactly.
 
 These optional commands inspect the library from a project with a Codex or all-host install. No initialization is required for lookups.
 
@@ -45,11 +45,12 @@ node .agents/skills/master-game-development/scripts/studio.mjs guides godotpromp
 For the default install, run these commands from the game root after the agent initializes the ledger.
 
 ```sh
+node .agents/skills/master-game-development/scripts/studio.mjs next
 node .agents/skills/master-game-development/scripts/studio.mjs status
 node .agents/skills/master-game-development/scripts/studio.mjs show
 ```
 
-Ask the next agent to resume from the latest valid checkpoint. Transfer .game-studio/history with the source, build manifests, evidence and assets using trusted storage. Never publish private research, access tokens or player data. See the [workflow and report schema](skills/master-game-development/references/workflow.md) for manual operation, concurrent updates and recovery.
+The read-only `next` command prioritizes running, then stale, then pending tasks whose prerequisites have passed. Within a group it favors work with the most downstream dependencies. It lists blockers and never starts work by itself. To load additional saved matches for a running task, use `brief TASK 2` with its ID. Ask the next agent to resume from the latest valid checkpoint. Transfer .game-studio/history with the source, build manifests, evidence and assets using trusted storage. Never publish private research, access tokens or player data. See the [workflow and report schema](skills/master-game-development/references/workflow.md) for manual operation, concurrent updates and recovery.
 
 ## How the skill works
 
@@ -70,4 +71,4 @@ The host agent performs research, engineering, playtesting coordination and tool
 
 ## Maintaining the catalog
 
-[Directory metadata](tools/directory.json) contains the 294 records in source order. [Workflows](tools/workflows.txt) pairs each ID with routing terms and an individual procedure. Edit these inputs, extend engine or task rules in [router.mjs](skills/master-game-development/scripts/router.mjs) and run `npm run build` and `npm test`. To compare against the original upload run `node tools/check-html.mjs "/path/to/Pasted text.txt"` from a checkout. The comparison parses data without executing the page. The nine marketplace listings, risk notes and ecosystem gaps are separate from the SKILLS array.
+[Directory metadata](tools/directory.json) contains the 294 records in source order. [Workflows](tools/workflows.txt) pairs each ID with routing terms and an individual procedure. [Expansion data](tools/expansion.json) stores the extra workflows. [Research](RESEARCH.md) reports public release downloads and skills.sh installs separately. Edit these inputs, extend engine or task rules in [router.mjs](skills/master-game-development/scripts/router.mjs) and run `npm run build` and `npm test`. To compare against the original upload run `node tools/check-html.mjs "/path/to/Pasted text.txt"` from a checkout. The comparison parses data without executing the page. The nine marketplace listings, risk notes and ecosystem gaps are separate from the SKILLS array.

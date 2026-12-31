@@ -1,8 +1,8 @@
 # Directory coverage
 
-The 294 rows below follow the uploaded directory. Each opens an installed local specialist. Guide counts are linked upstream documents, shared between rows where applicable. Source labels and verification status in the input are directory claims. No external bridge or engine is bundled.
+The 494 workflows include all 294 original entries and [200 additions](RESEARCH.md). Each opens an installed local specialist. Guide counts are linked upstream documents, shared between rows where applicable. Source labels and verification status in the input are directory claims. No external bridge or engine is bundled.
 
-## 1. Ideation & Game Design (15)
+## 1. Ideation & Game Design (25)
 
 | Directory entry | Installed ID | Guides | Source |
 |---|---|---:|---|
@@ -21,6 +21,16 @@ The 294 rows below follow the uploaded directory. Each opens an installed local 
 | rpg (Progression & Combat Math) | [rpg-genre-gamedev](skills/master-game-development/specialists/rpg-genre-gamedev/SKILL.md) | 1 | [Link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/genres/rpg/SKILL.md) |
 | godot-genre-metroidvania | [godot-genre-metroidvania](skills/master-game-development/specialists/godot-genre-metroidvania/SKILL.md) | 1 | [Link](https://github.com/thedivergentai/Game-Dev-Agentic-Skills/blob/main/skills/godot-genre-metroidvania/SKILL.md) |
 | hybrid-prototype | [hybrid-prototype](skills/master-game-development/specialists/hybrid-prototype/SKILL.md) | 1 | [Link](https://github.com/striderZA/OpenCodeGameStudios/blob/main/.agents/skills/hybrid-prototype/SKILL.md) |
+| card-game | [card-game](skills/master-game-development/specialists/card-game/SKILL.md) | 1 | [Link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/genres/card-game/SKILL.md) |
+| fps-shooter | [fps-shooter](skills/master-game-development/specialists/fps-shooter/SKILL.md) | 1 | [Link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/genres/fps-shooter/SKILL.md) |
+| puzzle | [puzzle](skills/master-game-development/specialists/puzzle/SKILL.md) | 1 | [Link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/genres/puzzle/SKILL.md) |
+| survival-crafting | [survival-crafting](skills/master-game-development/specialists/survival-crafting/SKILL.md) | 1 | [Link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/genres/survival-crafting/SKILL.md) |
+| tower-defense | [tower-defense](skills/master-game-development/specialists/tower-defense/SKILL.md) | 1 | [Link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/genres/tower-defense/SKILL.md) |
+| game-jam | [game-jam](skills/master-game-development/specialists/game-jam/SKILL.md) | 1 | [Link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/workflows/game-jam/SKILL.md) |
+| prototype-fast | [prototype-fast](skills/master-game-development/specialists/prototype-fast/SKILL.md) | 1 | [Link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/workflows/prototype-fast/SKILL.md) |
+| roblox-simulator-economy | [roblox-simulator-economy](skills/master-game-development/specialists/roblox-simulator-economy/SKILL.md) | 1 | [Link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/other-engines/roblox-simulator-economy/SKILL.md) |
+| msw-planning | [msw-planning](skills/master-game-development/specialists/msw-planning/SKILL.md) | 0 | [Link](https://github.com/MSW-Git/msw-ai-coding-plugins-official/blob/4de4f1166414beaeb2a46223b1b9e528517c824e/plugins/msw-maker-base-skill/skills/msw-planning/SKILL.md) |
+| threejs-game-director | [threejs-game-director](skills/master-game-development/specialists/threejs-game-director/SKILL.md) | 1 | [Link](https://github.com/majidmanzarpour/threejs-game-skills/blob/def2d5b2525bde4cfc1a4f4be33049f7a09c60c9/skills/threejs-game-director/SKILL.md) |
 
 ## 2. Storytelling & Narrative (8)
 
@@ -35,7 +45,7 @@ The 294 rows below follow the uploaded directory. Each opens an installed local 
 | twine-mcp | [twine-mcp](skills/master-game-development/specialists/twine-mcp/SKILL.md) | 0 | [Link](https://github.com/Unveil-gg/twine-mcp) |
 | renpy (standalone skill) | [renpy-standalone-skill](skills/master-game-development/specialists/renpy-standalone-skill/SKILL.md) | 0 | [Link](https://github.com/banjtheman/renpy_mcp_server/blob/main/README.md) |
 
-## 3. Core Programming & Architecture (12)
+## 3. Core Programming & Architecture (19)
 
 | Directory entry | Installed ID | Guides | Source |
 |---|---|---:|---|
@@ -51,8 +61,15 @@ The 294 rows below follow the uploaded directory. Each opens an installed local 
 | entity-component-system (Flecs / EnTT / Bevy) | [entity-component-system-amey](skills/master-game-development/specialists/entity-component-system-amey/SKILL.md) | 1 | [Link](https://github.com/Amey-Thakur/AI-SKILLS/blob/main/skills/game-development/entity-component-system/SKILL.md) |
 | godot-save-load-systems | [godot-save-load-systems](skills/master-game-development/specialists/godot-save-load-systems/SKILL.md) | 1 | [Link](https://github.com/thedivergentai/Game-Dev-Agentic-Skills/blob/main/skills/godot-save-load-systems/SKILL.md) |
 | bevy-save-load | [bevy-save-load](skills/master-game-development/specialists/bevy-save-load/SKILL.md) | 1 | [Link](https://github.com/thedivergentai/Game-Dev-Agentic-Skills/blob/main/skills/bevy-save-load/SKILL.md) |
+| camera-systems | [camera-systems](skills/master-game-development/specialists/camera-systems/SKILL.md) | 1 | [Link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/disciplines/camera-systems/SKILL.md) |
+| input-systems | [input-systems](skills/master-game-development/specialists/input-systems/SKILL.md) | 1 | [Link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/disciplines/input-systems/SKILL.md) |
+| save-systems | [save-systems](skills/master-game-development/specialists/save-systems/SKILL.md) | 1 | [Link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/disciplines/save-systems/SKILL.md) |
+| unity-scriptableobjects | [unity-scriptableobjects](skills/master-game-development/specialists/unity-scriptableobjects/SKILL.md) | 1 | [Link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/unity/unity-scriptableobjects/SKILL.md) |
+| pixijs-math | [pixijs-math](skills/master-game-development/specialists/pixijs-math/SKILL.md) | 1 | [Link](https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/math.md) |
+| pixijs-ticker | [pixijs-ticker](skills/master-game-development/specialists/pixijs-ticker/SKILL.md) | 1 | [Link](https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/ticker.md) |
+| roblox-architecture | [roblox-architecture](skills/master-game-development/specialists/roblox-architecture/SKILL.md) | 1 | [Link](https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/core/roblox-architecture/SKILL.md) |
 
-## 4. Game Engines (73)
+## 4. Game Engines (133)
 
 | Directory entry | Installed ID | Guides | Source |
 |---|---|---:|---|
@@ -78,7 +95,7 @@ The 294 rows below follow the uploaded directory. Each opens an installed local 
 | pixijs & pixijs-3d | [pixijs-skills](skills/master-game-development/specialists/pixijs-skills/SKILL.md) | 3 | [Link](https://github.com/pixijs/pixijs-skills) |
 | playcanvas/skills | [playcanvas-skills](skills/master-game-development/specialists/playcanvas-skills/SKILL.md) | 16 | [Link](https://github.com/playcanvas/skills) |
 | game-engine (awesome-copilot) | [game-engine-copilot](skills/master-game-development/specialists/game-engine-copilot/SKILL.md) | 1 | [Link](https://github.com/github/awesome-copilot/blob/main/skills/game-engine/SKILL.md) |
-| roblox-luau | [roblox-luau](skills/master-game-development/specialists/roblox-luau/SKILL.md) | 1 | [Link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/other-engines/roblox-luau/SKILL.md) |
+| roblox-luau | [roblox-luau](skills/master-game-development/specialists/roblox-luau/SKILL.md) | 2 | [Link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/other-engines/roblox-luau/SKILL.md) |
 | luau-best-practices | [luau-best-practices](skills/master-game-development/specialists/luau-best-practices/SKILL.md) | 0 | [Link](https://claudemarketplaces.com/skills/category/game-dev) |
 | ebitengineer | [ebitengineer](skills/master-game-development/specialists/ebitengineer/SKILL.md) | 1 | [Link](https://github.com/danicat/gcuk26/blob/main/.agents/skills/ebitengineer/SKILL.md) |
 | msw-scripting (Official 6-skill suite) | [msw-scripting](skills/master-game-development/specialists/msw-scripting/SKILL.md) | 0 | [Link](https://claudemarketplaces.com/skills/category/game-dev) |
@@ -129,8 +146,68 @@ The 294 rows below follow the uploaded directory. Each opens an installed local 
 | renpy-mcp (RPBuilder) | [renpy-mcp-fracturedring](skills/master-game-development/specialists/renpy-mcp-fracturedring/SKILL.md) | 0 | [Link](https://github.com/fracturedring/renpy-mcp) |
 | cocos-mcp (RomaRogov) | [cocos-mcp-romarogov](skills/master-game-development/specialists/cocos-mcp-romarogov/SKILL.md) | 0 | [Link](https://github.com/RomaRogov/cocos-mcp) |
 | godot-csharp | [godot-csharp](skills/master-game-development/specialists/godot-csharp/SKILL.md) | 1 | [Link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/godot/godot-csharp/SKILL.md) |
+| ebitengine-game | [ebitengine-game](skills/master-game-development/specialists/ebitengine-game/SKILL.md) | 1 | [Link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/ebitengine/ebitengine-game/SKILL.md) |
+| godot-2d-movement | [godot-2d-movement](skills/master-game-development/specialists/godot-2d-movement/SKILL.md) | 1 | [Link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/godot/godot-2d-movement/SKILL.md) |
+| godot-gdscript | [godot-gdscript](skills/master-game-development/specialists/godot-gdscript/SKILL.md) | 1 | [Link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/godot/godot-gdscript/SKILL.md) |
+| godot-nodes-scenes | [godot-nodes-scenes](skills/master-game-development/specialists/godot-nodes-scenes/SKILL.md) | 1 | [Link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/godot/godot-nodes-scenes/SKILL.md) |
+| godot-resources | [godot-resources](skills/master-game-development/specialists/godot-resources/SKILL.md) | 1 | [Link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/godot/godot-resources/SKILL.md) |
+| godot-signals-groups | [godot-signals-groups](skills/master-game-development/specialists/godot-signals-groups/SKILL.md) | 1 | [Link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/godot/godot-signals-groups/SKILL.md) |
+| godot-tilemap | [godot-tilemap](skills/master-game-development/specialists/godot-tilemap/SKILL.md) | 1 | [Link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/godot/godot-tilemap/SKILL.md) |
+| defold-core | [defold-core](skills/master-game-development/specialists/defold-core/SKILL.md) | 1 | [Link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/other-engines/defold-core/SKILL.md) |
+| love2d-core | [love2d-core](skills/master-game-development/specialists/love2d-core/SKILL.md) | 1 | [Link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/other-engines/love2d-core/SKILL.md) |
+| roblox-characters | [roblox-characters](skills/master-game-development/specialists/roblox-characters/SKILL.md) | 1 | [Link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/other-engines/roblox-characters/SKILL.md) |
+| roblox-studio-workflow | [roblox-studio-workflow](skills/master-game-development/specialists/roblox-studio-workflow/SKILL.md) | 1 | [Link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/other-engines/roblox-studio-workflow/SKILL.md) |
+| unity-csharp-scripting | [unity-csharp-scripting](skills/master-game-development/specialists/unity-csharp-scripting/SKILL.md) | 1 | [Link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/unity/unity-csharp-scripting/SKILL.md) |
+| unity-input-system | [unity-input-system](skills/master-game-development/specialists/unity-input-system/SKILL.md) | 1 | [Link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/unity/unity-input-system/SKILL.md) |
+| unity-tilemap-2d | [unity-tilemap-2d](skills/master-game-development/specialists/unity-tilemap-2d/SKILL.md) | 1 | [Link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/unity/unity-tilemap-2d/SKILL.md) |
+| unreal-enhanced-input | [unreal-enhanced-input](skills/master-game-development/specialists/unreal-enhanced-input/SKILL.md) | 1 | [Link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/unreal/unreal-enhanced-input/SKILL.md) |
+| phaser-core | [phaser-core](skills/master-game-development/specialists/phaser-core/SKILL.md) | 1 | [Link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/web-engines/phaser-core/SKILL.md) |
+| pixijs-rendering | [pixijs-rendering](skills/master-game-development/specialists/pixijs-rendering/SKILL.md) | 1 | [Link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/web-engines/pixijs-rendering/SKILL.md) |
+| threejs-scene-setup | [threejs-scene-setup](skills/master-game-development/specialists/threejs-scene-setup/SKILL.md) | 1 | [Link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/web-engines/threejs-scene-setup/SKILL.md) |
+| threejs-fundamentals | [threejs-fundamentals](skills/master-game-development/specialists/threejs-fundamentals/SKILL.md) | 1 | [Link](https://github.com/CloudAI-X/threejs-skills/blob/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-fundamentals/SKILL.md) |
+| threejs-loaders | [threejs-loaders](skills/master-game-development/specialists/threejs-loaders/SKILL.md) | 1 | [Link](https://github.com/CloudAI-X/threejs-skills/blob/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-loaders/SKILL.md) |
+| threejs-react-three-fiber | [threejs-react-three-fiber](skills/master-game-development/specialists/threejs-react-three-fiber/SKILL.md) | 1 | [Link](https://github.com/CloudAI-X/threejs-skills/blob/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-react-three-fiber/SKILL.md) |
+| threejs-webxr | [threejs-webxr](skills/master-game-development/specialists/threejs-webxr/SKILL.md) | 1 | [Link](https://github.com/CloudAI-X/threejs-skills/blob/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-webxr/SKILL.md) |
+| pixijs-application | [pixijs-application](skills/master-game-development/specialists/pixijs-application/SKILL.md) | 1 | [Link](https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/application.md) |
+| pixijs-core-concepts | [pixijs-core-concepts](skills/master-game-development/specialists/pixijs-core-concepts/SKILL.md) | 1 | [Link](https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/core-concepts.md) |
+| pixijs-assets | [pixijs-assets](skills/master-game-development/specialists/pixijs-assets/SKILL.md) | 1 | [Link](https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/assets.md) |
+| pixijs-scene-container | [pixijs-scene-container](skills/master-game-development/specialists/pixijs-scene-container/SKILL.md) | 1 | [Link](https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/scene-container.md) |
+| pixijs-scene-core-concepts | [pixijs-scene-core-concepts](skills/master-game-development/specialists/pixijs-scene-core-concepts/SKILL.md) | 1 | [Link](https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/scene-core-concepts.md) |
+| pixijs-create | [pixijs-create](skills/master-game-development/specialists/pixijs-create/SKILL.md) | 1 | [Link](https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/create.md) |
+| pixijs-environments | [pixijs-environments](skills/master-game-development/specialists/pixijs-environments/SKILL.md) | 1 | [Link](https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/environments.md) |
+| pixijs-migration-v8 | [pixijs-migration-v8](skills/master-game-development/specialists/pixijs-migration-v8/SKILL.md) | 1 | [Link](https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/migration-v8.md) |
+| unity-cli | [unity-cli](skills/master-game-development/specialists/unity-cli/SKILL.md) | 0 | [Link](https://github.com/Unity-Technologies/skills/blob/e1193de643289528359b5a59369f51e9ec9e2db5/skills/unity-cli/SKILL.md) |
+| unity-package-management | [unity-package-management](skills/master-game-development/specialists/unity-package-management/SKILL.md) | 0 | [Link](https://github.com/Unity-Technologies/skills/blob/e1193de643289528359b5a59369f51e9ec9e2db5/skills/unity-package-management/SKILL.md) |
+| new-unity-project | [new-unity-project](skills/master-game-development/specialists/new-unity-project/SKILL.md) | 0 | [Link](https://github.com/Unity-Technologies/skills/blob/e1193de643289528359b5a59369f51e9ec9e2db5/skills/new-unity-project/SKILL.md) |
+| unity-build-live-game | [unity-build-live-game](skills/master-game-development/specialists/unity-build-live-game/SKILL.md) | 0 | [Link](https://github.com/Unity-Technologies/skills/blob/e1193de643289528359b5a59369f51e9ec9e2db5/skills/build-live-game/SKILL.md) |
+| unity-generate-editor-search-query | [unity-generate-editor-search-query](skills/master-game-development/specialists/unity-generate-editor-search-query/SKILL.md) | 0 | [Link](https://github.com/Unity-Technologies/skills/blob/e1193de643289528359b5a59369f51e9ec9e2db5/skills/generate-editor-search-query/SKILL.md) |
+| msw-search | [msw-search](skills/master-game-development/specialists/msw-search/SKILL.md) | 0 | [Link](https://github.com/MSW-Git/msw-ai-coding-plugins-official/blob/4de4f1166414beaeb2a46223b1b9e528517c824e/plugins/msw-maker-base-skill/skills/msw-search/SKILL.md) |
+| msw-avatar | [msw-avatar](skills/master-game-development/specialists/msw-avatar/SKILL.md) | 0 | [Link](https://github.com/MSW-Git/msw-ai-coding-plugins-official/blob/4de4f1166414beaeb2a46223b1b9e528517c824e/plugins/msw-maker-base-skill/skills/msw-avatar/SKILL.md) |
+| msw-combat-system | [msw-combat-system](skills/master-game-development/specialists/msw-combat-system/SKILL.md) | 0 | [Link](https://github.com/MSW-Git/msw-ai-coding-plugins-official/blob/4de4f1166414beaeb2a46223b1b9e528517c824e/plugins/msw-maker-base-skill/skills/msw-combat-system/SKILL.md) |
+| msw-packages | [msw-packages](skills/master-game-development/specialists/msw-packages/SKILL.md) | 0 | [Link](https://github.com/MSW-Git/msw-ai-coding-plugins-official/blob/4de4f1166414beaeb2a46223b1b9e528517c824e/plugins/msw-maker-base-skill/skills/msw-packages/SKILL.md) |
+| roblox-camera | [roblox-camera](skills/master-game-development/specialists/roblox-camera/SKILL.md) | 1 | [Link](https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/gameplay/roblox-camera/SKILL.md) |
+| roblox-input | [roblox-input](skills/master-game-development/specialists/roblox-input/SKILL.md) | 1 | [Link](https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/gameplay/roblox-input/SKILL.md) |
+| roblox-studio-mcp | [roblox-studio-mcp](skills/master-game-development/specialists/roblox-studio-mcp/SKILL.md) | 1 | [Link](https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/tools/roblox-studio-mcp/SKILL.md) |
+| roblox-tooling | [roblox-tooling](skills/master-game-development/specialists/roblox-tooling/SKILL.md) | 1 | [Link](https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/tools/roblox-tooling/SKILL.md) |
+| roblox-studio-production | [roblox-studio-production](skills/master-game-development/specialists/roblox-studio-production/SKILL.md) | 23 | [Link](https://github.com/EL4CTEO/roblox-skills/tree/1cf65e4ca987b65ba2705f8ce6901aa66fc44d42) |
+| develop-web-game | [develop-web-game](skills/master-game-development/specialists/develop-web-game/SKILL.md) | 1 | [Link](https://github.com/openai/skills/blob/0ed635aad23fb73b98f75e0f99f407ffcaeba4ea/skills/.curated/develop-web-game/SKILL.md) |
+| opengame | [opengame](skills/master-game-development/specialists/opengame/SKILL.md) | 2 | [Link](https://github.com/nexu-io/opengame/tree/8b497f8fa76efedcfa763bd20bb793b12366e5a9) |
+| react-three-fiber | [react-three-fiber](skills/master-game-development/specialists/react-three-fiber/SKILL.md) | 1 | [Link](https://github.com/freshtechbro/claudedesignskills/blob/1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd/.claude/skills/react-three-fiber/SKILL.md) |
+| threejs-webgl | [threejs-webgl](skills/master-game-development/specialists/threejs-webgl/SKILL.md) | 1 | [Link](https://github.com/freshtechbro/claudedesignskills/blob/1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd/.claude/skills/threejs-webgl/SKILL.md) |
+| unity-cli-loop | [unity-cli-loop](skills/master-game-development/specialists/unity-cli-loop/SKILL.md) | 10 | [Link](https://github.com/hatayama/unity-cli-loop/tree/4f1ae27a7c7ee03a11902ad650b1988aa1a3c029) |
+| ivanmurzak-unity-mcp | [ivanmurzak-unity-mcp](skills/master-game-development/specialists/ivanmurzak-unity-mcp/SKILL.md) | 0 | [Link](https://github.com/IvanMurzak/Unity-MCP/tree/02e4b0c182c3d2e24ed2556c70b2ea2d3fd32f4d) |
+| ue-mcp | [ue-mcp](skills/master-game-development/specialists/ue-mcp/SKILL.md) | 6 | [Link](https://github.com/db-lyon/ue-mcp/tree/8089ae133eeeda1020383a2594bae972b4409089) |
+| roqer | [roqer](skills/master-game-development/specialists/roqer/SKILL.md) | 0 | [Link](https://github.com/S4US/Roqer/tree/c6499a9199b382992010e774be0afbeeb2c754da) |
+| fennara-godot-ai | [fennara-godot-ai](skills/master-game-development/specialists/fennara-godot-ai/SKILL.md) | 0 | [Link](https://github.com/fennaraOfficial/fennara-godot-ai/tree/0abbac3b3a1cb46bbce4f90e8cebc6a3e5d61ec6) |
+| genex-desktop | [genex-desktop](skills/master-game-development/specialists/genex-desktop/SKILL.md) | 5 | [Link](https://github.com/genex-games/genex-desktop/tree/77dbc676ae9fe3964bb5ff3a0ee6f93645656a12) |
+| unreal-api-mcp | [unreal-api-mcp](skills/master-game-development/specialists/unreal-api-mcp/SKILL.md) | 0 | [Link](https://github.com/fuatcankoseoglu/unreal-api-mcp/tree/b3d7b750c6ba7d1a7c2ddf040ce6928395c61f12) |
+| hybridindie-godot-mcp | [hybridindie-godot-mcp](skills/master-game-development/specialists/hybridindie-godot-mcp/SKILL.md) | 3 | [Link](https://github.com/hybridindie/godot-mcp/tree/d94bc827d18d2050ccdecc0fcfc0974fcbd256fe) |
+| isuzu-unity-cli | [isuzu-unity-cli](skills/master-game-development/specialists/isuzu-unity-cli/SKILL.md) | 1 | [Link](https://github.com/isuzu-shiranui/UnityMCP/blob/8b120305b68489fb5fa30ec3b448434e08b90ad3/isuzu-unity-cli/skills/isuzu-unity-cli/SKILL.md) |
+| godot-mcp-native | [godot-mcp-native](skills/master-game-development/specialists/godot-mcp-native/SKILL.md) | 1 | [Link](https://github.com/yurineko73/Godot-MCP-Native/blob/c237a705c7362c55a9e09cc2e5f8076fdfa6c0e4/skills/gdmcp/SKILL.md) |
+| unreal-monolith | [unreal-monolith](skills/master-game-development/specialists/unreal-monolith/SKILL.md) | 0 | [Link](https://github.com/tumourlove/monolith/tree/cdd0dafca22337bcc35af6bd842226c1b8bcb434) |
+| godot-mcp-toolkit | [godot-mcp-toolkit](skills/master-game-development/specialists/godot-mcp-toolkit/SKILL.md) | 0 | [Link](https://github.com/NPGameDev/godot-mcp-toolkit/tree/3ae2d2d0c7ffca159bd1e67ffcb3e5d195018672) |
 
-## 5. 2D & 3D Asset Creation (50)
+## 5. 2D & 3D Asset Creation (93)
 
 | Directory entry | Installed ID | Guides | Source |
 |---|---|---:|---|
@@ -184,8 +261,51 @@ The 294 rows below follow the uploaded directory. Each opens an installed local 
 | OpenSCAD-MCP-Server | [openscad-mcp-server](skills/master-game-development/specialists/openscad-mcp-server/SKILL.md) | 0 | [Link](https://github.com/jhacksman/OpenSCAD-MCP-Server) |
 | openscad-mcp (sergiudanstan) | [openscad-mcp-sergiu](skills/master-game-development/specialists/openscad-mcp-sergiu/SKILL.md) | 0 | [Link](https://github.com/sergiudanstan/openscad-mcp) |
 | godot-shaders | [godot-shaders](skills/master-game-development/specialists/godot-shaders/SKILL.md) | 1 | [Link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/godot/godot-shaders/SKILL.md) |
+| threejs-textures | [threejs-textures](skills/master-game-development/specialists/threejs-textures/SKILL.md) | 1 | [Link](https://github.com/CloudAI-X/threejs-skills/blob/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-textures/SKILL.md) |
+| threejs-exporters | [threejs-exporters](skills/master-game-development/specialists/threejs-exporters/SKILL.md) | 1 | [Link](https://github.com/CloudAI-X/threejs-skills/blob/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-exporters/SKILL.md) |
+| pixijs-scene-graphics | [pixijs-scene-graphics](skills/master-game-development/specialists/pixijs-scene-graphics/SKILL.md) | 1 | [Link](https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/scene-graphics.md) |
+| pixijs-scene-sprite | [pixijs-scene-sprite](skills/master-game-development/specialists/pixijs-scene-sprite/SKILL.md) | 1 | [Link](https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/scene-sprite.md) |
+| pixijs-color | [pixijs-color](skills/master-game-development/specialists/pixijs-color/SKILL.md) | 1 | [Link](https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/color.md) |
+| pixijs-html-source | [pixijs-html-source](skills/master-game-development/specialists/pixijs-html-source/SKILL.md) | 1 | [Link](https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/html-source.md) |
+| unity-sprite-editor | [unity-sprite-editor](skills/master-game-development/specialists/unity-sprite-editor/SKILL.md) | 0 | [Link](https://github.com/Unity-Technologies/skills/blob/e1193de643289528359b5a59369f51e9ec9e2db5/skills/sprite-editor/SKILL.md) |
+| unity-manage-sprite-atlas | [unity-manage-sprite-atlas](skills/master-game-development/specialists/unity-manage-sprite-atlas/SKILL.md) | 0 | [Link](https://github.com/Unity-Technologies/skills/blob/e1193de643289528359b5a59369f51e9ec9e2db5/skills/manage-sprite-atlas/SKILL.md) |
+| unity-sprite-segment-3x3grid | [unity-sprite-segment-3x3grid](skills/master-game-development/specialists/unity-sprite-segment-3x3grid/SKILL.md) | 0 | [Link](https://github.com/Unity-Technologies/skills/blob/e1193de643289528359b5a59369f51e9ec9e2db5/skills/sprite-segment-3x3grid/SKILL.md) |
+| msw-painter | [msw-painter](skills/master-game-development/specialists/msw-painter/SKILL.md) | 0 | [Link](https://github.com/MSW-Git/msw-ai-coding-plugins-official/blob/4de4f1166414beaeb2a46223b1b9e528517c824e/plugins/msw-maker-base-skill/skills/msw-painter/SKILL.md) |
+| msw-sprite-ruid | [msw-sprite-ruid](skills/master-game-development/specialists/msw-sprite-ruid/SKILL.md) | 0 | [Link](https://github.com/MSW-Git/msw-ai-coding-plugins-official/blob/4de4f1166414beaeb2a46223b1b9e528517c824e/plugins/msw-maker-base-skill/skills/msw-sprite-ruid/SKILL.md) |
+| roblox-building | [roblox-building](skills/master-game-development/specialists/roblox-building/SKILL.md) | 1 | [Link](https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/gameplay/roblox-building/SKILL.md) |
+| blender-modeling | [blender-modeling](skills/master-game-development/specialists/blender-modeling/SKILL.md) | 1 | [Link](https://github.com/RobLe3/cc-blender-skill/blob/a2634b588e80265e796aa53f8ab178d75105c2af/plugin/skills/blender-modeling/SKILL.md) |
+| blender-materials | [blender-materials](skills/master-game-development/specialists/blender-materials/SKILL.md) | 1 | [Link](https://github.com/RobLe3/cc-blender-skill/blob/a2634b588e80265e796aa53f8ab178d75105c2af/plugin/skills/blender-materials/SKILL.md) |
+| blender-export | [blender-export](skills/master-game-development/specialists/blender-export/SKILL.md) | 1 | [Link](https://github.com/RobLe3/cc-blender-skill/blob/a2634b588e80265e796aa53f8ab178d75105c2af/plugin/skills/blender-export/SKILL.md) |
+| blender-rendering | [blender-rendering](skills/master-game-development/specialists/blender-rendering/SKILL.md) | 1 | [Link](https://github.com/RobLe3/cc-blender-skill/blob/a2634b588e80265e796aa53f8ab178d75105c2af/plugin/skills/blender-rendering/SKILL.md) |
+| blender-uv-texturing | [blender-uv-texturing](skills/master-game-development/specialists/blender-uv-texturing/SKILL.md) | 1 | [Link](https://github.com/RobLe3/cc-blender-skill/blob/a2634b588e80265e796aa53f8ab178d75105c2af/plugin/skills/blender-uv-texturing/SKILL.md) |
+| blender-lighting | [blender-lighting](skills/master-game-development/specialists/blender-lighting/SKILL.md) | 1 | [Link](https://github.com/RobLe3/cc-blender-skill/blob/a2634b588e80265e796aa53f8ab178d75105c2af/plugin/skills/blender-lighting/SKILL.md) |
+| blender-cameras | [blender-cameras](skills/master-game-development/specialists/blender-cameras/SKILL.md) | 1 | [Link](https://github.com/RobLe3/cc-blender-skill/blob/a2634b588e80265e796aa53f8ab178d75105c2af/plugin/skills/blender-cameras/SKILL.md) |
+| blender-web-pipeline | [blender-web-pipeline](skills/master-game-development/specialists/blender-web-pipeline/SKILL.md) | 1 | [Link](https://github.com/freshtechbro/claudedesignskills/blob/1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd/.claude/skills/blender-web-pipeline/SKILL.md) |
+| reference-to-3d | [reference-to-3d](skills/master-game-development/specialists/reference-to-3d/SKILL.md) | 1 | [Link](https://github.com/RobLe3/cc-blender-skill/blob/a2634b588e80265e796aa53f8ab178d75105c2af/plugin/skills/reference-to-3d/SKILL.md) |
+| blender-game-production | [blender-game-production](skills/master-game-development/specialists/blender-game-production/SKILL.md) | 17 | [Link](https://github.com/arjun988/blender-skills/tree/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c) |
+| aseprite-ai-artist | [aseprite-ai-artist](skills/master-game-development/specialists/aseprite-ai-artist/SKILL.md) | 8 | [Link](https://github.com/with-pebbly/aseprite-ai-artist/tree/7defb6df29993243a28eadb1d1687d667150530e) |
+| pixelcore | [pixelcore](skills/master-game-development/specialists/pixelcore/SKILL.md) | 1 | [Link](https://github.com/xikhar/pixelcore/blob/d136d716ee02b6f2df9df9ccdcaea386108ba0e3/skills/pixelcore/SKILL.md) |
+| sprite-stacking | [sprite-stacking](skills/master-game-development/specialists/sprite-stacking/SKILL.md) | 1 | [Link](https://github.com/danielwh2/ply2d/blob/ff25a42226608bbe260a7e44b9a68554c56145b4/skills/sprite-stacking/SKILL.md) |
+| wet-pixels | [wet-pixels](skills/master-game-development/specialists/wet-pixels/SKILL.md) | 1 | [Link](https://github.com/DeadInternetStudios/wet-pixels/blob/43d41088d260bf9024a34468a14c3b249dafde9c/skills/pixel/SKILL.md) |
+| threejs-3d-generator | [threejs-3d-generator](skills/master-game-development/specialists/threejs-3d-generator/SKILL.md) | 1 | [Link](https://github.com/majidmanzarpour/threejs-game-skills/blob/def2d5b2525bde4cfc1a4f4be33049f7a09c60c9/skills/threejs-3d-generator/SKILL.md) |
+| threejs-image-generator | [threejs-image-generator](skills/master-game-development/specialists/threejs-image-generator/SKILL.md) | 1 | [Link](https://github.com/majidmanzarpour/threejs-game-skills/blob/def2d5b2525bde4cfc1a4f4be33049f7a09c60c9/skills/threejs-image-generator/SKILL.md) |
+| higgsfield-game-generation | [higgsfield-game-generation](skills/master-game-development/specialists/higgsfield-game-generation/SKILL.md) | 1 | [Link](https://github.com/higgsfield-ai/skills/blob/9db2e5bf22ff93d0bffb48664a8d0d6bb417082c/higgsfield-game-generation/SKILL.md) |
+| layer | [layer](skills/master-game-development/specialists/layer/SKILL.md) | 1 | [Link](https://github.com/layerai/skills/blob/6508cda298a395bd1bc488427977852e52ad2013/plugins/layer/skills/layer/SKILL.md) |
+| layer-3d | [layer-3d](skills/master-game-development/specialists/layer-3d/SKILL.md) | 1 | [Link](https://github.com/layerai/skills/blob/6508cda298a395bd1bc488427977852e52ad2013/plugins/layer/skills/layer-3d/SKILL.md) |
+| layer-game-assets | [layer-game-assets](skills/master-game-development/specialists/layer-game-assets/SKILL.md) | 1 | [Link](https://github.com/layerai/skills/blob/6508cda298a395bd1bc488427977852e52ad2013/plugins/layer/skills/layer-game-assets/SKILL.md) |
+| layer-pixel-art | [layer-pixel-art](skills/master-game-development/specialists/layer-pixel-art/SKILL.md) | 1 | [Link](https://github.com/layerai/skills/blob/6508cda298a395bd1bc488427977852e52ad2013/plugins/layer/skills/layer-pixel-art/SKILL.md) |
+| layer-textures | [layer-textures](skills/master-game-development/specialists/layer-textures/SKILL.md) | 1 | [Link](https://github.com/layerai/skills/blob/6508cda298a395bd1bc488427977852e52ad2013/plugins/layer/skills/layer-textures/SKILL.md) |
+| meshy-3d-generation | [meshy-3d-generation](skills/master-game-development/specialists/meshy-3d-generation/SKILL.md) | 1 | [Link](https://github.com/meshy-dev/meshy-3d-agent/blob/2c29f0ef687e6b98d90709db36605dd71b285cdb/skills/meshy-3d-generation/SKILL.md) |
+| scenario-engine-workflows | [scenario-engine-workflows](skills/master-game-development/specialists/scenario-engine-workflows/SKILL.md) | 75 | [Link](https://github.com/scenario-labs/skills/tree/e873613a66c4571f9619fea4b524a8c266913867) |
+| sculta | [sculta](skills/master-game-development/specialists/sculta/SKILL.md) | 1 | [Link](https://github.com/wrong-nebula/sculta/blob/36d0cfe89252ebdfd3bd8918f3783af2e897d275/skills/sculta/SKILL.md) |
+| sculptforge | [sculptforge](skills/master-game-development/specialists/sculptforge/SKILL.md) | 0 | [Link](https://github.com/islandmed/SculptForge/tree/7ba1fb7b5014257717575dd5dcc56fd799c75e08) |
+| baku | [baku](skills/master-game-development/specialists/baku/SKILL.md) | 0 | [Link](https://github.com/anomalyco/baku/tree/a4f113866f488659b6425f7885a34ca9d0943df0) |
+| dsh-blender-plugin | [dsh-blender-plugin](skills/master-game-development/specialists/dsh-blender-plugin/SKILL.md) | 1 | [Link](https://github.com/sixtysevenlf/dsh-blender-plugin/blob/5e07313790c30645a2a3c77ca5a6e9ea749f6fd7/skills/blender-modeling/SKILL.md) |
+| rust-blender-mcp | [rust-blender-mcp](skills/master-game-development/specialists/rust-blender-mcp/SKILL.md) | 0 | [Link](https://github.com/EL4CTEO/rust-blender-mcp/tree/531d46893ca0fafb81dd072b60ead4795e48c072) |
+| scenario-blender-plugin | [scenario-blender-plugin](skills/master-game-development/specialists/scenario-blender-plugin/SKILL.md) | 0 | [Link](https://github.com/scenario-labs/blender-plugin/tree/b0c191447ed85c77eaf28fe5cc7ee4ae47962553) |
+| blenderwright | [blenderwright](skills/master-game-development/specialists/blenderwright/SKILL.md) | 0 | [Link](https://github.com/HoldMyBeer-gg/blenderwright/tree/04b10e5bd66809d1bf46148eeef345447522e0d8) |
 
-## 6. Animation (10)
+## 6. Animation (17)
 
 | Directory entry | Installed ID | Guides | Source |
 |---|---|---:|---|
@@ -195,12 +315,19 @@ The 294 rows below follow the uploaded directory. Each opens an installed local 
 | mixamo-mcp | [mixamo-mcp](skills/master-game-development/specialists/mixamo-mcp/SKILL.md) | 0 | [Link](https://github.com/V1xel/mixamo-mcp/blob/main/README.md) |
 | metahuman-characters & animation-systems (Motion Matching / UAF) | [ue59-metahuman-animation](skills/master-game-development/specialists/ue59-metahuman-animation/SKILL.md) | 2 | [Link](https://github.com/multipliedtwice/unreal-engine-skills) |
 | blender-animation (Mocap Retarget & Root Motion) | [blender-animation-el4cteo](skills/master-game-development/specialists/blender-animation-el4cteo/SKILL.md) | 1 | [Link](https://github.com/EL4CTEO/blender-skills/blob/main/skills/blender-animation/SKILL.md) |
-| threejs-animation | [threejs-animation](skills/master-game-development/specialists/threejs-animation/SKILL.md) | 1 | [Link](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-animation/SKILL.md) |
+| threejs-animation | [threejs-animation](skills/master-game-development/specialists/threejs-animation/SKILL.md) | 2 | [Link](https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-animation/SKILL.md) |
 | animation-tree (SummerEngine) | [animation-tree-summer](skills/master-game-development/specialists/animation-tree-summer/SKILL.md) | 2 | [Link](https://github.com/SummerEngine/summer/blob/main/plugins/claude/skills/animation-tree/SKILL.md) |
 | blender-grease-pencil | [blender-grease-pencil](skills/master-game-development/specialists/blender-grease-pencil/SKILL.md) | 1 | [Link](https://github.com/full-aigc-plugins/blender-design-plugin/blob/main/skills/blender-grease-pencil/SKILL.md) |
 | spine-mcp (Pure-Python Rigging) | [spine-mcp](skills/master-game-development/specialists/spine-mcp/SKILL.md) | 0 | [Link](https://github.com/egorfedorov/spine-mcp) |
+| pixijs-scene-gif | [pixijs-scene-gif](skills/master-game-development/specialists/pixijs-scene-gif/SKILL.md) | 1 | [Link](https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/scene-gif.md) |
+| roblox-animation-vfx | [roblox-animation-vfx](skills/master-game-development/specialists/roblox-animation-vfx/SKILL.md) | 1 | [Link](https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/gameplay/roblox-animation-vfx/SKILL.md) |
+| blender-motion-state-inspection | [blender-motion-state-inspection](skills/master-game-development/specialists/blender-motion-state-inspection/SKILL.md) | 1 | [Link](https://github.com/affaan-m/ECC/blob/e9d7b7fea1f123b175ae11730b3ddb9af27930d9/skills/blender-motion-state-inspection/SKILL.md) |
+| blender-animation | [blender-animation](skills/master-game-development/specialists/blender-animation/SKILL.md) | 1 | [Link](https://github.com/RobLe3/cc-blender-skill/blob/a2634b588e80265e796aa53f8ab178d75105c2af/plugin/skills/blender-animation/SKILL.md) |
+| animation-quality-gate | [animation-quality-gate](skills/master-game-development/specialists/animation-quality-gate/SKILL.md) | 1 | [Link](https://github.com/RobLe3/cc-blender-skill/blob/a2634b588e80265e796aa53f8ab178d75105c2af/plugin/skills/animation-quality-gate/SKILL.md) |
+| sprite-gen | [sprite-gen](skills/master-game-development/specialists/sprite-gen/SKILL.md) | 1 | [Link](https://github.com/aldegad/sprite-gen/blob/354ca26294211538ad97d7a69dcaff2bd860255e/SKILL.md) |
+| rigby2d | [rigby2d](skills/master-game-development/specialists/rigby2d/SKILL.md) | 1 | [Link](https://github.com/jaisurya-dev-art/rigby2d/blob/60bbd6a070858fc81e3883ea8d541e40a32a5591/skills/rigby2d/SKILL.md) |
 
-## 7. UI/UX Design (8)
+## 7. UI/UX Design (26)
 
 | Directory entry | Installed ID | Guides | Source |
 |---|---|---:|---|
@@ -212,8 +339,26 @@ The 294 rows below follow the uploaded directory. Each opens an installed local 
 | godot-ui-control | [godot-ui-control](skills/master-game-development/specialists/godot-ui-control/SKILL.md) | 1 | [Link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/godot/godot-ui-control/SKILL.md) |
 | unity-mcp-ui-layout | [unity-mcp-ui-layout](skills/master-game-development/specialists/unity-mcp-ui-layout/SKILL.md) | 0 | [Link](https://github.com/Hanjo92/unity-mcp-ui-layout) |
 | imgui-ui-ux-engineering | [imgui-ui-ux-engineering](skills/master-game-development/specialists/imgui-ui-ux-engineering/SKILL.md) | 1 | [Link](https://github.com/muhosekerci/imgui-ui-ux-engineering) |
+| roblox-ui | [roblox-ui](skills/master-game-development/specialists/roblox-ui/SKILL.md) | 2 | [Link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/87a50afff22be42be0deb8f60c85fac1189794e4) |
+| threejs-interaction | [threejs-interaction](skills/master-game-development/specialists/threejs-interaction/SKILL.md) | 1 | [Link](https://github.com/CloudAI-X/threejs-skills/blob/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-interaction/SKILL.md) |
+| threejs-labels | [threejs-labels](skills/master-game-development/specialists/threejs-labels/SKILL.md) | 1 | [Link](https://github.com/CloudAI-X/threejs-skills/blob/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-labels/SKILL.md) |
+| pixijs-events | [pixijs-events](skills/master-game-development/specialists/pixijs-events/SKILL.md) | 1 | [Link](https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/events.md) |
+| pixijs-scene-text | [pixijs-scene-text](skills/master-game-development/specialists/pixijs-scene-text/SKILL.md) | 1 | [Link](https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/scene-text.md) |
+| pixijs-scene-dom-container | [pixijs-scene-dom-container](skills/master-game-development/specialists/pixijs-scene-dom-container/SKILL.md) | 1 | [Link](https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/scene-dom-container.md) |
+| pixijs-accessibility | [pixijs-accessibility](skills/master-game-development/specialists/pixijs-accessibility/SKILL.md) | 1 | [Link](https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/accessibility.md) |
+| unity-optimize-text-mesh-pro | [unity-optimize-text-mesh-pro](skills/master-game-development/specialists/unity-optimize-text-mesh-pro/SKILL.md) | 0 | [Link](https://github.com/Unity-Technologies/skills/blob/e1193de643289528359b5a59369f51e9ec9e2db5/skills/optimize-text-mesh-pro/SKILL.md) |
+| unity-ui-ugui | [unity-ui-ugui](skills/master-game-development/specialists/unity-ui-ugui/SKILL.md) | 0 | [Link](https://github.com/Unity-Technologies/skills/tree/e1193de643289528359b5a59369f51e9ec9e2db5) |
+| unity-ui-uitk | [unity-ui-uitk](skills/master-game-development/specialists/unity-ui-uitk/SKILL.md) | 0 | [Link](https://github.com/Unity-Technologies/skills/tree/e1193de643289528359b5a59369f51e9ec9e2db5) |
+| unity-ui | [unity-ui](skills/master-game-development/specialists/unity-ui/SKILL.md) | 0 | [Link](https://github.com/Unity-Technologies/skills/tree/e1193de643289528359b5a59369f51e9ec9e2db5) |
+| unity-localization | [unity-localization](skills/master-game-development/specialists/unity-localization/SKILL.md) | 0 | [Link](https://github.com/Unity-Technologies/skills/tree/e1193de643289528359b5a59369f51e9ec9e2db5) |
+| unity-ui-imgui | [unity-ui-imgui](skills/master-game-development/specialists/unity-ui-imgui/SKILL.md) | 0 | [Link](https://github.com/Unity-Technologies/skills/tree/e1193de643289528359b5a59369f51e9ec9e2db5) |
+| msw-ui-system | [msw-ui-system](skills/master-game-development/specialists/msw-ui-system/SKILL.md) | 0 | [Link](https://github.com/MSW-Git/msw-ai-coding-plugins-official/blob/4de4f1166414beaeb2a46223b1b9e528517c824e/plugins/msw-maker-base-skill/skills/msw-ui-system/SKILL.md) |
+| msw-ui-kit | [msw-ui-kit](skills/master-game-development/specialists/msw-ui-kit/SKILL.md) | 0 | [Link](https://github.com/MSW-Git/msw-ai-coding-plugins-official/blob/4de4f1166414beaeb2a46223b1b9e528517c824e/plugins/msw-maker-base-skill/skills/msw-ui-kit/SKILL.md) |
+| roblox-text | [roblox-text](skills/master-game-development/specialists/roblox-text/SKILL.md) | 1 | [Link](https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/gameplay/roblox-text/SKILL.md) |
+| game-ui-design | [game-ui-design](skills/master-game-development/specialists/game-ui-design/SKILL.md) | 1 | [Link](https://github.com/omer-metin/skills-for-antigravity/blob/e8dcf4e8737921a10088bd5c9eb65e81f74c051f/skills/game-ui-design/SKILL.md) |
+| threejs-game-ui-designer | [threejs-game-ui-designer](skills/master-game-development/specialists/threejs-game-ui-designer/SKILL.md) | 1 | [Link](https://github.com/majidmanzarpour/threejs-game-skills/blob/def2d5b2525bde4cfc1a4f4be33049f7a09c60c9/skills/threejs-game-ui-designer/SKILL.md) |
 
-## 8. Audio & Sound Design (18)
+## 8. Audio & Sound Design (26)
 
 | Directory entry | Installed ID | Guides | Source |
 |---|---|---:|---|
@@ -235,8 +380,16 @@ The 294 rows below follow the uploaded directory. Each opens an installed local 
 | plinkfx | [plinkfx](skills/master-game-development/specialists/plinkfx/SKILL.md) | 1 | [Link](https://github.com/maximilianfeix/plinkfx) |
 | tonejs-skill | [tonejs-skill](skills/master-game-development/specialists/tonejs-skill/SKILL.md) | 0 | [Link](https://github.com/plyght/tonejs-skill) |
 | midi-file-mcp | [midi-file-mcp](skills/master-game-development/specialists/midi-file-mcp/SKILL.md) | 0 | [Link](https://github.com/xiaolaa2/midi-file-mcp) |
+| godot-audio | [godot-audio](skills/master-game-development/specialists/godot-audio/SKILL.md) | 1 | [Link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/godot/godot-audio/SKILL.md) |
+| threejs-audio | [threejs-audio](skills/master-game-development/specialists/threejs-audio/SKILL.md) | 1 | [Link](https://github.com/CloudAI-X/threejs-skills/blob/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-audio/SKILL.md) |
+| unity-optimize-audio | [unity-optimize-audio](skills/master-game-development/specialists/unity-optimize-audio/SKILL.md) | 0 | [Link](https://github.com/Unity-Technologies/skills/blob/e1193de643289528359b5a59369f51e9ec9e2db5/skills/optimize-audio/SKILL.md) |
+| roblox-audio | [roblox-audio](skills/master-game-development/specialists/roblox-audio/SKILL.md) | 1 | [Link](https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/gameplay/roblox-audio/SKILL.md) |
+| threejs-audio-generator | [threejs-audio-generator](skills/master-game-development/specialists/threejs-audio-generator/SKILL.md) | 1 | [Link](https://github.com/majidmanzarpour/threejs-game-skills/blob/def2d5b2525bde4cfc1a4f4be33049f7a09c60c9/skills/threejs-audio-generator/SKILL.md) |
+| layer-audio | [layer-audio](skills/master-game-development/specialists/layer-audio/SKILL.md) | 1 | [Link](https://github.com/layerai/skills/blob/6508cda298a395bd1bc488427977852e52ad2013/plugins/layer/skills/layer-audio/SKILL.md) |
+| music-production | [music-production](skills/master-game-development/specialists/music-production/SKILL.md) | 1 | [Link](https://github.com/owoevan-dev/music-skill/blob/da0719593b330ec6505b740a1dc48d199a75dd93/skills/music-production/SKILL.md) |
+| sound-effects | [sound-effects](skills/master-game-development/specialists/sound-effects/SKILL.md) | 1 | [Link](https://github.com/owoevan-dev/sfx-skill/blob/88f409451d2712498e9f5f8bb695cadfadf8475f/skills/sound-effects/SKILL.md) |
 
-## 9. AI, Physics & Shaders (38)
+## 9. AI, Physics & Shaders (63)
 
 | Directory entry | Installed ID | Guides | Source |
 |---|---|---:|---|
@@ -278,8 +431,33 @@ The 294 rows below follow the uploaded directory. Each opens an installed local 
 | game-ai (Unity 6.3 C# NavMesh & Steering) | [game-ai-unity63](skills/master-game-development/specialists/game-ai-unity63/SKILL.md) | 1 | [Link](https://github.com/Apax1c/unity-gamedev-skills/blob/main/skills/disciplines/game-ai/SKILL.md) |
 | recast-navigation, ozz-animation, effekseer & the-forge (jeo-skills) | [jeo-effekseer-recast-ozz](skills/master-game-development/specialists/jeo-effekseer-recast-ozz/SKILL.md) | 4 | [Link](https://github.com/akillness/jeo-skills) |
 | imgui-mcp | [imgui-mcp](skills/master-game-development/specialists/imgui-mcp/SKILL.md) | 0 | [Link](https://github.com/saloqt/imgui-mcp) |
+| roblox-physics | [roblox-physics](skills/master-game-development/specialists/roblox-physics/SKILL.md) | 2 | [Link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/87a50afff22be42be0deb8f60c85fac1189794e4) |
+| unity-navmesh | [unity-navmesh](skills/master-game-development/specialists/unity-navmesh/SKILL.md) | 1 | [Link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/unity/unity-navmesh/SKILL.md) |
+| phaser-arcade-physics | [phaser-arcade-physics](skills/master-game-development/specialists/phaser-arcade-physics/SKILL.md) | 1 | [Link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/web-engines/phaser-arcade-physics/SKILL.md) |
+| threejs-materials-lighting | [threejs-materials-lighting](skills/master-game-development/specialists/threejs-materials-lighting/SKILL.md) | 1 | [Link](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/web-engines/threejs-materials-lighting/SKILL.md) |
+| threejs-shaders | [threejs-shaders](skills/master-game-development/specialists/threejs-shaders/SKILL.md) | 1 | [Link](https://github.com/CloudAI-X/threejs-skills/blob/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-shaders/SKILL.md) |
+| threejs-materials | [threejs-materials](skills/master-game-development/specialists/threejs-materials/SKILL.md) | 1 | [Link](https://github.com/CloudAI-X/threejs-skills/blob/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-materials/SKILL.md) |
+| threejs-geometry | [threejs-geometry](skills/master-game-development/specialists/threejs-geometry/SKILL.md) | 1 | [Link](https://github.com/CloudAI-X/threejs-skills/blob/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-geometry/SKILL.md) |
+| threejs-lighting | [threejs-lighting](skills/master-game-development/specialists/threejs-lighting/SKILL.md) | 1 | [Link](https://github.com/CloudAI-X/threejs-skills/blob/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-lighting/SKILL.md) |
+| threejs-postprocessing | [threejs-postprocessing](skills/master-game-development/specialists/threejs-postprocessing/SKILL.md) | 1 | [Link](https://github.com/CloudAI-X/threejs-skills/blob/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-postprocessing/SKILL.md) |
+| threejs-physics | [threejs-physics](skills/master-game-development/specialists/threejs-physics/SKILL.md) | 1 | [Link](https://github.com/CloudAI-X/threejs-skills/blob/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-physics/SKILL.md) |
+| pixijs-filters | [pixijs-filters](skills/master-game-development/specialists/pixijs-filters/SKILL.md) | 1 | [Link](https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/filters.md) |
+| pixijs-scene-particle-container | [pixijs-scene-particle-container](skills/master-game-development/specialists/pixijs-scene-particle-container/SKILL.md) | 1 | [Link](https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/scene-particle-container.md) |
+| pixijs-custom-rendering | [pixijs-custom-rendering](skills/master-game-development/specialists/pixijs-custom-rendering/SKILL.md) | 1 | [Link](https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/custom-rendering.md) |
+| pixijs-blend-modes | [pixijs-blend-modes](skills/master-game-development/specialists/pixijs-blend-modes/SKILL.md) | 1 | [Link](https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/blend-modes.md) |
+| pixijs-scene-mesh | [pixijs-scene-mesh](skills/master-game-development/specialists/pixijs-scene-mesh/SKILL.md) | 1 | [Link](https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/scene-mesh.md) |
+| unity-urp-postprocessing | [unity-urp-postprocessing](skills/master-game-development/specialists/unity-urp-postprocessing/SKILL.md) | 0 | [Link](https://github.com/Unity-Technologies/skills/blob/e1193de643289528359b5a59369f51e9ec9e2db5/skills/urp-postprocessing/SKILL.md) |
+| unity-shader-graph-create-custom-node | [unity-shader-graph-create-custom-node](skills/master-game-development/specialists/unity-shader-graph-create-custom-node/SKILL.md) | 0 | [Link](https://github.com/Unity-Technologies/skills/blob/e1193de643289528359b5a59369f51e9ec9e2db5/skills/shader-graph-create-custom-node/SKILL.md) |
+| unity-validate-urp-render-graph-renderer-feature | [unity-validate-urp-render-graph-renderer-feature](skills/master-game-development/specialists/unity-validate-urp-render-graph-renderer-feature/SKILL.md) | 0 | [Link](https://github.com/Unity-Technologies/skills/blob/e1193de643289528359b5a59369f51e9ec9e2db5/skills/validate-urp-render-graph-renderer-feature/SKILL.md) |
+| unity-initialize-ai-navigation | [unity-initialize-ai-navigation](skills/master-game-development/specialists/unity-initialize-ai-navigation/SKILL.md) | 0 | [Link](https://github.com/Unity-Technologies/skills/blob/e1193de643289528359b5a59369f51e9ec9e2db5/skills/initialize-ai-navigation/SKILL.md) |
+| roblox-npc-ai | [roblox-npc-ai](skills/master-game-development/specialists/roblox-npc-ai/SKILL.md) | 1 | [Link](https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/gameplay/roblox-npc-ai/SKILL.md) |
+| particle-system | [particle-system](skills/master-game-development/specialists/particle-system/SKILL.md) | 1 | [Link](https://github.com/iart-ai/webgl-animation-skills/blob/e4430a8537dbc7427941ba717a6af4b5e9ca8d32/skills/particle-system/SKILL.md) |
+| shader-glsl | [shader-glsl](skills/master-game-development/specialists/shader-glsl/SKILL.md) | 1 | [Link](https://github.com/iart-ai/webgl-animation-skills/blob/e4430a8537dbc7427941ba717a6af4b5e9ca8d32/skills/shader-glsl/SKILL.md) |
+| threejs-advanced-graphics | [threejs-advanced-graphics](skills/master-game-development/specialists/threejs-advanced-graphics/SKILL.md) | 31 | [Link](https://github.com/scottstts/Threejs-Awesome-Graphics-Agent-Skills/tree/9cea4b6e810e08edff0d89968aa9a26b53f175da) |
+| threejs-aaa-vfx-builder | [threejs-aaa-vfx-builder](skills/master-game-development/specialists/threejs-aaa-vfx-builder/SKILL.md) | 1 | [Link](https://github.com/majidmanzarpour/threejs-game-skills/blob/def2d5b2525bde4cfc1a4f4be33049f7a09c60c9/skills/threejs-aaa-vfx-builder/SKILL.md) |
+| tsubunova | [tsubunova](skills/master-game-development/specialists/tsubunova/SKILL.md) | 0 | [Link](https://github.com/HarukiExplorer/TsubuNova/tree/734af236eab2a00272dfeb6c2b29a7c9bfcf2cb8) |
 
-## 10. Multiplayer, Networking & Backend (16)
+## 10. Multiplayer, Networking & Backend (22)
 
 | Directory entry | Installed ID | Guides | Source |
 |---|---|---:|---|
@@ -299,8 +477,14 @@ The 294 rows below follow the uploaded directory. Each opens an installed local 
 | ue-networking-and-replication | [ue-networking-and-replication](skills/master-game-development/specialists/ue-networking-and-replication/SKILL.md) | 0 | [Link](https://github.com/kevinpbuckley/unreal-engine-skills/blob/master/skills/core/ue-networking-and-replication/references/property-replication.md) |
 | durable-objects (Cloudflare) | [cloudflare-durable-objects](skills/master-game-development/specialists/cloudflare-durable-objects/SKILL.md) | 1 | [Link](https://github.com/cloudflare/skills/blob/main/skills/durable-objects/SKILL.md) |
 | socket-io-client (MCP) | [socket-io-client-mcp](skills/master-game-development/specialists/socket-io-client-mcp/SKILL.md) | 0 | [Link](https://github.com/dickwu/socket-io-client/blob/main/README.md) |
+| unity-setup-vivox-voice-chat | [unity-setup-vivox-voice-chat](skills/master-game-development/specialists/unity-setup-vivox-voice-chat/SKILL.md) | 0 | [Link](https://github.com/Unity-Technologies/skills/blob/e1193de643289528359b5a59369f51e9ec9e2db5/skills/setup-vivox-voice-chat/SKILL.md) |
+| unity-setup-multiplayer-services | [unity-setup-multiplayer-services](skills/master-game-development/specialists/unity-setup-multiplayer-services/SKILL.md) | 0 | [Link](https://github.com/Unity-Technologies/skills/tree/e1193de643289528359b5a59369f51e9ec9e2db5) |
+| roblox-cloud | [roblox-cloud](skills/master-game-development/specialists/roblox-cloud/SKILL.md) | 1 | [Link](https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/tools/roblox-cloud/SKILL.md) |
+| roblox-data | [roblox-data](skills/master-game-development/specialists/roblox-data/SKILL.md) | 1 | [Link](https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/core/roblox-data/SKILL.md) |
+| roblox-networking | [roblox-networking](skills/master-game-development/specialists/roblox-networking/SKILL.md) | 1 | [Link](https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/core/roblox-networking/SKILL.md) |
+| multiplayer-game | [multiplayer-game](skills/master-game-development/specialists/multiplayer-game/SKILL.md) | 1 | [Link](https://github.com/rivet-dev/skills/blob/bcc05e61b083e200c05429afa2376cf2545b8d48/plugin/skills/rivet-actors/SKILL.md) |
 
-## 11. Performance, QA, Debugging & Security (33)
+## 11. Performance, QA, Debugging & Security (43)
 
 | Directory entry | Installed ID | Guides | Source |
 |---|---|---:|---|
@@ -337,8 +521,18 @@ The 294 rows below follow the uploaded directory. Each opens an installed local 
 | macos-to-steam-deck | [macos-to-steam-deck](skills/master-game-development/specialists/macos-to-steam-deck/SKILL.md) | 1 | [Link](https://github.com/banjtheman/macos-to-steam-deck/blob/main/SKILL.md) |
 | linux-platform-security (SteamOS / Proton) | [linux-platform-security](skills/master-game-development/specialists/linux-platform-security/SKILL.md) | 0 | [Link](https://github.com/gmh5225/awesome-game-security/blob/main/.claude/skills/linux-platform-security/SKILL.md) |
 | game-ci-pipeline | [game-ci-pipeline](skills/master-game-development/specialists/game-ci-pipeline/SKILL.md) | 0 | [Link](https://github.com/roohe/agentic-super-skills/blob/main/skills_library/game-ci-pipeline/SKILL.md) |
+| threejs-performance | [threejs-performance](skills/master-game-development/specialists/threejs-performance/SKILL.md) | 1 | [Link](https://github.com/CloudAI-X/threejs-skills/blob/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-performance/SKILL.md) |
+| pixijs-performance | [pixijs-performance](skills/master-game-development/specialists/pixijs-performance/SKILL.md) | 1 | [Link](https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/performance.md) |
+| unity-optimize-web | [unity-optimize-web](skills/master-game-development/specialists/unity-optimize-web/SKILL.md) | 0 | [Link](https://github.com/Unity-Technologies/skills/blob/e1193de643289528359b5a59369f51e9ec9e2db5/skills/optimize-web/SKILL.md) |
+| unity-project-auditor-fixes | [unity-project-auditor-fixes](skills/master-game-development/specialists/unity-project-auditor-fixes/SKILL.md) | 0 | [Link](https://github.com/Unity-Technologies/skills/blob/e1193de643289528359b5a59369f51e9ec9e2db5/skills/project-auditor-fixes/SKILL.md) |
+| roblox-debugging | [roblox-debugging](skills/master-game-development/specialists/roblox-debugging/SKILL.md) | 1 | [Link](https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/tools/roblox-debugging/SKILL.md) |
+| roblox-performance | [roblox-performance](skills/master-game-development/specialists/roblox-performance/SKILL.md) | 1 | [Link](https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/core/roblox-performance/SKILL.md) |
+| roblox-security | [roblox-security](skills/master-game-development/specialists/roblox-security/SKILL.md) | 1 | [Link](https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/core/roblox-security/SKILL.md) |
+| threejs-debug-profiler | [threejs-debug-profiler](skills/master-game-development/specialists/threejs-debug-profiler/SKILL.md) | 1 | [Link](https://github.com/majidmanzarpour/threejs-game-skills/blob/def2d5b2525bde4cfc1a4f4be33049f7a09c60c9/skills/threejs-debug-profiler/SKILL.md) |
+| threejs-qa-release | [threejs-qa-release](skills/master-game-development/specialists/threejs-qa-release/SKILL.md) | 1 | [Link](https://github.com/majidmanzarpour/threejs-game-skills/blob/def2d5b2525bde4cfc1a4f4be33049f7a09c60c9/skills/threejs-qa-release/SKILL.md) |
+| threejs-r3f | [threejs-r3f](skills/master-game-development/specialists/threejs-r3f/SKILL.md) | 0 | [Link](https://github.com/AThevon/genjutsu/blob/f42b9ab8bfe094df825a4c2d11def049ee9cd8a6/skills/_jutsu/threejs-r3f/SKILL.md) |
 
-## 12. Monetization, Publishing, Marketing & LiveOps (13)
+## 12. Monetization, Publishing, Marketing & LiveOps (19)
 
 | Directory entry | Installed ID | Guides | Source |
 |---|---|---:|---|
@@ -355,3 +549,9 @@ The 294 rows below follow the uploaded directory. Each opens an installed local 
 | steam-mcp (SteamCMD & Workshop) | [steam-mcp-sandraschi](skills/master-game-development/specialists/steam-mcp-sandraschi/SKILL.md) | 0 | [Link](https://github.com/sandraschi/steam-mcp) |
 | steam-mcp (Linux Workshop / 74 tools) | [steam-mcp-praeses0](skills/master-game-development/specialists/steam-mcp-praeses0/SKILL.md) | 0 | [Link](https://github.com/Praeses0/steam-mcp) |
 | dcc-itchio (Butler CLI Publishing) | [dcc-itchio](skills/master-game-development/specialists/dcc-itchio/SKILL.md) | 0 | [Link](https://github.com/dcc-mcp/dcc-itchio) |
+| unity-levelplay-unity-integration | [unity-levelplay-unity-integration](skills/master-game-development/specialists/unity-levelplay-unity-integration/SKILL.md) | 0 | [Link](https://github.com/Unity-Technologies/skills/blob/e1193de643289528359b5a59369f51e9ec9e2db5/skills/levelplay-unity-integration/SKILL.md) |
+| unity-implement-in-app-purchases | [unity-implement-in-app-purchases](skills/master-game-development/specialists/unity-implement-in-app-purchases/SKILL.md) | 0 | [Link](https://github.com/Unity-Technologies/skills/blob/e1193de643289528359b5a59369f51e9ec9e2db5/skills/implement-in-app-purchases/SKILL.md) |
+| roblox-analytics | [roblox-analytics](skills/master-game-development/specialists/roblox-analytics/SKILL.md) | 1 | [Link](https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/design/roblox-analytics/SKILL.md) |
+| roblox-growth | [roblox-growth](skills/master-game-development/specialists/roblox-growth/SKILL.md) | 1 | [Link](https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/design/roblox-growth/SKILL.md) |
+| roblox-monetization | [roblox-monetization](skills/master-game-development/specialists/roblox-monetization/SKILL.md) | 1 | [Link](https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/design/roblox-monetization/SKILL.md) |
+| roblox-publish-checklist | [roblox-publish-checklist](skills/master-game-development/specialists/roblox-publish-checklist/SKILL.md) | 1 | [Link](https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/tools/roblox-publish-checklist/SKILL.md) |

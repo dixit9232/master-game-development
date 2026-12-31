@@ -9,7 +9,7 @@ const rows=JSON.parse(match[1].replace(/^(\s*)(\w+): /gm,'$1"$2": '))
 assert.deepEqual(rows,JSON.parse(fs.readFileSync('tools/directory.json')))
 const home='skills/master-game-development'
 const catalog=JSON.parse(fs.readFileSync(home+'/catalog.json'))
-assert.deepEqual(catalog.map(x=>x.id),rows.map(x=>x.id))
+assert.deepEqual(catalog.slice(0,rows.length).map(x=>x.id),rows.map(x=>x.id))
 for(const [i,x] of rows.entries()){
  assert.equal(catalog[i].name,x.name)
  assert.equal(catalog[i].stage,parseInt(x.stage))

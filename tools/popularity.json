@@ -1,0 +1,567 @@
+{
+  "observed": "2026-12-31",
+  "githubQueries": [
+    "blender mcp",
+    "game agent skills",
+    "game assets mcp",
+    "game audio mcp",
+    "game creator skills",
+    "game design SKILL.md",
+    "game dev skills",
+    "game development claude skills",
+    "game development mcp",
+    "game skill agent",
+    "gamedev skills",
+    "godot mcp",
+    "godot skills",
+    "phaser skills",
+    "pixel art skill",
+    "threejs skills",
+    "unity mcp",
+    "unity skills",
+    "unreal mcp",
+    "unreal skills"
+  ],
+  "skillQueries": [
+    "2d game",
+    "3d game",
+    "babylon",
+    "bevy",
+    "blender",
+    "canvas game",
+    "cocos",
+    "game",
+    "game ai",
+    "game animation",
+    "game art",
+    "game assets",
+    "game audio",
+    "game balance",
+    "game creator",
+    "game design",
+    "game developer",
+    "game economy",
+    "game engine",
+    "game graphics",
+    "game jam",
+    "game loop",
+    "game maker",
+    "game narrative",
+    "game optimization",
+    "game physics",
+    "game release",
+    "game server",
+    "game testing",
+    "game ui",
+    "game-dev",
+    "game-development",
+    "gamedev",
+    "gameplay",
+    "godot",
+    "level design",
+    "love2d",
+    "mobile games",
+    "multiplayer",
+    "phaser",
+    "pixel art",
+    "pixi",
+    "playcanvas",
+    "pygame",
+    "raylib",
+    "react three fiber",
+    "roblox",
+    "shader",
+    "sprite",
+    "steam game",
+    "threejs",
+    "unity",
+    "unreal",
+    "unreal engine",
+    "web game",
+    "webgpu"
+  ],
+  "githubResults": 422,
+  "inspectedReleases": 253,
+  "skillResults": 3302,
+  "sources": {
+    "AThevon/genjutsu": {
+      "stars": 1084,
+      "installs": {
+        "threejs-r3f": 1055
+      },
+      "downloads": 12185,
+      "releases": 30
+    },
+    "CloudAI-X/threejs-skills": {
+      "stars": 5896,
+      "installs": {
+        "threejs-fundamentals": 54059,
+        "threejs-shaders": 51490,
+        "threejs-materials": 51148,
+        "threejs-geometry": 48739,
+        "threejs-lighting": 48643,
+        "threejs-postprocessing": 47856,
+        "threejs-interaction": 46949,
+        "threejs-loaders": 44983,
+        "threejs-textures": 44468,
+        "threejs-performance": 34636,
+        "threejs-react-three-fiber": 33696,
+        "threejs-labels": 5604,
+        "threejs-physics": 5604,
+        "threejs-audio": 5572,
+        "threejs-exporters": 5523,
+        "threejs-webxr": 5476
+      }
+    },
+    "DeadInternetStudios/wet-pixels": {
+      "stars": 2985,
+      "installs": {},
+      "downloads": 159,
+      "releases": 2
+    },
+    "EL4CTEO/roblox-skills": {
+      "stars": 325,
+      "installs": {
+        "roblox-testing": 3707
+      },
+      "downloads": 4199,
+      "releases": 10
+    },
+    "EL4CTEO/rust-blender-mcp": {
+      "stars": 1854,
+      "installs": {},
+      "downloads": 13828,
+      "releases": 9
+    },
+    "HarukiExplorer/TsubuNova": {
+      "stars": 531,
+      "installs": {},
+      "downloads": 5105,
+      "releases": 33
+    },
+    "HoldMyBeer-gg/blenderwright": {
+      "stars": 304,
+      "installs": {},
+      "downloads": 5084,
+      "releases": 20
+    },
+    "IvanMurzak/Unity-MCP": {
+      "stars": 4926,
+      "installs": {},
+      "downloads": 188988,
+      "releases": 457
+    },
+    "MSW-Git/msw-ai-coding-plugins-official": {
+      "stars": 40,
+      "installs": {
+        "msw-search": 13762,
+        "msw-avatar": 13751,
+        "msw-combat-system": 13747,
+        "msw-painter": 13685,
+        "msw-ui-system": 13637,
+        "msw-packages": 13636,
+        "msw-sprite-ruid": 13622,
+        "msw-planning": 11202,
+        "msw-ui-kit": 5217
+      }
+    },
+    "NPGameDev/godot-mcp-toolkit": {
+      "stars": 188,
+      "installs": {},
+      "downloads": 6391,
+      "releases": 8
+    },
+    "RobLe3/cc-blender-skill": {
+      "stars": 286,
+      "installs": {
+        "blender-modeling": 8984,
+        "blender-materials": 7047,
+        "blender-animation": 5894,
+        "blender-export": 5587,
+        "blender-rendering": 5029,
+        "blender-uv-texturing": 3777,
+        "blender-lighting": 4892,
+        "blender-cameras": 4187,
+        "reference-to-3d": 3922,
+        "animation-quality-gate": 3024
+      },
+      "downloads": 0,
+      "releases": 8
+    },
+    "S4US/Roqer": {
+      "stars": 252,
+      "installs": {},
+      "downloads": 28549,
+      "releases": 16
+    },
+    "TabooHarmony/roblox-brain": {
+      "stars": 327,
+      "installs": {
+        "roblox-analytics": 5125,
+        "roblox-animation-vfx": 7273,
+        "roblox-architecture": 5513,
+        "roblox-audio": 5661,
+        "roblox-building": 7036,
+        "roblox-camera": 5551,
+        "roblox-cloud": 4849,
+        "roblox-data": 5226,
+        "roblox-debugging": 1733,
+        "roblox-growth": 1666,
+        "roblox-input": 5121,
+        "roblox-monetization": 5585,
+        "roblox-networking": 5205,
+        "roblox-npc-ai": 5539,
+        "roblox-performance": 6004,
+        "roblox-publish-checklist": 5391,
+        "roblox-security": 5790,
+        "roblox-studio-mcp": 6209,
+        "roblox-text": 1503,
+        "roblox-tooling": 5025
+      },
+      "downloads": 0,
+      "releases": 16
+    },
+    "Unity-Technologies/skills": {
+      "stars": 1454,
+      "installs": {
+        "unity-cli": 12916,
+        "unity-package-management": 11100,
+        "new-unity-project": 9852,
+        "urp-postprocessing": 9478,
+        "optimize-text-mesh-pro": 9036,
+        "optimize-audio": 8987,
+        "build-live-game": 8968,
+        "shader-graph-create-custom-node": 8855,
+        "levelplay-unity-integration": 8849,
+        "sprite-editor": 8803,
+        "implement-in-app-purchases": 8763,
+        "validate-urp-render-graph-renderer-feature": 8763,
+        "initialize-ai-navigation": 8490,
+        "optimize-web": 8291,
+        "ui-ugui": 8147,
+        "setup-vivox-voice-chat": 7888,
+        "ui-uitk": 7656,
+        "generate-editor-search-query": 6611,
+        "manage-sprite-atlas": 6524,
+        "ui": 6472,
+        "setup-multiplayer-services": 6310,
+        "sprite-segment-3x3grid": 6252,
+        "localization": 6225,
+        "ui-imgui": 5909,
+        "project-auditor-fixes": 5110
+      }
+    },
+    "affaan-m/ECC": {
+      "stars": 332419,
+      "installs": {
+        "blender-motion-state-inspection": 11928
+      }
+    },
+    "aldegad/sprite-gen": {
+      "stars": 4941,
+      "installs": {
+        "sprite-gen": 336
+      },
+      "downloads": 7573,
+      "releases": 100
+    },
+    "anomalyco/baku": {
+      "stars": 1807,
+      "installs": {},
+      "downloads": 27959,
+      "releases": 10
+    },
+    "arjun988/blender-skills": {
+      "stars": 10456,
+      "installs": {},
+      "downloads": 1041,
+      "releases": 1
+    },
+    "danielwh2/ply2d": {
+      "stars": 3317,
+      "installs": {
+        "sprite-stacking": 1159
+      },
+      "downloads": 0,
+      "releases": 2
+    },
+    "db-lyon/ue-mcp": {
+      "stars": 567,
+      "installs": {},
+      "downloads": 36639,
+      "releases": 337
+    },
+    "fennaraOfficial/fennara-godot-ai": {
+      "stars": 333,
+      "installs": {},
+      "downloads": 27133,
+      "releases": 22
+    },
+    "freshtechbro/claudedesignskills": {
+      "stars": 1614,
+      "installs": {
+        "blender-web-pipeline": 5133,
+        "react-three-fiber": 5035,
+        "threejs-webgl": 6640
+      }
+    },
+    "fuatcankoseoglu/unreal-api-mcp": {
+      "stars": 104,
+      "installs": {},
+      "downloads": 14850,
+      "releases": 6
+    },
+    "gamedev-skills/awesome-gamedev-agent-skills": {
+      "stars": 19656,
+      "installs": {
+        "camera-systems": 39862,
+        "input-systems": 39031,
+        "save-systems": 39753,
+        "ebitengine-game": 28179,
+        "card-game": 34666,
+        "fps-shooter": 35438,
+        "puzzle": 35131,
+        "survival-crafting": 34839,
+        "tower-defense": 34644,
+        "game-jam": 34353,
+        "prototype-fast": 36354,
+        "godot-2d-movement": 35833,
+        "godot-audio": 36387,
+        "godot-gdscript": 38069,
+        "godot-nodes-scenes": 37524,
+        "godot-resources": 36572,
+        "godot-signals-groups": 36535,
+        "godot-tilemap": 35497,
+        "defold-core": 27283,
+        "love2d-core": 32101,
+        "roblox-characters": 32663,
+        "roblox-physics": 32155,
+        "roblox-simulator-economy": 28212,
+        "roblox-studio-workflow": 32874,
+        "roblox-ui": 34136,
+        "unity-csharp-scripting": 35481,
+        "unity-input-system": 34147,
+        "unity-navmesh": 33337,
+        "unity-scriptableobjects": 34020,
+        "unity-tilemap-2d": 33163,
+        "unreal-enhanced-input": 32493,
+        "phaser-arcade-physics": 33356,
+        "phaser-core": 34250,
+        "pixijs-rendering": 33187,
+        "threejs-materials-lighting": 33865,
+        "threejs-scene-setup": 33900
+      }
+    },
+    "genex-games/genex-desktop": {
+      "stars": 1039,
+      "installs": {},
+      "downloads": 23423,
+      "releases": 58
+    },
+    "hatayama/unity-cli-loop": {
+      "stars": 630,
+      "installs": {},
+      "downloads": 217295,
+      "releases": 480
+    },
+    "higgsfield-ai/skills": {
+      "stars": 2372,
+      "installs": {
+        "higgsfield-game-generation": 26586
+      }
+    },
+    "hybridindie/godot-mcp": {
+      "stars": 118,
+      "installs": {},
+      "downloads": 13669,
+      "releases": 23
+    },
+    "iart-ai/webgl-animation-skills": {
+      "stars": 104,
+      "installs": {
+        "particle-system": 5036,
+        "shader-glsl": 5269
+      },
+      "downloads": 0,
+      "releases": 0
+    },
+    "islandmed/SculptForge": {
+      "stars": 951,
+      "installs": {},
+      "downloads": 118776,
+      "releases": 99
+    },
+    "isuzu-shiranui/UnityMCP": {
+      "stars": 399,
+      "installs": {},
+      "downloads": 12443,
+      "releases": 33
+    },
+    "jaisurya-dev-art/rigby2d": {
+      "stars": 844,
+      "installs": {},
+      "downloads": 53924,
+      "releases": 21
+    },
+    "layerai/skills": {
+      "stars": 12,
+      "installs": {
+        "layer": 7526,
+        "layer-3d": 7515,
+        "layer-audio": 7514,
+        "layer-game-assets": 7502,
+        "layer-pixel-art": 7976,
+        "layer-textures": 7447
+      }
+    },
+    "majidmanzarpour/threejs-game-skills": {
+      "stars": 4125,
+      "installs": {
+        "threejs-3d-generator": 7549,
+        "threejs-aaa-vfx-builder": 3111,
+        "threejs-audio-generator": 6785,
+        "threejs-debug-profiler": 7326,
+        "threejs-game-director": 7210,
+        "threejs-game-ui-designer": 8021,
+        "threejs-image-generator": 6660,
+        "threejs-qa-release": 7158
+      }
+    },
+    "meshy-dev/meshy-3d-agent": {
+      "stars": 187,
+      "installs": {
+        "meshy-3d-generation": 7571
+      }
+    },
+    "nexu-io/opengame": {
+      "stars": 8229,
+      "installs": {
+        "opengame": 3177
+      },
+      "downloads": 0,
+      "releases": 0
+    },
+    "omer-metin/skills-for-antigravity": {
+      "stars": 311,
+      "installs": {
+        "game-ui-design": 5701
+      }
+    },
+    "openai/skills": {
+      "stars": 30936,
+      "installs": {
+        "develop-web-game": 1083
+      }
+    },
+    "owoevan-dev/music-skill": {
+      "stars": 540,
+      "installs": {
+        "music-production": 363
+      },
+      "downloads": 91948,
+      "releases": 27
+    },
+    "owoevan-dev/sfx-skill": {
+      "stars": 136,
+      "installs": {
+        "sound-effects": 310
+      },
+      "downloads": 40569,
+      "releases": 13
+    },
+    "pixijs/pixijs-skills": {
+      "stars": 417,
+      "installs": {
+        "pixijs-performance": 7290,
+        "pixijs-application": 7277,
+        "pixijs-scene-graphics": 7212,
+        "pixijs-core-concepts": 7206,
+        "pixijs-assets": 7185,
+        "pixijs-scene-sprite": 7161,
+        "pixijs-events": 7145,
+        "pixijs-scene-container": 7117,
+        "pixijs-math": 7093,
+        "pixijs-scene-core-concepts": 7071,
+        "pixijs-scene-text": 7047,
+        "pixijs-ticker": 7041,
+        "pixijs-filters": 7030,
+        "pixijs-scene-particle-container": 7027,
+        "pixijs-custom-rendering": 6970,
+        "pixijs-create": 6948,
+        "pixijs-color": 6945,
+        "pixijs-blend-modes": 6936,
+        "pixijs-scene-dom-container": 6894,
+        "pixijs-scene-mesh": 6884,
+        "pixijs-environments": 6818,
+        "pixijs-scene-gif": 6793,
+        "pixijs-accessibility": 6727,
+        "pixijs-migration-v8": 6523,
+        "pixijs-html-source": 5691
+      }
+    },
+    "rivet-dev/skills": {
+      "stars": 59,
+      "installs": {
+        "multiplayer-game": 7168
+      }
+    },
+    "scenario-labs/blender-plugin": {
+      "stars": 2195,
+      "installs": {},
+      "downloads": 7667,
+      "releases": 27
+    },
+    "scenario-labs/skills": {
+      "stars": 6237,
+      "installs": {
+        "scenario-unity-expert": 1495
+      },
+      "downloads": 0,
+      "releases": 37
+    },
+    "scottstts/Threejs-Awesome-Graphics-Agent-Skills": {
+      "stars": 1242,
+      "installs": {},
+      "downloads": 0,
+      "releases": 0
+    },
+    "sixtysevenlf/dsh-blender-plugin": {
+      "stars": 2664,
+      "installs": {},
+      "downloads": 21053,
+      "releases": 33
+    },
+    "tumourlove/monolith": {
+      "stars": 405,
+      "installs": {},
+      "downloads": 9194,
+      "releases": 48
+    },
+    "with-pebbly/aseprite-ai-artist": {
+      "stars": 945,
+      "installs": {},
+      "downloads": 0,
+      "releases": 24
+    },
+    "wrong-nebula/sculta": {
+      "stars": 42823,
+      "installs": {},
+      "downloads": 207293,
+      "releases": 11
+    },
+    "xikhar/pixelcore": {
+      "stars": 4025,
+      "installs": {
+        "pixelcore": 3727
+      },
+      "downloads": 0,
+      "releases": 3
+    },
+    "yurineko73/Godot-MCP-Native": {
+      "stars": 929,
+      "installs": {},
+      "downloads": 10088,
+      "releases": 9
+    }
+  }
+}

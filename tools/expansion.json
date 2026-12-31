@@ -1,0 +1,3131 @@
+[
+  {
+    "id": "camera-systems",
+    "stage": 3,
+    "terms": [
+      "camera follow",
+      "camera shake",
+      "camera",
+      "dead zone",
+      "screen shake"
+    ],
+    "procedure": "Follow an interpolated target with a bounded look-ahead and time-based damping. Sweep corners, walls, teleports and fast reversals at 30 and 120 Hz. Compare lag and occlusion with motion reduction enabled.",
+    "source": "gamedev-skills/awesome-gamedev-agent-skills",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/disciplines/camera-systems/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Camera follow",
+    "listing": "camera-systems"
+  },
+  {
+    "id": "input-systems",
+    "stage": 3,
+    "terms": [
+      "input",
+      "controls",
+      "rebind",
+      "remap",
+      "controller",
+      "gamepad",
+      "touch input"
+    ],
+    "procedure": "Map devices to named actions and buffer edge events by simulation tick. Switch devices mid-action and verify key release, dead zones, UI capture and rebinding survive focus loss.",
+    "source": "gamedev-skills/awesome-gamedev-agent-skills",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/disciplines/input-systems/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Input",
+    "listing": "input-systems"
+  },
+  {
+    "id": "save-systems",
+    "stage": 3,
+    "terms": [
+      "save game",
+      "saves",
+      "save system",
+      "save file",
+      "autosave",
+      "persistence",
+      "save migration"
+    ],
+    "procedure": "Version a stable data model separate from live objects. Upgrade a copy, validate references and atomically replace only after readback. Interrupt each write boundary and restore the last valid generation.",
+    "source": "gamedev-skills/awesome-gamedev-agent-skills",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/disciplines/save-systems/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Save game",
+    "listing": "save-systems"
+  },
+  {
+    "id": "ebitengine-game",
+    "stage": 4,
+    "terms": [
+      "layout",
+      "go game",
+      "ebiten game"
+    ],
+    "procedure": "Keep deterministic input and simulation in Update and reuse images in Draw. Exercise layout changes and check logical pointer coordinates and allocation counts during repeated frames.",
+    "source": "gamedev-skills/awesome-gamedev-agent-skills",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/ebitengine/ebitengine-game/SKILL.md",
+    "engine": "ebitengine",
+    "bridge": false,
+    "category": "Layout",
+    "listing": "ebitengine-game"
+  },
+  {
+    "id": "card-game",
+    "stage": 1,
+    "terms": [
+      "card game",
+      "deckbuilder",
+      "deck building",
+      "deckbuilding",
+      "tcg"
+    ],
+    "procedure": "Model ordered zones and a deterministic effect queue. Simulate draws through reshuffles and canceled turns and assert each unique card occupies exactly one legal zone.",
+    "source": "gamedev-skills/awesome-gamedev-agent-skills",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/genres/card-game/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Card game",
+    "listing": "card-game"
+  },
+  {
+    "id": "fps-shooter",
+    "stage": 1,
+    "terms": [
+      "fps shooter",
+      "first person shooter",
+      "shooter",
+      "gunplay",
+      "hitscan"
+    ],
+    "procedure": "Separate view aim, barrel obstruction and hit authority. Replay spread with fixed seeds and verify a camera peeking past a wall cannot fire through the blocked muzzle.",
+    "source": "gamedev-skills/awesome-gamedev-agent-skills",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/genres/fps-shooter/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Fps shooter",
+    "listing": "fps-shooter"
+  },
+  {
+    "id": "puzzle",
+    "stage": 1,
+    "terms": [
+      "puzzle",
+      "puzzles",
+      "sokoban",
+      "match 3"
+    ],
+    "procedure": "Encode legal moves and canonical states. Use bounded search to verify authored solutions and mark timeouts unresolved. Replay undo and detect irrecoverable player states.",
+    "source": "gamedev-skills/awesome-gamedev-agent-skills",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/genres/puzzle/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Puzzle",
+    "listing": "puzzle"
+  },
+  {
+    "id": "survival-crafting",
+    "stage": 1,
+    "terms": [
+      "survival",
+      "crafting",
+      "recipe tree",
+      "hunger"
+    ],
+    "procedure": "Model resource renewal, tool dependencies and consumption per day. Simulate a bad spawn, lost starter tool and scarce resources and check that a recovery route remains.",
+    "source": "gamedev-skills/awesome-gamedev-agent-skills",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/genres/survival-crafting/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Survival",
+    "listing": "survival-crafting"
+  },
+  {
+    "id": "tower-defense",
+    "stage": 1,
+    "terms": [
+      "tower defense",
+      "tower defence",
+      "creep waves",
+      "td game"
+    ],
+    "procedure": "Validate the route before committing each tower placement. Replay seeded waves, inspect target ordering and measure leakage and income for cheap and expensive strategies.",
+    "source": "gamedev-skills/awesome-gamedev-agent-skills",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/genres/tower-defense/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Tower defense",
+    "listing": "tower-defense"
+  },
+  {
+    "id": "game-jam",
+    "stage": 1,
+    "terms": [
+      "game jam",
+      "gamejam",
+      "ludum dare"
+    ],
+    "procedure": "Budget a complete playable loop before optional features. Make a clean export at the first checkpoint and reserve time to verify reset, credits and the submission archive.",
+    "source": "gamedev-skills/awesome-gamedev-agent-skills",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/workflows/game-jam/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Game jam",
+    "listing": "game-jam"
+  },
+  {
+    "id": "prototype-fast",
+    "stage": 1,
+    "terms": [
+      "quick prototype",
+      "rapid prototype",
+      "proof of concept"
+    ],
+    "procedure": "Name one uncertainty and the cheapest observable decision. Build with disposable visuals and test the decision before investing in systems that cannot change the outcome.",
+    "source": "gamedev-skills/awesome-gamedev-agent-skills",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/workflows/prototype-fast/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Quick prototype",
+    "listing": "prototype-fast"
+  },
+  {
+    "id": "godot-2d-movement",
+    "stage": 4,
+    "terms": [
+      "2d movement",
+      "characterbody2d",
+      "platforming",
+      "movement",
+      "jump"
+    ],
+    "procedure": "Use the installed physics callback and CharacterBody2D velocity conventions. Verify moving floors, buffered jumps and corner slides while changing the render rate independently.",
+    "source": "gamedev-skills/awesome-gamedev-agent-skills",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/godot/godot-2d-movement/SKILL.md",
+    "engine": "godot",
+    "bridge": false,
+    "category": "2d movement",
+    "listing": "godot-2d-movement"
+  },
+  {
+    "id": "godot-audio",
+    "stage": 8,
+    "terms": [
+      "audio",
+      "sound effects",
+      "audio bus",
+      "sfx"
+    ],
+    "procedure": "Route emitters through named buses and bound overlapping voices. Trigger simultaneous sounds, switch scenes and verify no orphan playback and persistent mute settings.",
+    "source": "gamedev-skills/awesome-gamedev-agent-skills",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/godot/godot-audio/SKILL.md",
+    "engine": "godot",
+    "bridge": false,
+    "category": "Audio",
+    "listing": "godot-audio"
+  },
+  {
+    "id": "godot-gdscript",
+    "stage": 4,
+    "terms": [
+      "gdscript",
+      "script errors",
+      "typed arrays"
+    ],
+    "procedure": "Check the target Godot minor release before selecting typed collections and signal syntax. Parse and instantiate the script and exercise missing node and freed object paths.",
+    "source": "gamedev-skills/awesome-gamedev-agent-skills",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/godot/godot-gdscript/SKILL.md",
+    "engine": "godot",
+    "bridge": false,
+    "category": "Gdscript",
+    "listing": "godot-gdscript"
+  },
+  {
+    "id": "godot-nodes-scenes",
+    "stage": 4,
+    "terms": [
+      "nodes",
+      "scene tree",
+      "packedscene",
+      "scene ownership"
+    ],
+    "procedure": "Split reusable behavior into scenes with explicit child ownership. Instantiate two copies, save and reopen, then verify inherited overrides and child paths remain independent.",
+    "source": "gamedev-skills/awesome-gamedev-agent-skills",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/godot/godot-nodes-scenes/SKILL.md",
+    "engine": "godot",
+    "bridge": false,
+    "category": "Nodes",
+    "listing": "godot-nodes-scenes"
+  },
+  {
+    "id": "godot-resources",
+    "stage": 4,
+    "terms": [
+      "resources",
+      "tres",
+      "resource loader"
+    ],
+    "procedure": "Choose shared immutable definitions versus per-instance resources. Mutate one instance and reload the scene to detect aliased subresources or unintended cache writes.",
+    "source": "gamedev-skills/awesome-gamedev-agent-skills",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/godot/godot-resources/SKILL.md",
+    "engine": "godot",
+    "bridge": false,
+    "category": "Resources",
+    "listing": "godot-resources"
+  },
+  {
+    "id": "godot-signals-groups",
+    "stage": 4,
+    "terms": [
+      "signals",
+      "signal connection",
+      "groups",
+      "events"
+    ],
+    "procedure": "Choose direct signals for known listeners and groups for bounded broadcasts. Spawn, reparent and free receivers and assert one call per event and none after teardown.",
+    "source": "gamedev-skills/awesome-gamedev-agent-skills",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/godot/godot-signals-groups/SKILL.md",
+    "engine": "godot",
+    "bridge": false,
+    "category": "Signals",
+    "listing": "godot-signals-groups"
+  },
+  {
+    "id": "godot-tilemap",
+    "stage": 4,
+    "terms": [
+      "tilemap",
+      "tilemaplayer",
+      "tileset",
+      "terrain set"
+    ],
+    "procedure": "Match the TileMap or TileMapLayer API to the editor. Paint a border fixture and inspect terrain transitions, navigation seams and collision masks after scene reload.",
+    "source": "gamedev-skills/awesome-gamedev-agent-skills",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/godot/godot-tilemap/SKILL.md",
+    "engine": "godot",
+    "bridge": false,
+    "category": "Tilemap",
+    "listing": "godot-tilemap"
+  },
+  {
+    "id": "defold-core",
+    "stage": 4,
+    "terms": [
+      "collection proxy",
+      "defold game",
+      "defold lifecycle"
+    ],
+    "procedure": "Coordinate asynchronous collection loading with message ownership. Repeat load and unload and verify input focus, factory counts and resource release.",
+    "source": "gamedev-skills/awesome-gamedev-agent-skills",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/other-engines/defold-core/SKILL.md",
+    "engine": "defold",
+    "bridge": false,
+    "category": "Collection proxy",
+    "listing": "defold-core"
+  },
+  {
+    "id": "love2d-core",
+    "stage": 4,
+    "terms": [
+      "love game",
+      "love2d game",
+      "lua game"
+    ],
+    "procedure": "Keep game state outside draw callbacks and clamp catch-up after suspension. Test a packaged .love archive from a clean path with case-sensitive asset names.",
+    "source": "gamedev-skills/awesome-gamedev-agent-skills",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/other-engines/love2d-core/SKILL.md",
+    "engine": "love2d",
+    "bridge": false,
+    "category": "Love game",
+    "listing": "love2d-core"
+  },
+  {
+    "id": "roblox-characters",
+    "stage": 4,
+    "terms": [
+      "characters",
+      "humanoid",
+      "respawn",
+      "avatar"
+    ],
+    "procedure": "Bind behavior at character creation and disconnect at removal. Exercise respawn and avatar scale variants and count active input handlers and animations.",
+    "source": "gamedev-skills/awesome-gamedev-agent-skills",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/other-engines/roblox-characters/SKILL.md",
+    "engine": "roblox",
+    "bridge": false,
+    "category": "Characters",
+    "listing": "roblox-characters"
+  },
+  {
+    "id": "roblox-physics",
+    "stage": 9,
+    "terms": [
+      "physics",
+      "network ownership",
+      "collision groups"
+    ],
+    "procedure": "Assign collision groups and check assembly ownership under real client count. Compare server and client transforms for vehicle handoff, rapid impacts and sleep.",
+    "source": "gamedev-skills/awesome-gamedev-agent-skills",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/87a50afff22be42be0deb8f60c85fac1189794e4",
+    "engine": "roblox",
+    "bridge": false,
+    "category": "Physics",
+    "listing": "roblox-physics"
+  },
+  {
+    "id": "roblox-simulator-economy",
+    "stage": 1,
+    "terms": [
+      "simulator economy",
+      "rebirth",
+      "prestige"
+    ],
+    "procedure": "Calculate earned currency per minute across upgrades and rebirth resets. Test server-side grants and compare return times for new and advanced players.",
+    "source": "gamedev-skills/awesome-gamedev-agent-skills",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/other-engines/roblox-simulator-economy/SKILL.md",
+    "engine": "roblox",
+    "bridge": false,
+    "category": "Simulator economy",
+    "listing": "roblox-simulator-economy"
+  },
+  {
+    "id": "roblox-studio-workflow",
+    "stage": 4,
+    "terms": [
+      "roblox studio",
+      "rojo",
+      "place file"
+    ],
+    "procedure": "Determine the source of truth for scripts and data model. Sync a minimal change into an isolated place and verify untouched instances survive a round trip.",
+    "source": "gamedev-skills/awesome-gamedev-agent-skills",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/other-engines/roblox-studio-workflow/SKILL.md",
+    "engine": "roblox",
+    "bridge": false,
+    "category": "Roblox studio",
+    "listing": "roblox-studio-workflow"
+  },
+  {
+    "id": "roblox-ui",
+    "stage": 7,
+    "terms": [
+      "gui",
+      "screengui",
+      "hud",
+      "ui",
+      "mobile ui"
+    ],
+    "procedure": "Use scale, constraints and safe insets to size controls. Test phone and console navigation and ensure respawn creates only one persistent screen layer.",
+    "source": "gamedev-skills/awesome-gamedev-agent-skills",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/87a50afff22be42be0deb8f60c85fac1189794e4",
+    "engine": "roblox",
+    "bridge": false,
+    "category": "Gui",
+    "listing": "roblox-ui"
+  },
+  {
+    "id": "unity-csharp-scripting",
+    "stage": 4,
+    "terms": [
+      "csharp",
+      "monobehaviour",
+      "unity scripting",
+      "serializedfield"
+    ],
+    "procedure": "Assign initialization, subscription and cleanup to matching lifecycle events. Run with scene and domain reload toggled and check pooled instances for duplicated subscriptions.",
+    "source": "gamedev-skills/awesome-gamedev-agent-skills",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/unity/unity-csharp-scripting/SKILL.md",
+    "engine": "unity",
+    "bridge": false,
+    "category": "C#",
+    "listing": "unity-csharp-scripting"
+  },
+  {
+    "id": "unity-input-system",
+    "stage": 4,
+    "terms": [
+      "input",
+      "controls",
+      "input actions",
+      "new input system",
+      "action map"
+    ],
+    "procedure": "Define action maps for play and menus with explicit control schemes. Test device hot-plug and map transitions while a held action is active.",
+    "source": "gamedev-skills/awesome-gamedev-agent-skills",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/unity/unity-input-system/SKILL.md",
+    "engine": "unity",
+    "bridge": false,
+    "category": "Input",
+    "listing": "unity-input-system"
+  },
+  {
+    "id": "unity-navmesh",
+    "stage": 9,
+    "terms": [
+      "navmesh",
+      "agent navigation",
+      "pathfinding"
+    ],
+    "procedure": "Check bake sources, radius and agent type. Wait for path completion and handle partial results. Test disconnected islands, moving blockers and off-mesh links.",
+    "source": "gamedev-skills/awesome-gamedev-agent-skills",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/unity/unity-navmesh/SKILL.md",
+    "engine": "unity",
+    "bridge": false,
+    "category": "Navmesh",
+    "listing": "unity-navmesh"
+  },
+  {
+    "id": "unity-scriptableobjects",
+    "stage": 3,
+    "terms": [
+      "scriptableobject",
+      "scriptableobjects",
+      "asset data"
+    ],
+    "procedure": "Keep authoring assets immutable in play and copy runtime state. Compare asset serialization before and after a play session and an editor restart.",
+    "source": "gamedev-skills/awesome-gamedev-agent-skills",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/unity/unity-scriptableobjects/SKILL.md",
+    "engine": "unity",
+    "bridge": false,
+    "category": "Scriptableobject",
+    "listing": "unity-scriptableobjects"
+  },
+  {
+    "id": "unity-tilemap-2d",
+    "stage": 4,
+    "terms": [
+      "tilemap",
+      "tile palette",
+      "rule tile",
+      "2d tiles"
+    ],
+    "procedure": "Align grid units, sprite pivots and sorting layers before composing colliders. Traverse a seam and repaint neighbors to verify rule propagation.",
+    "source": "gamedev-skills/awesome-gamedev-agent-skills",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/unity/unity-tilemap-2d/SKILL.md",
+    "engine": "unity",
+    "bridge": false,
+    "category": "Tilemap",
+    "listing": "unity-tilemap-2d"
+  },
+  {
+    "id": "unreal-enhanced-input",
+    "stage": 4,
+    "terms": [
+      "enhanced input",
+      "input mapping context",
+      "input actions",
+      "controls"
+    ],
+    "procedure": "Install mapping contexts on the local player with explicit priority. Test possession changes, UI takeover and focus recovery without duplicated triggers.",
+    "source": "gamedev-skills/awesome-gamedev-agent-skills",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/unreal/unreal-enhanced-input/SKILL.md",
+    "engine": "unreal",
+    "bridge": false,
+    "category": "Enhanced input",
+    "listing": "unreal-enhanced-input"
+  },
+  {
+    "id": "phaser-arcade-physics",
+    "stage": 9,
+    "terms": [
+      "arcade physics",
+      "arcade body",
+      "collider",
+      "collision"
+    ],
+    "procedure": "Set collision body size independently of sprite frame trim. Test fast objects, one-way platforms and restart while inspecting collider registration counts.",
+    "source": "gamedev-skills/awesome-gamedev-agent-skills",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/web-engines/phaser-arcade-physics/SKILL.md",
+    "engine": "phaser",
+    "bridge": false,
+    "category": "Arcade physics",
+    "listing": "phaser-arcade-physics"
+  },
+  {
+    "id": "phaser-core",
+    "stage": 4,
+    "terms": [
+      "phaser game",
+      "scenes",
+      "scene restart",
+      "preload"
+    ],
+    "procedure": "Match boot, preload and shutdown hooks to the installed Phaser major. Test asset failure, restart and scale changes with a single registered input path.",
+    "source": "gamedev-skills/awesome-gamedev-agent-skills",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/web-engines/phaser-core/SKILL.md",
+    "engine": "phaser",
+    "bridge": false,
+    "category": "Phaser game",
+    "listing": "phaser-core"
+  },
+  {
+    "id": "pixijs-rendering",
+    "stage": 4,
+    "terms": [
+      "renderer",
+      "rendering",
+      "render texture",
+      "batching"
+    ],
+    "procedure": "Inspect renderer backend and resolution before optimizing batches. Compare one frame before and after changes to texture grouping and verify ordering and blending.",
+    "source": "gamedev-skills/awesome-gamedev-agent-skills",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/web-engines/pixijs-rendering/SKILL.md",
+    "engine": "pixijs",
+    "bridge": false,
+    "category": "Renderer",
+    "listing": "pixijs-rendering"
+  },
+  {
+    "id": "threejs-materials-lighting",
+    "stage": 9,
+    "terms": [
+      "pbr",
+      "material lighting",
+      "environment map",
+      "hdri"
+    ],
+    "procedure": "Use a neutral reference object under a known environment and exposure. Compare roughness and metal response without changing output transforms between captures.",
+    "source": "gamedev-skills/awesome-gamedev-agent-skills",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/web-engines/threejs-materials-lighting/SKILL.md",
+    "engine": "threejs",
+    "bridge": false,
+    "category": "Pbr",
+    "listing": "threejs-materials-lighting"
+  },
+  {
+    "id": "threejs-scene-setup",
+    "stage": 4,
+    "terms": [
+      "scene setup",
+      "renderer setup",
+      "perspective camera"
+    ],
+    "procedure": "Initialize camera, renderer and canvas sizing from actual container bounds. Verify projection after resize and release scene resources on remount.",
+    "source": "gamedev-skills/awesome-gamedev-agent-skills",
+    "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/87a50afff22be42be0deb8f60c85fac1189794e4/skills/web-engines/threejs-scene-setup/SKILL.md",
+    "engine": "threejs",
+    "bridge": false,
+    "category": "Scene setup",
+    "listing": "threejs-scene-setup"
+  },
+  {
+    "id": "threejs-fundamentals",
+    "stage": 4,
+    "terms": [
+      "threejs basics",
+      "scene graph",
+      "threejs game",
+      "object3d"
+    ],
+    "procedure": "Choose world units, handedness and ownership before attaching objects. Compare local and world transforms after reparenting and dispose shared resources only at the final owner.",
+    "source": "CloudAI-X/threejs-skills",
+    "url": "https://github.com/CloudAI-X/threejs-skills/blob/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-fundamentals/SKILL.md",
+    "engine": "threejs",
+    "bridge": false,
+    "category": "Threejs basics",
+    "listing": "threejs-fundamentals"
+  },
+  {
+    "id": "threejs-shaders",
+    "stage": 9,
+    "terms": [
+      "shader",
+      "shaders",
+      "shadermaterial",
+      "glsl"
+    ],
+    "procedure": "Match uniform updates and shader chunks to the installed renderer. Verify both color output and depth or shadow passes after vertex displacement.",
+    "source": "CloudAI-X/threejs-skills",
+    "url": "https://github.com/CloudAI-X/threejs-skills/blob/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-shaders/SKILL.md",
+    "engine": "threejs",
+    "bridge": false,
+    "category": "Shader",
+    "listing": "threejs-shaders"
+  },
+  {
+    "id": "threejs-materials",
+    "stage": 9,
+    "terms": [
+      "materials",
+      "material",
+      "meshstandardmaterial",
+      "transparency"
+    ],
+    "procedure": "Choose the cheapest shading model that meets the reference. Test alpha sorting and depth writes with overlapping surfaces and record compiled program counts.",
+    "source": "CloudAI-X/threejs-skills",
+    "url": "https://github.com/CloudAI-X/threejs-skills/blob/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-materials/SKILL.md",
+    "engine": "threejs",
+    "bridge": false,
+    "category": "Materials",
+    "listing": "threejs-materials"
+  },
+  {
+    "id": "threejs-geometry",
+    "stage": 9,
+    "terms": [
+      "geometry",
+      "buffergeometry",
+      "instancing",
+      "instancedmesh"
+    ],
+    "procedure": "Validate buffer lengths, winding, normals and indices. Update bounds after procedural deformation and check ray hits and culling at camera edges.",
+    "source": "CloudAI-X/threejs-skills",
+    "url": "https://github.com/CloudAI-X/threejs-skills/blob/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-geometry/SKILL.md",
+    "engine": "threejs",
+    "bridge": false,
+    "category": "Geometry",
+    "listing": "threejs-geometry"
+  },
+  {
+    "id": "threejs-lighting",
+    "stage": 9,
+    "terms": [
+      "lighting",
+      "shadows",
+      "light probes",
+      "directional light"
+    ],
+    "procedure": "Fit the shadow frustum to the visible play space and budget shadow casters. Sweep the camera and check contact acne, light leaks and GPU pass time.",
+    "source": "CloudAI-X/threejs-skills",
+    "url": "https://github.com/CloudAI-X/threejs-skills/blob/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-lighting/SKILL.md",
+    "engine": "threejs",
+    "bridge": false,
+    "category": "Lighting",
+    "listing": "threejs-lighting"
+  },
+  {
+    "id": "threejs-postprocessing",
+    "stage": 9,
+    "terms": [
+      "post processing",
+      "postprocessing",
+      "bloom",
+      "effectcomposer"
+    ],
+    "procedure": "Order linear effects before the final display transform and resize all intermediate targets. Compare a bypass frame for double gamma, bloom halos and fill cost.",
+    "source": "CloudAI-X/threejs-skills",
+    "url": "https://github.com/CloudAI-X/threejs-skills/blob/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-postprocessing/SKILL.md",
+    "engine": "threejs",
+    "bridge": false,
+    "category": "Post processing",
+    "listing": "threejs-postprocessing"
+  },
+  {
+    "id": "threejs-interaction",
+    "stage": 7,
+    "terms": [
+      "raycast",
+      "raycaster",
+      "picking",
+      "pointer",
+      "drag"
+    ],
+    "procedure": "Map pointer coordinates using the canvas rectangle and filter layers before hit tests. Test an offset viewport, touch cancel and occlusion by foreground objects.",
+    "source": "CloudAI-X/threejs-skills",
+    "url": "https://github.com/CloudAI-X/threejs-skills/blob/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-interaction/SKILL.md",
+    "engine": "threejs",
+    "bridge": false,
+    "category": "Raycast",
+    "listing": "threejs-interaction"
+  },
+  {
+    "id": "threejs-loaders",
+    "stage": 4,
+    "terms": [
+      "loading",
+      "gltf loader",
+      "asset loading",
+      "loadingmanager"
+    ],
+    "procedure": "Group asynchronous dependencies and track progress and cancellation. Delay one texture, reject a model and dispose a scene mid-load to verify safe fallback.",
+    "source": "CloudAI-X/threejs-skills",
+    "url": "https://github.com/CloudAI-X/threejs-skills/blob/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-loaders/SKILL.md",
+    "engine": "threejs",
+    "bridge": false,
+    "category": "Loading",
+    "listing": "threejs-loaders"
+  },
+  {
+    "id": "threejs-textures",
+    "stage": 5,
+    "terms": [
+      "textures",
+      "texture",
+      "anisotropy",
+      "uv"
+    ],
+    "procedure": "Distinguish color data from scalar maps and select filtering per asset. Inspect seams, mip transitions and GPU memory at minimum and maximum scale.",
+    "source": "CloudAI-X/threejs-skills",
+    "url": "https://github.com/CloudAI-X/threejs-skills/blob/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-textures/SKILL.md",
+    "engine": "threejs",
+    "bridge": false,
+    "category": "Textures",
+    "listing": "threejs-textures"
+  },
+  {
+    "id": "threejs-performance",
+    "stage": 11,
+    "terms": [
+      "optimization",
+      "performance",
+      "draw calls",
+      "webgl memory"
+    ],
+    "procedure": "Capture renderer counters before and after repeated level loads. Change one source of CPU or GPU cost and compare frame percentiles and live textures.",
+    "source": "CloudAI-X/threejs-skills",
+    "url": "https://github.com/CloudAI-X/threejs-skills/blob/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-performance/SKILL.md",
+    "engine": "threejs",
+    "bridge": false,
+    "category": "Optimization",
+    "listing": "threejs-performance"
+  },
+  {
+    "id": "threejs-react-three-fiber",
+    "stage": 4,
+    "terms": [
+      "r3f",
+      "react three fiber",
+      "useframe",
+      "react three drei"
+    ],
+    "procedure": "Keep simulation mutations in refs and share resources intentionally. Verify strict-mode remount, Suspense fallback and frame invalidation without per-frame React state churn.",
+    "source": "CloudAI-X/threejs-skills",
+    "url": "https://github.com/CloudAI-X/threejs-skills/blob/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-react-three-fiber/SKILL.md",
+    "engine": "threejs",
+    "bridge": false,
+    "category": "R3f",
+    "listing": "threejs-react-three-fiber"
+  },
+  {
+    "id": "threejs-labels",
+    "stage": 7,
+    "terms": [
+      "labels",
+      "css2drenderer",
+      "billboards",
+      "nameplates"
+    ],
+    "procedure": "Project anchors after camera updates and synchronize overlay sizing. Check depth rejection, offscreen clipping, pointer pass-through and text scale at zoom limits.",
+    "source": "CloudAI-X/threejs-skills",
+    "url": "https://github.com/CloudAI-X/threejs-skills/blob/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-labels/SKILL.md",
+    "engine": "threejs",
+    "bridge": false,
+    "category": "Labels",
+    "listing": "threejs-labels"
+  },
+  {
+    "id": "threejs-physics",
+    "stage": 9,
+    "terms": [
+      "physics",
+      "rapier",
+      "cannon",
+      "rigid bodies"
+    ],
+    "procedure": "Keep simulation ownership separate from interpolated meshes. Replay falls across varying render rates, measuring body-to-render alignment and contact event counts.",
+    "source": "CloudAI-X/threejs-skills",
+    "url": "https://github.com/CloudAI-X/threejs-skills/blob/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-physics/SKILL.md",
+    "engine": "threejs",
+    "bridge": false,
+    "category": "Physics",
+    "listing": "threejs-physics"
+  },
+  {
+    "id": "threejs-audio",
+    "stage": 8,
+    "terms": [
+      "positional audio",
+      "audio",
+      "listener",
+      "sound"
+    ],
+    "procedure": "Attach one listener to the active camera and resume from a trusted gesture. Swap cameras and verify distance falloff, voice disposal and mute behavior.",
+    "source": "CloudAI-X/threejs-skills",
+    "url": "https://github.com/CloudAI-X/threejs-skills/blob/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-audio/SKILL.md",
+    "engine": "threejs",
+    "bridge": false,
+    "category": "Positional audio",
+    "listing": "threejs-audio"
+  },
+  {
+    "id": "threejs-exporters",
+    "stage": 5,
+    "terms": [
+      "exporter",
+      "gltfexporter",
+      "export glb"
+    ],
+    "procedure": "Convert runtime-only materials and transforms to portable equivalents on a copy. Reload the output independently and compare bounds, clips and texture paths.",
+    "source": "CloudAI-X/threejs-skills",
+    "url": "https://github.com/CloudAI-X/threejs-skills/blob/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-exporters/SKILL.md",
+    "engine": "threejs",
+    "bridge": false,
+    "category": "Exporter",
+    "listing": "threejs-exporters"
+  },
+  {
+    "id": "threejs-webxr",
+    "stage": 4,
+    "terms": [
+      "webxr",
+      "xr",
+      "vr",
+      "ar"
+    ],
+    "procedure": "Use the XR animation loop and the appropriate reference space. Test input source replacement, session end and return to nonimmersive rendering.",
+    "source": "CloudAI-X/threejs-skills",
+    "url": "https://github.com/CloudAI-X/threejs-skills/blob/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-webxr/SKILL.md",
+    "engine": "threejs",
+    "bridge": false,
+    "category": "Webxr",
+    "listing": "threejs-webxr"
+  },
+  {
+    "id": "pixijs-performance",
+    "stage": 11,
+    "terms": [
+      "performance",
+      "slow frames",
+      "batches"
+    ],
+    "procedure": "Measure texture switches, draw calls and live objects over ten scene swaps. Compare a single culling or batching change on the weakest renderer.",
+    "source": "pixijs/pixijs-skills",
+    "url": "https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/performance.md",
+    "engine": "pixijs",
+    "bridge": false,
+    "category": "Performance",
+    "listing": "pixijs-performance"
+  },
+  {
+    "id": "pixijs-application",
+    "stage": 4,
+    "terms": [
+      "application",
+      "app init",
+      "app destroy"
+    ],
+    "procedure": "Await application initialization before attaching the canvas. Remount twice and check for duplicate tickers, resize observers and stale canvases.",
+    "source": "pixijs/pixijs-skills",
+    "url": "https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/application.md",
+    "engine": "pixijs",
+    "bridge": false,
+    "category": "Application",
+    "listing": "pixijs-application"
+  },
+  {
+    "id": "pixijs-scene-graphics",
+    "stage": 5,
+    "terms": [
+      "graphics",
+      "vector shapes",
+      "paths"
+    ],
+    "procedure": "Build reusable shape contexts with explicit stroke and fill order. Compare scaling and joins and check that disposing a shared context is safe.",
+    "source": "pixijs/pixijs-skills",
+    "url": "https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/scene-graphics.md",
+    "engine": "pixijs",
+    "bridge": false,
+    "category": "Graphics",
+    "listing": "pixijs-scene-graphics"
+  },
+  {
+    "id": "pixijs-core-concepts",
+    "stage": 4,
+    "terms": [
+      "renderer options",
+      "webgl backend",
+      "webgpu backend"
+    ],
+    "procedure": "Choose the renderer from actual support. Log the selected backend, simulate unavailable features and verify the fallback produces a usable frame.",
+    "source": "pixijs/pixijs-skills",
+    "url": "https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/core-concepts.md",
+    "engine": "pixijs",
+    "bridge": false,
+    "category": "Renderer options",
+    "listing": "pixijs-core-concepts"
+  },
+  {
+    "id": "pixijs-assets",
+    "stage": 4,
+    "terms": [
+      "assets",
+      "atlas loading",
+      "bundles"
+    ],
+    "procedure": "Give bundles stable aliases, preload only the critical path and release by ownership. Re-enter a scene and check shared textures still resolve.",
+    "source": "pixijs/pixijs-skills",
+    "url": "https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/assets.md",
+    "engine": "pixijs",
+    "bridge": false,
+    "category": "Assets",
+    "listing": "pixijs-assets"
+  },
+  {
+    "id": "pixijs-scene-sprite",
+    "stage": 5,
+    "terms": [
+      "sprite",
+      "sprites",
+      "animatedsprite"
+    ],
+    "procedure": "Keep anchor, trim and logical frame size separate. Preview a moving atlas across all frames and verify no pivot jump on texture replacement.",
+    "source": "pixijs/pixijs-skills",
+    "url": "https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/scene-sprite.md",
+    "engine": "pixijs",
+    "bridge": false,
+    "category": "Sprite",
+    "listing": "pixijs-scene-sprite"
+  },
+  {
+    "id": "pixijs-events",
+    "stage": 7,
+    "terms": [
+      "pointer events",
+      "hit area",
+      "pointer",
+      "events"
+    ],
+    "procedure": "Set event mode and explicit hit areas per interactive branch. Verify pointer cancellation, bubbling and disabled controls after a modal opens.",
+    "source": "pixijs/pixijs-skills",
+    "url": "https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/events.md",
+    "engine": "pixijs",
+    "bridge": false,
+    "category": "Pointer events",
+    "listing": "pixijs-events"
+  },
+  {
+    "id": "pixijs-scene-container",
+    "stage": 4,
+    "terms": [
+      "container",
+      "containers",
+      "sorting"
+    ],
+    "procedure": "Define parent transforms and stable draw order. Reparent a child while preserving its global pose and verify z-index changes affect intended siblings only.",
+    "source": "pixijs/pixijs-skills",
+    "url": "https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/scene-container.md",
+    "engine": "pixijs",
+    "bridge": false,
+    "category": "Container",
+    "listing": "pixijs-scene-container"
+  },
+  {
+    "id": "pixijs-math",
+    "stage": 3,
+    "terms": [
+      "point",
+      "local coordinates",
+      "coordinate conversion"
+    ],
+    "procedure": "Translate world positions through the correct inverse transform. Round-trip corners under rotated parents and nonuniform scaling and bound numerical error.",
+    "source": "pixijs/pixijs-skills",
+    "url": "https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/math.md",
+    "engine": "pixijs",
+    "bridge": false,
+    "category": "Point",
+    "listing": "pixijs-math"
+  },
+  {
+    "id": "pixijs-scene-core-concepts",
+    "stage": 4,
+    "terms": [
+      "render groups",
+      "scene graph",
+      "masking"
+    ],
+    "procedure": "Separate static layers from changing transforms and choose mask ownership. Inspect rendering before and after nesting, reordering and unmounting.",
+    "source": "pixijs/pixijs-skills",
+    "url": "https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/scene-core-concepts.md",
+    "engine": "pixijs",
+    "bridge": false,
+    "category": "Render groups",
+    "listing": "pixijs-scene-core-concepts"
+  },
+  {
+    "id": "pixijs-scene-text",
+    "stage": 7,
+    "terms": [
+      "text",
+      "bitmaptext",
+      "fonts"
+    ],
+    "procedure": "Wait for fonts before measuring layout. Compare dynamic labels and bitmap text under rapid score updates, missing glyphs and long translations.",
+    "source": "pixijs/pixijs-skills",
+    "url": "https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/scene-text.md",
+    "engine": "pixijs",
+    "bridge": false,
+    "category": "Text",
+    "listing": "pixijs-scene-text"
+  },
+  {
+    "id": "pixijs-ticker",
+    "stage": 3,
+    "terms": [
+      "ticker",
+      "delta time",
+      "game loop"
+    ],
+    "procedure": "Use explicit delta units and named callbacks. Pause and resume at multiple refresh rates and assert simulation distance and listener count stay stable.",
+    "source": "pixijs/pixijs-skills",
+    "url": "https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/ticker.md",
+    "engine": "pixijs",
+    "bridge": false,
+    "category": "Ticker",
+    "listing": "pixijs-ticker"
+  },
+  {
+    "id": "pixijs-filters",
+    "stage": 9,
+    "terms": [
+      "filter",
+      "filters",
+      "blur"
+    ],
+    "procedure": "Bound filter areas and set padding from the kernel. Compare cropped edges and GPU cost at several resolutions and with effects disabled.",
+    "source": "pixijs/pixijs-skills",
+    "url": "https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/filters.md",
+    "engine": "pixijs",
+    "bridge": false,
+    "category": "Filter",
+    "listing": "pixijs-filters"
+  },
+  {
+    "id": "pixijs-scene-particle-container",
+    "stage": 9,
+    "terms": [
+      "particles",
+      "particle container"
+    ],
+    "procedure": "Specify dynamic attributes and invalidate static data deliberately. Stress the peak emitter count and compare upload cost and culling bounds.",
+    "source": "pixijs/pixijs-skills",
+    "url": "https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/scene-particle-container.md",
+    "engine": "pixijs",
+    "bridge": false,
+    "category": "Particles",
+    "listing": "pixijs-scene-particle-container"
+  },
+  {
+    "id": "pixijs-custom-rendering",
+    "stage": 9,
+    "terms": [
+      "custom render",
+      "render pipe",
+      "uniforms"
+    ],
+    "procedure": "Match binding layouts to the actual backend. Render a known primitive through the custom pass, then check subsequent default rendering for state leakage.",
+    "source": "pixijs/pixijs-skills",
+    "url": "https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/custom-rendering.md",
+    "engine": "pixijs",
+    "bridge": false,
+    "category": "Custom render",
+    "listing": "pixijs-custom-rendering"
+  },
+  {
+    "id": "pixijs-create",
+    "stage": 4,
+    "terms": [
+      "new project",
+      "scaffold",
+      "starter"
+    ],
+    "procedure": "Select the smallest compatible template with pinned dependencies. Verify type checking, clean production build and relative asset paths under a subdirectory.",
+    "source": "pixijs/pixijs-skills",
+    "url": "https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/create.md",
+    "engine": "pixijs",
+    "bridge": false,
+    "category": "New project",
+    "listing": "pixijs-create"
+  },
+  {
+    "id": "pixijs-color",
+    "stage": 5,
+    "terms": [
+      "color",
+      "tint",
+      "colour"
+    ],
+    "procedure": "Normalize incoming color representation and alpha handling. Compare transparent edges on light and dark backgrounds with the authored swatch values.",
+    "source": "pixijs/pixijs-skills",
+    "url": "https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/color.md",
+    "engine": "pixijs",
+    "bridge": false,
+    "category": "Color",
+    "listing": "pixijs-color"
+  },
+  {
+    "id": "pixijs-blend-modes",
+    "stage": 9,
+    "terms": [
+      "blend mode",
+      "additive",
+      "blending"
+    ],
+    "procedure": "Check supported blend operations and isolate advanced modes. Render overlapping sprites and compare premultiplied edges across backends.",
+    "source": "pixijs/pixijs-skills",
+    "url": "https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/blend-modes.md",
+    "engine": "pixijs",
+    "bridge": false,
+    "category": "Blend mode",
+    "listing": "pixijs-blend-modes"
+  },
+  {
+    "id": "pixijs-scene-dom-container",
+    "stage": 7,
+    "terms": [
+      "dom container",
+      "dom overlay"
+    ],
+    "procedure": "Synchronize canvas transforms and DOM bounds at resize. Check focus traversal and ensure one input does not activate both layers.",
+    "source": "pixijs/pixijs-skills",
+    "url": "https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/scene-dom-container.md",
+    "engine": "pixijs",
+    "bridge": false,
+    "category": "Dom container",
+    "listing": "pixijs-scene-dom-container"
+  },
+  {
+    "id": "pixijs-scene-mesh",
+    "stage": 9,
+    "terms": [
+      "mesh",
+      "meshplane",
+      "rope"
+    ],
+    "procedure": "Validate index and UV buffers and update only changing vertices. Test a stretched mesh at both extrema for cracks and invalid bounds.",
+    "source": "pixijs/pixijs-skills",
+    "url": "https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/scene-mesh.md",
+    "engine": "pixijs",
+    "bridge": false,
+    "category": "Mesh",
+    "listing": "pixijs-scene-mesh"
+  },
+  {
+    "id": "pixijs-environments",
+    "stage": 4,
+    "terms": [
+      "headless",
+      "worker",
+      "offscreen"
+    ],
+    "procedure": "Select an environment adapter before loading assets. Verify worker messaging, font availability and a fallback path when OffscreenCanvas is absent.",
+    "source": "pixijs/pixijs-skills",
+    "url": "https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/environments.md",
+    "engine": "pixijs",
+    "bridge": false,
+    "category": "Headless",
+    "listing": "pixijs-environments"
+  },
+  {
+    "id": "pixijs-scene-gif",
+    "stage": 6,
+    "terms": [
+      "gif",
+      "animated gif"
+    ],
+    "procedure": "Honor individual frame delays and disposal methods. Test pause, loop boundaries and memory release after changing screens.",
+    "source": "pixijs/pixijs-skills",
+    "url": "https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/scene-gif.md",
+    "engine": "pixijs",
+    "bridge": false,
+    "category": "Gif",
+    "listing": "pixijs-scene-gif"
+  },
+  {
+    "id": "pixijs-accessibility",
+    "stage": 7,
+    "terms": [
+      "accessibility",
+      "keyboard",
+      "screen reader"
+    ],
+    "procedure": "Expose only meaningful actions to the accessibility layer. Verify labels, tab order, focus visibility and keyboard-only completion.",
+    "source": "pixijs/pixijs-skills",
+    "url": "https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/accessibility.md",
+    "engine": "pixijs",
+    "bridge": false,
+    "category": "Accessibility",
+    "listing": "pixijs-accessibility"
+  },
+  {
+    "id": "pixijs-migration-v8",
+    "stage": 4,
+    "terms": [
+      "pixi v8",
+      "migrate",
+      "migration",
+      "v8 upgrade"
+    ],
+    "procedure": "Inventory old initialization, graphics and event APIs. Port a single scene and compare render, interactions and cleanup before migrating the remainder.",
+    "source": "pixijs/pixijs-skills",
+    "url": "https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/migration-v8.md",
+    "engine": "pixijs",
+    "bridge": false,
+    "category": "Pixi v8",
+    "listing": "pixijs-migration-v8"
+  },
+  {
+    "id": "pixijs-html-source",
+    "stage": 5,
+    "terms": [
+      "html source",
+      "html texture"
+    ],
+    "procedure": "Verify markup provenance, font readiness and texture invalidation. Compare line wrapping and resolution after dynamic updates on supported browsers.",
+    "source": "pixijs/pixijs-skills",
+    "url": "https://github.com/pixijs/pixijs-skills/blob/85b33ab522fb49069cb989d4cba47b59fbad6ed3/skills/pixijs/references/html-source.md",
+    "engine": "pixijs",
+    "bridge": false,
+    "category": "Html source",
+    "listing": "pixijs-html-source"
+  },
+  {
+    "id": "unity-cli",
+    "stage": 4,
+    "terms": [
+      "unity cli",
+      "editor automation"
+    ],
+    "procedure": "Resolve CLI version, editor path and project identity before invoking supported commands. Capture compilation state, exit code and fresh editor logs.",
+    "source": "Unity-Technologies/skills",
+    "url": "https://github.com/Unity-Technologies/skills/blob/e1193de643289528359b5a59369f51e9ec9e2db5/skills/unity-cli/SKILL.md",
+    "engine": "unity",
+    "bridge": false,
+    "category": "Unity cli",
+    "listing": "unity-cli"
+  },
+  {
+    "id": "unity-package-management",
+    "stage": 4,
+    "terms": [
+      "package manager",
+      "upm",
+      "unity packages"
+    ],
+    "procedure": "Read manifest and resolved lock together. Change one package at a time and verify clean resolution, assembly compatibility and editor restart.",
+    "source": "Unity-Technologies/skills",
+    "url": "https://github.com/Unity-Technologies/skills/blob/e1193de643289528359b5a59369f51e9ec9e2db5/skills/unity-package-management/SKILL.md",
+    "engine": "unity",
+    "bridge": false,
+    "category": "Package manager",
+    "listing": "unity-package-management"
+  },
+  {
+    "id": "new-unity-project",
+    "stage": 4,
+    "terms": [
+      "new unity project",
+      "unity template"
+    ],
+    "procedure": "Choose the editor version and render pipeline against the target device. Open a minimal scene and make a baseline player build before importing content.",
+    "source": "Unity-Technologies/skills",
+    "url": "https://github.com/Unity-Technologies/skills/blob/e1193de643289528359b5a59369f51e9ec9e2db5/skills/new-unity-project/SKILL.md",
+    "engine": "unity",
+    "bridge": false,
+    "category": "New unity project",
+    "listing": "new-unity-project"
+  },
+  {
+    "id": "unity-urp-postprocessing",
+    "stage": 9,
+    "terms": [
+      "post processing",
+      "postprocessing",
+      "volumes"
+    ],
+    "procedure": "Check camera flags, renderer and volume layer mask. Capture the same frame with each override disabled and compare GPU and color output.",
+    "source": "Unity-Technologies/skills",
+    "url": "https://github.com/Unity-Technologies/skills/blob/e1193de643289528359b5a59369f51e9ec9e2db5/skills/urp-postprocessing/SKILL.md",
+    "engine": "unity",
+    "bridge": false,
+    "category": "Post processing",
+    "listing": "urp-postprocessing"
+  },
+  {
+    "id": "unity-optimize-text-mesh-pro",
+    "stage": 7,
+    "terms": [
+      "tmp",
+      "textmeshpro",
+      "text mesh pro"
+    ],
+    "procedure": "Trace dynamic font atlas growth and canvas rebuilds on frequent updates. Reuse text buffers and verify translated glyphs and frame allocations.",
+    "source": "Unity-Technologies/skills",
+    "url": "https://github.com/Unity-Technologies/skills/blob/e1193de643289528359b5a59369f51e9ec9e2db5/skills/optimize-text-mesh-pro/SKILL.md",
+    "engine": "unity",
+    "bridge": false,
+    "category": "Tmp",
+    "listing": "optimize-text-mesh-pro"
+  },
+  {
+    "id": "unity-optimize-audio",
+    "stage": 8,
+    "terms": [
+      "optimize audio",
+      "audio compression",
+      "voice limits"
+    ],
+    "procedure": "Classify music, ambience and one-shots by load mode. Compare first playback latency, memory and decoding spikes during simultaneous events.",
+    "source": "Unity-Technologies/skills",
+    "url": "https://github.com/Unity-Technologies/skills/blob/e1193de643289528359b5a59369f51e9ec9e2db5/skills/optimize-audio/SKILL.md",
+    "engine": "unity",
+    "bridge": false,
+    "category": "Optimize audio",
+    "listing": "optimize-audio"
+  },
+  {
+    "id": "unity-build-live-game",
+    "stage": 4,
+    "terms": [
+      "build live game",
+      "live build"
+    ],
+    "procedure": "Check active build profile and workspace changes before previewing. Distinguish editor playback from a clean built player and collect both logs.",
+    "source": "Unity-Technologies/skills",
+    "url": "https://github.com/Unity-Technologies/skills/blob/e1193de643289528359b5a59369f51e9ec9e2db5/skills/build-live-game/SKILL.md",
+    "engine": "unity",
+    "bridge": false,
+    "category": "Build live game",
+    "listing": "build-live-game"
+  },
+  {
+    "id": "unity-shader-graph-create-custom-node",
+    "stage": 9,
+    "terms": [
+      "custom function node",
+      "custom shader node"
+    ],
+    "procedure": "Declare precision-specific signatures and explicit ports. Compile preview and player variants and verify a numeric input fixture on both paths.",
+    "source": "Unity-Technologies/skills",
+    "url": "https://github.com/Unity-Technologies/skills/blob/e1193de643289528359b5a59369f51e9ec9e2db5/skills/shader-graph-create-custom-node/SKILL.md",
+    "engine": "unity",
+    "bridge": false,
+    "category": "Custom function node",
+    "listing": "shader-graph-create-custom-node"
+  },
+  {
+    "id": "unity-levelplay-unity-integration",
+    "stage": 12,
+    "terms": [
+      "levelplay",
+      "ad mediation"
+    ],
+    "procedure": "Verify consent state and test identifiers before initializing the SDK. Simulate unavailable inventory and repeated rewarded callbacks without duplicate grants.",
+    "source": "Unity-Technologies/skills",
+    "url": "https://github.com/Unity-Technologies/skills/blob/e1193de643289528359b5a59369f51e9ec9e2db5/skills/levelplay-unity-integration/SKILL.md",
+    "engine": "unity",
+    "bridge": false,
+    "category": "Levelplay",
+    "listing": "levelplay-unity-integration"
+  },
+  {
+    "id": "unity-sprite-editor",
+    "stage": 5,
+    "terms": [
+      "sprite editor",
+      "sprite slicing"
+    ],
+    "procedure": "Define pixels per unit, trim bounds and shared pivots. Reimport a revised sheet and verify existing sprite references and clip alignment.",
+    "source": "Unity-Technologies/skills",
+    "url": "https://github.com/Unity-Technologies/skills/blob/e1193de643289528359b5a59369f51e9ec9e2db5/skills/sprite-editor/SKILL.md",
+    "engine": "unity",
+    "bridge": false,
+    "category": "Sprite editor",
+    "listing": "sprite-editor"
+  },
+  {
+    "id": "unity-implement-in-app-purchases",
+    "stage": 12,
+    "terms": [
+      "unity iap",
+      "in app purchase",
+      "purchases"
+    ],
+    "procedure": "Wait for verified store results before granting. Exercise pending, duplicate, refunded and restored purchases with sandbox receipts.",
+    "source": "Unity-Technologies/skills",
+    "url": "https://github.com/Unity-Technologies/skills/blob/e1193de643289528359b5a59369f51e9ec9e2db5/skills/implement-in-app-purchases/SKILL.md",
+    "engine": "unity",
+    "bridge": false,
+    "category": "Unity iap",
+    "listing": "implement-in-app-purchases"
+  },
+  {
+    "id": "unity-validate-urp-render-graph-renderer-feature",
+    "stage": 9,
+    "terms": [
+      "render graph",
+      "renderer feature"
+    ],
+    "procedure": "Declare pass inputs, outputs and camera scope. Inspect dependency order, texture lifetimes and temporary memory on base and overlay cameras.",
+    "source": "Unity-Technologies/skills",
+    "url": "https://github.com/Unity-Technologies/skills/blob/e1193de643289528359b5a59369f51e9ec9e2db5/skills/validate-urp-render-graph-renderer-feature/SKILL.md",
+    "engine": "unity",
+    "bridge": false,
+    "category": "Render graph",
+    "listing": "validate-urp-render-graph-renderer-feature"
+  },
+  {
+    "id": "unity-initialize-ai-navigation",
+    "stage": 9,
+    "terms": [
+      "ai navigation",
+      "navmesh surface"
+    ],
+    "procedure": "Check package version, layers and agent dimensions before baking. Validate representative paths across stairs, gaps and a runtime obstacle.",
+    "source": "Unity-Technologies/skills",
+    "url": "https://github.com/Unity-Technologies/skills/blob/e1193de643289528359b5a59369f51e9ec9e2db5/skills/initialize-ai-navigation/SKILL.md",
+    "engine": "unity",
+    "bridge": false,
+    "category": "Ai navigation",
+    "listing": "initialize-ai-navigation"
+  },
+  {
+    "id": "unity-optimize-web",
+    "stage": 11,
+    "terms": [
+      "unity webgl",
+      "web build",
+      "web optimization"
+    ],
+    "procedure": "Measure compressed payload, decompression and peak heap on cold start. Check server headers and browser memory pressure during level transitions.",
+    "source": "Unity-Technologies/skills",
+    "url": "https://github.com/Unity-Technologies/skills/blob/e1193de643289528359b5a59369f51e9ec9e2db5/skills/optimize-web/SKILL.md",
+    "engine": "unity",
+    "bridge": false,
+    "category": "Unity webgl",
+    "listing": "optimize-web"
+  },
+  {
+    "id": "unity-ui-ugui",
+    "stage": 7,
+    "terms": [
+      "ugui",
+      "canvas scaler",
+      "recttransform"
+    ],
+    "procedure": "Set scaler and anchor behavior for reference sizes. Inspect safe areas and nested layout rebuilds when text grows and input changes.",
+    "source": "Unity-Technologies/skills",
+    "url": "https://github.com/Unity-Technologies/skills/tree/e1193de643289528359b5a59369f51e9ec9e2db5",
+    "engine": "unity",
+    "bridge": false,
+    "category": "Ugui",
+    "listing": "ui-ugui"
+  },
+  {
+    "id": "unity-setup-vivox-voice-chat",
+    "stage": 10,
+    "terms": [
+      "vivox",
+      "voice chat"
+    ],
+    "procedure": "Verify permission and mute defaults before joining a sandbox channel. Confirm leave, reconnect, block and device denial behave for both players.",
+    "source": "Unity-Technologies/skills",
+    "url": "https://github.com/Unity-Technologies/skills/blob/e1193de643289528359b5a59369f51e9ec9e2db5/skills/setup-vivox-voice-chat/SKILL.md",
+    "engine": "unity",
+    "bridge": false,
+    "category": "Vivox",
+    "listing": "setup-vivox-voice-chat"
+  },
+  {
+    "id": "unity-ui-uitk",
+    "stage": 7,
+    "terms": [
+      "ui toolkit",
+      "uitk",
+      "uxml",
+      "uss"
+    ],
+    "procedure": "Build the visual tree with scoped styles and explicit bindings. Detach and reattach the panel and check focus, callback cleanup and scaling.",
+    "source": "Unity-Technologies/skills",
+    "url": "https://github.com/Unity-Technologies/skills/tree/e1193de643289528359b5a59369f51e9ec9e2db5",
+    "engine": "unity",
+    "bridge": false,
+    "category": "Ui toolkit",
+    "listing": "ui-uitk"
+  },
+  {
+    "id": "unity-generate-editor-search-query",
+    "stage": 4,
+    "terms": [
+      "editor search",
+      "asset search"
+    ],
+    "procedure": "Choose the correct search provider and narrow by type, label and path. Compare returned GUIDs with known positives and excluded fixtures.",
+    "source": "Unity-Technologies/skills",
+    "url": "https://github.com/Unity-Technologies/skills/blob/e1193de643289528359b5a59369f51e9ec9e2db5/skills/generate-editor-search-query/SKILL.md",
+    "engine": "unity",
+    "bridge": false,
+    "category": "Editor search",
+    "listing": "generate-editor-search-query"
+  },
+  {
+    "id": "unity-manage-sprite-atlas",
+    "stage": 5,
+    "terms": [
+      "sprite atlas",
+      "atlas packing"
+    ],
+    "procedure": "Group by simultaneous use and platform texture limits. Inspect packed pages and edge bleed, then profile runtime loads and batch breaks.",
+    "source": "Unity-Technologies/skills",
+    "url": "https://github.com/Unity-Technologies/skills/blob/e1193de643289528359b5a59369f51e9ec9e2db5/skills/manage-sprite-atlas/SKILL.md",
+    "engine": "unity",
+    "bridge": false,
+    "category": "Sprite atlas",
+    "listing": "manage-sprite-atlas"
+  },
+  {
+    "id": "unity-ui",
+    "stage": 7,
+    "terms": [
+      "unity ui",
+      "ui architecture"
+    ],
+    "procedure": "Compare the existing runtime UI and editor requirements before selecting a stack. Trace input ownership and verify one complete menu path.",
+    "source": "Unity-Technologies/skills",
+    "url": "https://github.com/Unity-Technologies/skills/tree/e1193de643289528359b5a59369f51e9ec9e2db5",
+    "engine": "unity",
+    "bridge": false,
+    "category": "Unity ui",
+    "listing": "ui"
+  },
+  {
+    "id": "unity-setup-multiplayer-services",
+    "stage": 10,
+    "terms": [
+      "multiplayer services",
+      "unity lobby",
+      "relay"
+    ],
+    "procedure": "Agree on session ownership and lobby visibility. Use isolated test accounts to verify joining, reconnect, timeout and session cleanup.",
+    "source": "Unity-Technologies/skills",
+    "url": "https://github.com/Unity-Technologies/skills/tree/e1193de643289528359b5a59369f51e9ec9e2db5",
+    "engine": "unity",
+    "bridge": false,
+    "category": "Multiplayer services",
+    "listing": "setup-multiplayer-services"
+  },
+  {
+    "id": "unity-sprite-segment-3x3grid",
+    "stage": 5,
+    "terms": [
+      "nine slice",
+      "9 slice",
+      "3x3 grid"
+    ],
+    "procedure": "Set border coordinates from invariant corners. Stretch to the minimum and maximum control sizes and inspect borders at fractional scales.",
+    "source": "Unity-Technologies/skills",
+    "url": "https://github.com/Unity-Technologies/skills/blob/e1193de643289528359b5a59369f51e9ec9e2db5/skills/sprite-segment-3x3grid/SKILL.md",
+    "engine": "unity",
+    "bridge": false,
+    "category": "Nine slice",
+    "listing": "sprite-segment-3x3grid"
+  },
+  {
+    "id": "unity-localization",
+    "stage": 7,
+    "terms": [
+      "localization",
+      "localisation",
+      "language switch"
+    ],
+    "procedure": "Resolve locale fallback and table references before displaying text. Test asynchronous language switching with long strings and missing glyphs.",
+    "source": "Unity-Technologies/skills",
+    "url": "https://github.com/Unity-Technologies/skills/tree/e1193de643289528359b5a59369f51e9ec9e2db5",
+    "engine": "unity",
+    "bridge": false,
+    "category": "Localization",
+    "listing": "localization"
+  },
+  {
+    "id": "unity-ui-imgui",
+    "stage": 7,
+    "terms": [
+      "imgui",
+      "ongui"
+    ],
+    "procedure": "Keep layout and repaint event paths consistent and avoid gameplay side effects during redraw. Verify hot controls, input consumption and DPI scaling.",
+    "source": "Unity-Technologies/skills",
+    "url": "https://github.com/Unity-Technologies/skills/tree/e1193de643289528359b5a59369f51e9ec9e2db5",
+    "engine": "unity",
+    "bridge": false,
+    "category": "Imgui",
+    "listing": "ui-imgui"
+  },
+  {
+    "id": "unity-project-auditor-fixes",
+    "stage": 11,
+    "terms": [
+      "project auditor",
+      "audit fixes"
+    ],
+    "procedure": "Reproduce the warning on the actual build target. Fix a measured hot path first and compare analyzer output, allocations and player behavior.",
+    "source": "Unity-Technologies/skills",
+    "url": "https://github.com/Unity-Technologies/skills/blob/e1193de643289528359b5a59369f51e9ec9e2db5/skills/project-auditor-fixes/SKILL.md",
+    "engine": "unity",
+    "bridge": false,
+    "category": "Project auditor",
+    "listing": "project-auditor-fixes"
+  },
+  {
+    "id": "msw-search",
+    "stage": 4,
+    "terms": [
+      "msw search",
+      "maplestory asset search"
+    ],
+    "procedure": "Filter the editor catalog by asset kind and intended use. Confirm the selected identifier resolves in a test world before assigning references.",
+    "source": "MSW-Git/msw-ai-coding-plugins-official",
+    "url": "https://github.com/MSW-Git/msw-ai-coding-plugins-official/blob/4de4f1166414beaeb2a46223b1b9e528517c824e/plugins/msw-maker-base-skill/skills/msw-search/SKILL.md",
+    "engine": "msw",
+    "bridge": false,
+    "category": "Msw search",
+    "listing": "msw-search"
+  },
+  {
+    "id": "msw-avatar",
+    "stage": 4,
+    "terms": [
+      "msw avatar",
+      "maplestory avatar"
+    ],
+    "procedure": "Check avatar attachment slots and ownership. Verify equipment and appearance persist across respawn and are visible on a second client.",
+    "source": "MSW-Git/msw-ai-coding-plugins-official",
+    "url": "https://github.com/MSW-Git/msw-ai-coding-plugins-official/blob/4de4f1166414beaeb2a46223b1b9e528517c824e/plugins/msw-maker-base-skill/skills/msw-avatar/SKILL.md",
+    "engine": "msw",
+    "bridge": false,
+    "category": "Msw avatar",
+    "listing": "msw-avatar"
+  },
+  {
+    "id": "msw-combat-system",
+    "stage": 4,
+    "terms": [
+      "msw combat",
+      "maplestory combat"
+    ],
+    "procedure": "Separate local attack anticipation from authoritative damage and cooldown. Replay simultaneous hits and ensure only one defeat reward is granted.",
+    "source": "MSW-Git/msw-ai-coding-plugins-official",
+    "url": "https://github.com/MSW-Git/msw-ai-coding-plugins-official/blob/4de4f1166414beaeb2a46223b1b9e528517c824e/plugins/msw-maker-base-skill/skills/msw-combat-system/SKILL.md",
+    "engine": "msw",
+    "bridge": false,
+    "category": "Msw combat",
+    "listing": "msw-combat-system"
+  },
+  {
+    "id": "msw-painter",
+    "stage": 5,
+    "terms": [
+      "msw painter",
+      "maplestory painter"
+    ],
+    "procedure": "Separate background, decorative and collision layers. Paint a small test area and compare tile seams and walkable surfaces after reload.",
+    "source": "MSW-Git/msw-ai-coding-plugins-official",
+    "url": "https://github.com/MSW-Git/msw-ai-coding-plugins-official/blob/4de4f1166414beaeb2a46223b1b9e528517c824e/plugins/msw-maker-base-skill/skills/msw-painter/SKILL.md",
+    "engine": "msw",
+    "bridge": false,
+    "category": "Msw painter",
+    "listing": "msw-painter"
+  },
+  {
+    "id": "msw-ui-system",
+    "stage": 7,
+    "terms": [
+      "msw ui",
+      "maplestory ui"
+    ],
+    "procedure": "Bind player state to the active screen and unregister listeners on exit. Test a long label and repeated transitions between scenes.",
+    "source": "MSW-Git/msw-ai-coding-plugins-official",
+    "url": "https://github.com/MSW-Git/msw-ai-coding-plugins-official/blob/4de4f1166414beaeb2a46223b1b9e528517c824e/plugins/msw-maker-base-skill/skills/msw-ui-system/SKILL.md",
+    "engine": "msw",
+    "bridge": false,
+    "category": "Msw ui",
+    "listing": "msw-ui-system"
+  },
+  {
+    "id": "msw-packages",
+    "stage": 4,
+    "terms": [
+      "msw packages",
+      "maplestory packages"
+    ],
+    "procedure": "Inventory dependencies and version constraints before importing into a duplicate world. Verify missing component references and compare the project diff.",
+    "source": "MSW-Git/msw-ai-coding-plugins-official",
+    "url": "https://github.com/MSW-Git/msw-ai-coding-plugins-official/blob/4de4f1166414beaeb2a46223b1b9e528517c824e/plugins/msw-maker-base-skill/skills/msw-packages/SKILL.md",
+    "engine": "msw",
+    "bridge": false,
+    "category": "Msw packages",
+    "listing": "msw-packages"
+  },
+  {
+    "id": "msw-sprite-ruid",
+    "stage": 5,
+    "terms": [
+      "ruid",
+      "msw sprite"
+    ],
+    "procedure": "Resolve each sprite resource ID against the project catalog. Check frame order, missing asset handling and consistent anchors on reimport.",
+    "source": "MSW-Git/msw-ai-coding-plugins-official",
+    "url": "https://github.com/MSW-Git/msw-ai-coding-plugins-official/blob/4de4f1166414beaeb2a46223b1b9e528517c824e/plugins/msw-maker-base-skill/skills/msw-sprite-ruid/SKILL.md",
+    "engine": "msw",
+    "bridge": false,
+    "category": "Ruid",
+    "listing": "msw-sprite-ruid"
+  },
+  {
+    "id": "msw-planning",
+    "stage": 1,
+    "terms": [
+      "msw plan",
+      "maplestory worlds design"
+    ],
+    "procedure": "Map the player loop to world components, client events and server state. Prototype a single shared interaction and test its recovery path.",
+    "source": "MSW-Git/msw-ai-coding-plugins-official",
+    "url": "https://github.com/MSW-Git/msw-ai-coding-plugins-official/blob/4de4f1166414beaeb2a46223b1b9e528517c824e/plugins/msw-maker-base-skill/skills/msw-planning/SKILL.md",
+    "engine": "msw",
+    "bridge": false,
+    "category": "Msw plan",
+    "listing": "msw-planning"
+  },
+  {
+    "id": "msw-ui-kit",
+    "stage": 7,
+    "terms": [
+      "msw ui kit"
+    ],
+    "procedure": "Extract reusable controls with named states and anchors. Exercise focus, disabled state and long localized content on two screen sizes.",
+    "source": "MSW-Git/msw-ai-coding-plugins-official",
+    "url": "https://github.com/MSW-Git/msw-ai-coding-plugins-official/blob/4de4f1166414beaeb2a46223b1b9e528517c824e/plugins/msw-maker-base-skill/skills/msw-ui-kit/SKILL.md",
+    "engine": "msw",
+    "bridge": false,
+    "category": "Msw ui kit",
+    "listing": "msw-ui-kit"
+  },
+  {
+    "id": "roblox-analytics",
+    "stage": 12,
+    "terms": [
+      "analytics",
+      "retention",
+      "funnel"
+    ],
+    "procedure": "Define one event per server-verified milestone and a denominator per funnel. Compare synthetic sessions to expected event counts without recording personal chat or identities.",
+    "source": "TabooHarmony/roblox-brain",
+    "url": "https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/design/roblox-analytics/SKILL.md",
+    "engine": "roblox",
+    "bridge": false,
+    "category": "Analytics",
+    "listing": "roblox-analytics"
+  },
+  {
+    "id": "roblox-animation-vfx",
+    "stage": 6,
+    "terms": [
+      "animation",
+      "vfx",
+      "animation track"
+    ],
+    "procedure": "Separate server-resolved actions from cosmetic markers. Replay interruptions and ensure respawn cancels tracks, particles and marker callbacks.",
+    "source": "TabooHarmony/roblox-brain",
+    "url": "https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/gameplay/roblox-animation-vfx/SKILL.md",
+    "engine": "roblox",
+    "bridge": false,
+    "category": "Animation",
+    "listing": "roblox-animation-vfx"
+  },
+  {
+    "id": "roblox-architecture",
+    "stage": 3,
+    "terms": [
+      "architecture",
+      "module scripts"
+    ],
+    "procedure": "Map replicated and server-only modules and the order of service startup. Check a late join during initialization and detect cyclic imports.",
+    "source": "TabooHarmony/roblox-brain",
+    "url": "https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/core/roblox-architecture/SKILL.md",
+    "engine": "roblox",
+    "bridge": false,
+    "category": "Architecture",
+    "listing": "roblox-architecture"
+  },
+  {
+    "id": "roblox-audio",
+    "stage": 8,
+    "terms": [
+      "audio",
+      "sound"
+    ],
+    "procedure": "Review asset permissions and group emitters by listener scope. Verify attenuation and voice reuse in a two-client playtest.",
+    "source": "TabooHarmony/roblox-brain",
+    "url": "https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/gameplay/roblox-audio/SKILL.md",
+    "engine": "roblox",
+    "bridge": false,
+    "category": "Audio",
+    "listing": "roblox-audio"
+  },
+  {
+    "id": "roblox-building",
+    "stage": 5,
+    "terms": [
+      "building",
+      "world building",
+      "models"
+    ],
+    "procedure": "Choose modular grid and collision dimensions from avatar scale. Walk seams and compare draw cost while streaming regions in and out.",
+    "source": "TabooHarmony/roblox-brain",
+    "url": "https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/gameplay/roblox-building/SKILL.md",
+    "engine": "roblox",
+    "bridge": false,
+    "category": "Building",
+    "listing": "roblox-building"
+  },
+  {
+    "id": "roblox-camera",
+    "stage": 4,
+    "terms": [
+      "camera",
+      "first person"
+    ],
+    "procedure": "Establish the camera owner for each mode. Test cutscene exit, character death and zoom and verify player control is restored.",
+    "source": "TabooHarmony/roblox-brain",
+    "url": "https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/gameplay/roblox-camera/SKILL.md",
+    "engine": "roblox",
+    "bridge": false,
+    "category": "Camera",
+    "listing": "roblox-camera"
+  },
+  {
+    "id": "roblox-cloud",
+    "stage": 10,
+    "terms": [
+      "open cloud",
+      "cloud"
+    ],
+    "procedure": "Select the minimum read scope and a staging universe. Validate pagination, request budgets and recovery from throttling without writing live data.",
+    "source": "TabooHarmony/roblox-brain",
+    "url": "https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/tools/roblox-cloud/SKILL.md",
+    "engine": "roblox",
+    "bridge": false,
+    "category": "Open cloud",
+    "listing": "roblox-cloud"
+  },
+  {
+    "id": "roblox-data",
+    "stage": 10,
+    "terms": [
+      "data store",
+      "datastore",
+      "saving"
+    ],
+    "procedure": "Model profile version and session ownership. Simulate two competing saves, budget exhaustion and server shutdown with synthetic records.",
+    "source": "TabooHarmony/roblox-brain",
+    "url": "https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/core/roblox-data/SKILL.md",
+    "engine": "roblox",
+    "bridge": false,
+    "category": "Data store",
+    "listing": "roblox-data"
+  },
+  {
+    "id": "roblox-debugging",
+    "stage": 11,
+    "terms": [
+      "debug",
+      "output console"
+    ],
+    "procedure": "Reproduce in Studio with separate server and client logs. Correlate a single action by test ID and verify a second player sees the fix.",
+    "source": "TabooHarmony/roblox-brain",
+    "url": "https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/tools/roblox-debugging/SKILL.md",
+    "engine": "roblox",
+    "bridge": false,
+    "category": "Debug",
+    "listing": "roblox-debugging"
+  },
+  {
+    "id": "roblox-growth",
+    "stage": 12,
+    "terms": [
+      "onboarding",
+      "retention",
+      "discovery"
+    ],
+    "procedure": "Map onboarding friction to a voluntary player goal. Compare cohorts and verify new players can leave, return and play without spending.",
+    "source": "TabooHarmony/roblox-brain",
+    "url": "https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/design/roblox-growth/SKILL.md",
+    "engine": "roblox",
+    "bridge": false,
+    "category": "Onboarding",
+    "listing": "roblox-growth"
+  },
+  {
+    "id": "roblox-input",
+    "stage": 4,
+    "terms": [
+      "input",
+      "controls",
+      "touch"
+    ],
+    "procedure": "Bind named actions through context changes and clear bindings on teardown. Test controller hot swap, touch overlap and chat focus.",
+    "source": "TabooHarmony/roblox-brain",
+    "url": "https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/gameplay/roblox-input/SKILL.md",
+    "engine": "roblox",
+    "bridge": false,
+    "category": "Input",
+    "listing": "roblox-input"
+  },
+  {
+    "id": "roblox-monetization",
+    "stage": 12,
+    "terms": [
+      "monetization",
+      "gamepass",
+      "developer products"
+    ],
+    "procedure": "Use server receipt processing and durable grant IDs. Exercise repeat delivery and preexisting ownership in sandbox without real charges.",
+    "source": "TabooHarmony/roblox-brain",
+    "url": "https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/design/roblox-monetization/SKILL.md",
+    "engine": "roblox",
+    "bridge": false,
+    "category": "Monetization",
+    "listing": "roblox-monetization"
+  },
+  {
+    "id": "roblox-networking",
+    "stage": 10,
+    "terms": [
+      "remotes",
+      "networking",
+      "remote function"
+    ],
+    "procedure": "Define a bounded request schema with server-side rules. Exercise stale sequence numbers and late responses on test clients and verify shared state convergence.",
+    "source": "TabooHarmony/roblox-brain",
+    "url": "https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/core/roblox-networking/SKILL.md",
+    "engine": "roblox",
+    "bridge": false,
+    "category": "Remotes",
+    "listing": "roblox-networking"
+  },
+  {
+    "id": "roblox-npc-ai",
+    "stage": 9,
+    "terms": [
+      "npc",
+      "npc ai",
+      "pathfinding"
+    ],
+    "procedure": "Budget path requests and stagger updates by distance. Block a waypoint during pursuit and verify replanning and idle behavior after losing the target.",
+    "source": "TabooHarmony/roblox-brain",
+    "url": "https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/gameplay/roblox-npc-ai/SKILL.md",
+    "engine": "roblox",
+    "bridge": false,
+    "category": "Npc",
+    "listing": "roblox-npc-ai"
+  },
+  {
+    "id": "roblox-performance",
+    "stage": 11,
+    "terms": [
+      "performance",
+      "microprofiler"
+    ],
+    "procedure": "Compare client render and server simulation traces under a repeatable player count. Inspect instance churn and memory after streaming a region twice.",
+    "source": "TabooHarmony/roblox-brain",
+    "url": "https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/core/roblox-performance/SKILL.md",
+    "engine": "roblox",
+    "bridge": false,
+    "category": "Performance",
+    "listing": "roblox-performance"
+  },
+  {
+    "id": "roblox-publish-checklist",
+    "stage": 12,
+    "terms": [
+      "publish",
+      "release"
+    ],
+    "procedure": "Confirm universe, starting place, permissions and asset access. Verify a private test join and record the rollback version before any public release.",
+    "source": "TabooHarmony/roblox-brain",
+    "url": "https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/tools/roblox-publish-checklist/SKILL.md",
+    "engine": "roblox",
+    "bridge": false,
+    "category": "Publish",
+    "listing": "roblox-publish-checklist"
+  },
+  {
+    "id": "roblox-security",
+    "stage": 11,
+    "terms": [
+      "security",
+      "server validation"
+    ],
+    "procedure": "Review client versus server ownership of inventory, movement rewards and currency. Verify permission and rate checks with local negative test cases.",
+    "source": "TabooHarmony/roblox-brain",
+    "url": "https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/core/roblox-security/SKILL.md",
+    "engine": "roblox",
+    "bridge": false,
+    "category": "Security",
+    "listing": "roblox-security"
+  },
+  {
+    "id": "roblox-studio-mcp",
+    "stage": 4,
+    "terms": [
+      "studio mcp",
+      "roblox bridge"
+    ],
+    "procedure": "Confirm the connected place and edit mode using read-only inspection. Snapshot the target subtree and verify a reversible property change from play mode.",
+    "source": "TabooHarmony/roblox-brain",
+    "url": "https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/tools/roblox-studio-mcp/SKILL.md",
+    "engine": "roblox",
+    "bridge": true,
+    "category": "Studio mcp",
+    "listing": "roblox-studio-mcp"
+  },
+  {
+    "id": "roblox-text",
+    "stage": 7,
+    "terms": [
+      "text",
+      "chat",
+      "textchatservice"
+    ],
+    "procedure": "Use platform filtering for player-generated content and preserve audience restrictions. Test localized messages and filter failure with approved test accounts.",
+    "source": "TabooHarmony/roblox-brain",
+    "url": "https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/gameplay/roblox-text/SKILL.md",
+    "engine": "roblox",
+    "bridge": false,
+    "category": "Text",
+    "listing": "roblox-text"
+  },
+  {
+    "id": "roblox-tooling",
+    "stage": 4,
+    "terms": [
+      "tooling",
+      "luau lint"
+    ],
+    "procedure": "Verify tool versions and project mapping before formatting or syncing. Compare source and place hierarchy after a clean local test build.",
+    "source": "TabooHarmony/roblox-brain",
+    "url": "https://github.com/TabooHarmony/roblox-brain/blob/df19f2545ec5eae64022cf22754b0ee29d6b6aa9/skills/tools/roblox-tooling/SKILL.md",
+    "engine": "roblox",
+    "bridge": false,
+    "category": "Tooling",
+    "listing": "roblox-tooling"
+  },
+  {
+    "id": "roblox-studio-production",
+    "stage": 4,
+    "terms": [
+      "roblox production",
+      "roblox code review"
+    ],
+    "procedure": "Review the whole delivery path from Studio hierarchy to multiplayer playtest. Verify lifecycle cleanup, network ownership and low-end mobile stability.",
+    "source": "EL4CTEO/roblox-skills",
+    "url": "https://github.com/EL4CTEO/roblox-skills/tree/1cf65e4ca987b65ba2705f8ce6901aa66fc44d42",
+    "engine": "roblox",
+    "bridge": false,
+    "category": "Roblox production",
+    "listing": "roblox-testing"
+  },
+  {
+    "id": "blender-motion-state-inspection",
+    "stage": 6,
+    "terms": [
+      "motion state",
+      "blender animation inspection"
+    ],
+    "procedure": "Inspect evaluated transforms and active actions at start, contact and end frames. Compare world-space joint positions with the exported clip.",
+    "source": "affaan-m/ECC",
+    "url": "https://github.com/affaan-m/ECC/blob/e9d7b7fea1f123b175ae11730b3ddb9af27930d9/skills/blender-motion-state-inspection/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Motion state",
+    "listing": "blender-motion-state-inspection"
+  },
+  {
+    "id": "blender-modeling",
+    "stage": 5,
+    "terms": [
+      "blender modeling",
+      "mesh modeling"
+    ],
+    "procedure": "Block out measured volumes and inspect silhouette before detail. Apply a duplicate modifier stack and check normals, nonmanifold edges and dimensions.",
+    "source": "RobLe3/cc-blender-skill",
+    "url": "https://github.com/RobLe3/cc-blender-skill/blob/a2634b588e80265e796aa53f8ab178d75105c2af/plugin/skills/blender-modeling/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Blender modeling",
+    "listing": "blender-modeling"
+  },
+  {
+    "id": "blender-materials",
+    "stage": 5,
+    "terms": [
+      "blender materials",
+      "material nodes"
+    ],
+    "procedure": "Separate color and scalar texture inputs and identify unsupported shader nodes. Compare a baked runtime material against the preview under neutral light.",
+    "source": "RobLe3/cc-blender-skill",
+    "url": "https://github.com/RobLe3/cc-blender-skill/blob/a2634b588e80265e796aa53f8ab178d75105c2af/plugin/skills/blender-materials/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Blender materials",
+    "listing": "blender-materials"
+  },
+  {
+    "id": "blender-animation",
+    "stage": 6,
+    "terms": [
+      "blender animation",
+      "action editor"
+    ],
+    "procedure": "Choose action ranges and root ownership before keying. Check looping curves and sample actual exported poses across the seam.",
+    "source": "RobLe3/cc-blender-skill",
+    "url": "https://github.com/RobLe3/cc-blender-skill/blob/a2634b588e80265e796aa53f8ab178d75105c2af/plugin/skills/blender-animation/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Blender animation",
+    "listing": "blender-animation"
+  },
+  {
+    "id": "blender-export",
+    "stage": 5,
+    "terms": [
+      "blender export",
+      "export fbx"
+    ],
+    "procedure": "Define axes, units and selection boundaries explicitly. Reimport the result into a clean file and compare object count, bounds and clip names.",
+    "source": "RobLe3/cc-blender-skill",
+    "url": "https://github.com/RobLe3/cc-blender-skill/blob/a2634b588e80265e796aa53f8ab178d75105c2af/plugin/skills/blender-export/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Blender export",
+    "listing": "blender-export"
+  },
+  {
+    "id": "blender-rendering",
+    "stage": 5,
+    "terms": [
+      "blender rendering",
+      "render preview"
+    ],
+    "procedure": "Fix camera, color management and sample count for review. Compare a low-cost preview with the final output and inspect transparency and shadow edges.",
+    "source": "RobLe3/cc-blender-skill",
+    "url": "https://github.com/RobLe3/cc-blender-skill/blob/a2634b588e80265e796aa53f8ab178d75105c2af/plugin/skills/blender-rendering/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Blender rendering",
+    "listing": "blender-rendering"
+  },
+  {
+    "id": "blender-uv-texturing",
+    "stage": 5,
+    "terms": [
+      "uv unwrap",
+      "blender uv"
+    ],
+    "procedure": "Mark seams away from focus areas and normalize island density. Apply a checker, inspect stretching and verify padding at the smallest shipped mip.",
+    "source": "RobLe3/cc-blender-skill",
+    "url": "https://github.com/RobLe3/cc-blender-skill/blob/a2634b588e80265e796aa53f8ab178d75105c2af/plugin/skills/blender-uv-texturing/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Uv unwrap",
+    "listing": "blender-uv-texturing"
+  },
+  {
+    "id": "blender-lighting",
+    "stage": 5,
+    "terms": [
+      "blender lighting",
+      "light rig"
+    ],
+    "procedure": "Separate key, fill and rim contributions. Inspect the scene in grayscale and measure whether player and hazards remain readable at low exposure.",
+    "source": "RobLe3/cc-blender-skill",
+    "url": "https://github.com/RobLe3/cc-blender-skill/blob/a2634b588e80265e796aa53f8ab178d75105c2af/plugin/skills/blender-lighting/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Blender lighting",
+    "listing": "blender-lighting"
+  },
+  {
+    "id": "blender-cameras",
+    "stage": 5,
+    "terms": [
+      "blender camera",
+      "focal length"
+    ],
+    "procedure": "Match aspect and field of view to the intended game camera. Inspect framing through the entire path and confirm near-plane clearance.",
+    "source": "RobLe3/cc-blender-skill",
+    "url": "https://github.com/RobLe3/cc-blender-skill/blob/a2634b588e80265e796aa53f8ab178d75105c2af/plugin/skills/blender-cameras/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Blender camera",
+    "listing": "blender-cameras"
+  },
+  {
+    "id": "blender-web-pipeline",
+    "stage": 5,
+    "terms": [
+      "blender to web",
+      "blender web",
+      "blender gltf"
+    ],
+    "procedure": "Bake unsupported nodes and export a compact GLB. Check network payload, decoded mesh and textures and compare browser output to Blender.",
+    "source": "freshtechbro/claudedesignskills",
+    "url": "https://github.com/freshtechbro/claudedesignskills/blob/1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd/.claude/skills/blender-web-pipeline/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Blender to web",
+    "listing": "blender-web-pipeline"
+  },
+  {
+    "id": "reference-to-3d",
+    "stage": 5,
+    "terms": [
+      "reference to 3d",
+      "model from reference"
+    ],
+    "procedure": "Use cleared references and match camera perspective before fitting silhouettes. Mark unseen geometry as inferred and validate front, side and rotating views.",
+    "source": "RobLe3/cc-blender-skill",
+    "url": "https://github.com/RobLe3/cc-blender-skill/blob/a2634b588e80265e796aa53f8ab178d75105c2af/plugin/skills/reference-to-3d/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Reference to 3d",
+    "listing": "reference-to-3d"
+  },
+  {
+    "id": "animation-quality-gate",
+    "stage": 6,
+    "terms": [
+      "animation qa",
+      "foot sliding",
+      "animation quality"
+    ],
+    "procedure": "Measure planted-foot drift and compare root displacement with step length. Scrub loops and transitions in engine and record failing frame ranges.",
+    "source": "RobLe3/cc-blender-skill",
+    "url": "https://github.com/RobLe3/cc-blender-skill/blob/a2634b588e80265e796aa53f8ab178d75105c2af/plugin/skills/animation-quality-gate/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Animation qa",
+    "listing": "animation-quality-gate"
+  },
+  {
+    "id": "blender-game-production",
+    "stage": 5,
+    "terms": [
+      "blender game assets",
+      "collision proxy",
+      "low poly assets"
+    ],
+    "procedure": "Select the matching modeling and export guides for the intended camera distance. Validate collision proxies, LOD transitions, texel density and engine scale together.",
+    "source": "arjun988/blender-skills",
+    "url": "https://github.com/arjun988/blender-skills/tree/7867ac6d76b274f6b7fce65d53d996e4aed3ef2c",
+    "engine": null,
+    "bridge": false,
+    "category": "Blender game assets"
+  },
+  {
+    "id": "aseprite-ai-artist",
+    "stage": 5,
+    "terms": [
+      "aseprite",
+      "aseprite tileset"
+    ],
+    "procedure": "Inspect layer, palette and tag organization before edits. Export frame data and verify pivot, frame order and loop duration in the runtime.",
+    "source": "with-pebbly/aseprite-ai-artist",
+    "url": "https://github.com/with-pebbly/aseprite-ai-artist/tree/7defb6df29993243a28eadb1d1687d667150530e",
+    "engine": null,
+    "bridge": false,
+    "category": "Aseprite"
+  },
+  {
+    "id": "pixelcore",
+    "stage": 5,
+    "terms": [
+      "pixelcore",
+      "pixel art pipeline"
+    ],
+    "procedure": "Specify native tile size, contrast ramps and palette limits. Inspect sprite clusters and compare nearest-neighbor exports against the editable grid.",
+    "source": "xikhar/pixelcore",
+    "url": "https://github.com/xikhar/pixelcore/blob/d136d716ee02b6f2df9df9ccdcaea386108ba0e3/skills/pixelcore/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Pixelcore",
+    "listing": "pixelcore"
+  },
+  {
+    "id": "sprite-gen",
+    "stage": 6,
+    "terms": [
+      "sprite gen",
+      "animation atlas",
+      "sprite sheet"
+    ],
+    "procedure": "Arrange a separate row per action with consistent anchors. Remove duplicated endpoint frames and inspect transparent edges and frame metadata after packing.",
+    "source": "aldegad/sprite-gen",
+    "url": "https://github.com/aldegad/sprite-gen/blob/354ca26294211538ad97d7a69dcaff2bd860255e/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Sprite gen",
+    "listing": "sprite-gen"
+  },
+  {
+    "id": "sprite-stacking",
+    "stage": 5,
+    "terms": [
+      "sprite stacking",
+      "stacked sprites"
+    ],
+    "procedure": "Slice the asset into ordered layers with one pivot. Rotate the stack at representative view angles and check gaps, depth sorting and draw cost.",
+    "source": "danielwh2/ply2d",
+    "url": "https://github.com/danielwh2/ply2d/blob/ff25a42226608bbe260a7e44b9a68554c56145b4/skills/sprite-stacking/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Sprite stacking",
+    "listing": "sprite-stacking"
+  },
+  {
+    "id": "wet-pixels",
+    "stage": 5,
+    "terms": [
+      "wet pixels",
+      "pixel clusters"
+    ],
+    "procedure": "Reduce a subject to a readable silhouette and a small value ramp. Check isolated pixels and noisy contours against two gameplay backgrounds.",
+    "source": "DeadInternetStudios/wet-pixels",
+    "url": "https://github.com/DeadInternetStudios/wet-pixels/blob/43d41088d260bf9024a34468a14c3b249dafde9c/skills/pixel/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Wet pixels"
+  },
+  {
+    "id": "develop-web-game",
+    "stage": 4,
+    "terms": [
+      "web game",
+      "browser game",
+      "html5 game",
+      "playwright game"
+    ],
+    "procedure": "Expose a deterministic test clock and a compact state snapshot in development only. Replay short input bursts and inspect both rendered frames and state after each change.",
+    "source": "openai/skills",
+    "url": "https://github.com/openai/skills/blob/0ed635aad23fb73b98f75e0f99f407ffcaeba4ea/skills/.curated/develop-web-game/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Web game",
+    "listing": "develop-web-game"
+  },
+  {
+    "id": "game-ui-design",
+    "stage": 7,
+    "terms": [
+      "ui design",
+      "game hud",
+      "menu design"
+    ],
+    "procedure": "Sort information by decision urgency and input context. Test a full menu path at the narrowest viewport and compare time to locate critical information.",
+    "source": "omer-metin/skills-for-antigravity",
+    "url": "https://github.com/omer-metin/skills-for-antigravity/blob/e8dcf4e8737921a10088bd5c9eb65e81f74c051f/skills/game-ui-design/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Ui design",
+    "listing": "game-ui-design"
+  },
+  {
+    "id": "opengame",
+    "stage": 4,
+    "terms": [
+      "opengame",
+      "open game project"
+    ],
+    "procedure": "Inspect the project format and build one original playable scene. Validate input, asset registration and a clean export independently of preview state.",
+    "source": "nexu-io/opengame",
+    "url": "https://github.com/nexu-io/opengame/tree/8b497f8fa76efedcfa763bd20bb793b12366e5a9",
+    "engine": null,
+    "bridge": false,
+    "category": "Opengame",
+    "listing": "opengame"
+  },
+  {
+    "id": "multiplayer-game",
+    "stage": 10,
+    "terms": [
+      "rivet",
+      "actor room",
+      "room authority"
+    ],
+    "procedure": "Give one actor ownership of each room and persist a versioned snapshot. Reconnect after actor eviction and verify message deduplication and consistent player state.",
+    "source": "rivet-dev/skills",
+    "url": "https://github.com/rivet-dev/skills/blob/bcc05e61b083e200c05429afa2376cf2545b8d48/plugin/skills/rivet-actors/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Rivet",
+    "listing": "multiplayer-game"
+  },
+  {
+    "id": "particle-system",
+    "stage": 9,
+    "terms": [
+      "particle system",
+      "particles",
+      "particle effects"
+    ],
+    "procedure": "Define emission, lifetime and maximum active count before tuning appearance. Stress overlapping bursts and verify pooled cleanup, frame time and fill rate.",
+    "source": "iart-ai/webgl-animation-skills",
+    "url": "https://github.com/iart-ai/webgl-animation-skills/blob/e4430a8537dbc7427941ba717a6af4b5e9ca8d32/skills/particle-system/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Particle system",
+    "listing": "particle-system"
+  },
+  {
+    "id": "shader-glsl",
+    "stage": 9,
+    "terms": [
+      "glsl shader",
+      "fragment shader"
+    ],
+    "procedure": "Normalize coordinate and precision conventions. Visualize intermediate channels and compare clear, edge and animated cases on two supported shader backends.",
+    "source": "iart-ai/webgl-animation-skills",
+    "url": "https://github.com/iart-ai/webgl-animation-skills/blob/e4430a8537dbc7427941ba717a6af4b5e9ca8d32/skills/shader-glsl/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Glsl shader",
+    "listing": "shader-glsl"
+  },
+  {
+    "id": "react-three-fiber",
+    "stage": 4,
+    "terms": [
+      "react three fiber",
+      "react 3 fiber",
+      "r3f"
+    ],
+    "procedure": "Check Canvas ownership and hook boundaries and isolate input from React rerenders. Verify unmount, shared resources and demand rendering under idle conditions.",
+    "source": "freshtechbro/claudedesignskills",
+    "url": "https://github.com/freshtechbro/claudedesignskills/blob/1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd/.claude/skills/react-three-fiber/SKILL.md",
+    "engine": "threejs",
+    "bridge": false,
+    "category": "React three fiber",
+    "listing": "react-three-fiber"
+  },
+  {
+    "id": "threejs-webgl",
+    "stage": 4,
+    "terms": [
+      "webgl renderer",
+      "webgl2"
+    ],
+    "procedure": "Select WebGL capabilities from the actual context. Recreate render targets after simulated context loss and verify the first restored gameplay frame.",
+    "source": "freshtechbro/claudedesignskills",
+    "url": "https://github.com/freshtechbro/claudedesignskills/blob/1da73febff0c3e1dfefc07f8a5ef8f7d1dfdb6cd/.claude/skills/threejs-webgl/SKILL.md",
+    "engine": "threejs",
+    "bridge": false,
+    "category": "Webgl renderer",
+    "listing": "threejs-webgl"
+  },
+  {
+    "id": "threejs-advanced-graphics",
+    "stage": 9,
+    "terms": [
+      "volumetric clouds",
+      "ocean",
+      "atmospheric scattering",
+      "temporal stability",
+      "ssao"
+    ],
+    "procedure": "Choose one dominant visual effect and budget it against a captured baseline. Compare a slow camera pan, fast motion and disocclusion for flicker and ghosting.",
+    "source": "scottstts/Threejs-Awesome-Graphics-Agent-Skills",
+    "url": "https://github.com/scottstts/Threejs-Awesome-Graphics-Agent-Skills/tree/9cea4b6e810e08edff0d89968aa9a26b53f175da",
+    "engine": "threejs",
+    "bridge": false,
+    "category": "Volumetric clouds"
+  },
+  {
+    "id": "threejs-3d-generator",
+    "stage": 5,
+    "terms": [
+      "procedural mesh",
+      "3d generator"
+    ],
+    "procedure": "Construct a reusable geometry recipe from measured primitives. Validate winding, shared materials, bounds and exported size with the target renderer.",
+    "source": "majidmanzarpour/threejs-game-skills",
+    "url": "https://github.com/majidmanzarpour/threejs-game-skills/blob/def2d5b2525bde4cfc1a4f4be33049f7a09c60c9/skills/threejs-3d-generator/SKILL.md",
+    "engine": "threejs",
+    "bridge": false,
+    "category": "Procedural mesh",
+    "listing": "threejs-3d-generator"
+  },
+  {
+    "id": "threejs-aaa-vfx-builder",
+    "stage": 9,
+    "terms": [
+      "vfx",
+      "impact effects"
+    ],
+    "procedure": "Layer a contact flash, directional debris and decay with bounded screen coverage. Compare reduced effects and check draw cost during overlapping impacts.",
+    "source": "majidmanzarpour/threejs-game-skills",
+    "url": "https://github.com/majidmanzarpour/threejs-game-skills/blob/def2d5b2525bde4cfc1a4f4be33049f7a09c60c9/skills/threejs-aaa-vfx-builder/SKILL.md",
+    "engine": "threejs",
+    "bridge": false,
+    "category": "Vfx",
+    "listing": "threejs-aaa-vfx-builder"
+  },
+  {
+    "id": "threejs-audio-generator",
+    "stage": 8,
+    "terms": [
+      "audio generator",
+      "spatial sound"
+    ],
+    "procedure": "Define event parameters for original effects and keep decoding off the frame path. Test first-gesture unlock, distance, concurrency and listener replacement.",
+    "source": "majidmanzarpour/threejs-game-skills",
+    "url": "https://github.com/majidmanzarpour/threejs-game-skills/blob/def2d5b2525bde4cfc1a4f4be33049f7a09c60c9/skills/threejs-audio-generator/SKILL.md",
+    "engine": "threejs",
+    "bridge": false,
+    "category": "Audio generator",
+    "listing": "threejs-audio-generator"
+  },
+  {
+    "id": "threejs-debug-profiler",
+    "stage": 11,
+    "terms": [
+      "profile",
+      "memory leak",
+      "renderer info"
+    ],
+    "procedure": "Mark simulation, render and upload phases separately. Compare matched captures after unloading a level and inspect retained programs, textures and buffers.",
+    "source": "majidmanzarpour/threejs-game-skills",
+    "url": "https://github.com/majidmanzarpour/threejs-game-skills/blob/def2d5b2525bde4cfc1a4f4be33049f7a09c60c9/skills/threejs-debug-profiler/SKILL.md",
+    "engine": "threejs",
+    "bridge": false,
+    "category": "Profile",
+    "listing": "threejs-debug-profiler"
+  },
+  {
+    "id": "threejs-game-director",
+    "stage": 1,
+    "terms": [
+      "threejs game design",
+      "threejs prototype"
+    ],
+    "procedure": "Write a playable promise tied to camera, control and encounter. Prove the interaction with primitive geometry before committing to a rendering pipeline.",
+    "source": "majidmanzarpour/threejs-game-skills",
+    "url": "https://github.com/majidmanzarpour/threejs-game-skills/blob/def2d5b2525bde4cfc1a4f4be33049f7a09c60c9/skills/threejs-game-director/SKILL.md",
+    "engine": "threejs",
+    "bridge": false,
+    "category": "Threejs game design",
+    "listing": "threejs-game-director"
+  },
+  {
+    "id": "threejs-game-ui-designer",
+    "stage": 7,
+    "terms": [
+      "hud",
+      "ui",
+      "menu"
+    ],
+    "procedure": "Choose DOM or world-space rendering per interaction. Test focus, depth occlusion and conversion between CSS, buffer and scene coordinates.",
+    "source": "majidmanzarpour/threejs-game-skills",
+    "url": "https://github.com/majidmanzarpour/threejs-game-skills/blob/def2d5b2525bde4cfc1a4f4be33049f7a09c60c9/skills/threejs-game-ui-designer/SKILL.md",
+    "engine": "threejs",
+    "bridge": false,
+    "category": "Hud",
+    "listing": "threejs-game-ui-designer"
+  },
+  {
+    "id": "threejs-image-generator",
+    "stage": 5,
+    "terms": [
+      "texture generation",
+      "image assets"
+    ],
+    "procedure": "Specify original material dimensions, map type and repeat boundaries. Validate a single authorized texture in motion before expanding the set.",
+    "source": "majidmanzarpour/threejs-game-skills",
+    "url": "https://github.com/majidmanzarpour/threejs-game-skills/blob/def2d5b2525bde4cfc1a4f4be33049f7a09c60c9/skills/threejs-image-generator/SKILL.md",
+    "engine": "threejs",
+    "bridge": false,
+    "category": "Texture generation",
+    "listing": "threejs-image-generator"
+  },
+  {
+    "id": "threejs-qa-release",
+    "stage": 11,
+    "terms": [
+      "release",
+      "qa",
+      "smoke test"
+    ],
+    "procedure": "Run a packaged browser build on a clean cache and restrictive device profile. Capture shader errors, first interaction, recovery and restart evidence.",
+    "source": "majidmanzarpour/threejs-game-skills",
+    "url": "https://github.com/majidmanzarpour/threejs-game-skills/blob/def2d5b2525bde4cfc1a4f4be33049f7a09c60c9/skills/threejs-qa-release/SKILL.md",
+    "engine": "threejs",
+    "bridge": false,
+    "category": "Release",
+    "listing": "threejs-qa-release"
+  },
+  {
+    "id": "higgsfield-game-generation",
+    "stage": 5,
+    "terms": [
+      "higgsfield"
+    ],
+    "procedure": "Use the historical workflow only for asset planning. Verify current capabilities and costs before any authorized call. Test a local stand-in for size, anchors and import.",
+    "source": "higgsfield-ai/skills",
+    "url": "https://github.com/higgsfield-ai/skills/blob/9db2e5bf22ff93d0bffb48664a8d0d6bb417082c/higgsfield-game-generation/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Higgsfield",
+    "listing": "higgsfield-game-generation"
+  },
+  {
+    "id": "layer",
+    "stage": 5,
+    "terms": [
+      "layer ai",
+      "layerai"
+    ],
+    "procedure": "Map a rights-cleared art brief to the available local or authorized generation workflow. Verify cost and provenance, then validate one representative output before batching.",
+    "source": "layerai/skills",
+    "url": "https://github.com/layerai/skills/blob/6508cda298a395bd1bc488427977852e52ad2013/plugins/layer/skills/layer/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Layer ai",
+    "listing": "layer"
+  },
+  {
+    "id": "layer-3d",
+    "stage": 5,
+    "terms": [
+      "layer 3d"
+    ],
+    "procedure": "Define mesh scale, topology and UV requirements before asset creation. Inspect imported geometry, hidden surfaces and material slots against the reference.",
+    "source": "layerai/skills",
+    "url": "https://github.com/layerai/skills/blob/6508cda298a395bd1bc488427977852e52ad2013/plugins/layer/skills/layer-3d/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Layer 3d",
+    "listing": "layer-3d"
+  },
+  {
+    "id": "layer-audio",
+    "stage": 8,
+    "terms": [
+      "layer audio"
+    ],
+    "procedure": "Prepare cue duration, envelope and usage rights before sourcing original effects. Measure peaks, tails and transitions in a representative mix.",
+    "source": "layerai/skills",
+    "url": "https://github.com/layerai/skills/blob/6508cda298a395bd1bc488427977852e52ad2013/plugins/layer/skills/layer-audio/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Layer audio",
+    "listing": "layer-audio"
+  },
+  {
+    "id": "layer-game-assets",
+    "stage": 5,
+    "terms": [
+      "layer game assets"
+    ],
+    "procedure": "Build an asset list with shared style references and target dimensions. Validate consistent pivots and readability on an assembled scene before batch work.",
+    "source": "layerai/skills",
+    "url": "https://github.com/layerai/skills/blob/6508cda298a395bd1bc488427977852e52ad2013/plugins/layer/skills/layer-game-assets/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Layer game assets",
+    "listing": "layer-game-assets"
+  },
+  {
+    "id": "layer-pixel-art",
+    "stage": 5,
+    "terms": [
+      "layer pixel art"
+    ],
+    "procedure": "Set an integer canvas and explicit palette. Check exported colors, hard edges and transparency in the runtime with filtering disabled.",
+    "source": "layerai/skills",
+    "url": "https://github.com/layerai/skills/blob/6508cda298a395bd1bc488427977852e52ad2013/plugins/layer/skills/layer-pixel-art/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Layer pixel art",
+    "listing": "layer-pixel-art"
+  },
+  {
+    "id": "layer-textures",
+    "stage": 5,
+    "terms": [
+      "layer textures"
+    ],
+    "procedure": "Define tile size, physical scale and map channels. Inspect repeating seams and ensure color and scalar textures use the intended import settings.",
+    "source": "layerai/skills",
+    "url": "https://github.com/layerai/skills/blob/6508cda298a395bd1bc488427977852e52ad2013/plugins/layer/skills/layer-textures/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Layer textures",
+    "listing": "layer-textures"
+  },
+  {
+    "id": "meshy-3d-generation",
+    "stage": 5,
+    "terms": [
+      "meshy"
+    ],
+    "procedure": "Review available mesh creation tools and any associated cost first. Retain editable output, verify topology and test the simplified model with engine materials.",
+    "source": "meshy-dev/meshy-3d-agent",
+    "url": "https://github.com/meshy-dev/meshy-3d-agent/blob/2c29f0ef687e6b98d90709db36605dd71b285cdb/skills/meshy-3d-generation/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Meshy",
+    "listing": "meshy-3d-generation"
+  },
+  {
+    "id": "scenario-engine-workflows",
+    "stage": 5,
+    "terms": [
+      "scenario labs",
+      "scenario engine",
+      "scenario assets"
+    ],
+    "procedure": "Pick the matching engine reference and extract its asset constraints. Validate one locally produced sample, budget and rights before any approved external processing.",
+    "source": "scenario-labs/skills",
+    "url": "https://github.com/scenario-labs/skills/tree/e873613a66c4571f9619fea4b524a8c266913867",
+    "engine": null,
+    "bridge": false,
+    "category": "Scenario labs",
+    "listing": "scenario-unity-expert"
+  },
+  {
+    "id": "unity-cli-loop",
+    "stage": 4,
+    "terms": [
+      "uloop",
+      "unity cli loop",
+      "play mode automation"
+    ],
+    "procedure": "Confirm the attached editor and current compilation result. Enter play mode only when safe, replay a controlled input, capture logs and a frame and restore the prior editor state.",
+    "source": "hatayama/unity-cli-loop",
+    "url": "https://github.com/hatayama/unity-cli-loop/tree/4f1ae27a7c7ee03a11902ad650b1988aa1a3c029",
+    "engine": "unity",
+    "bridge": false,
+    "category": "Uloop"
+  },
+  {
+    "id": "sculta",
+    "stage": 5,
+    "terms": [
+      "sculta"
+    ],
+    "procedure": "Define a procedural prop in world units and retain the construction parameters. Inspect normals, dimensions and manifold edges on a round trip into the engine.",
+    "source": "wrong-nebula/sculta",
+    "url": "https://github.com/wrong-nebula/sculta/blob/36d0cfe89252ebdfd3bd8918f3783af2e897d275/skills/sculta/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Sculta"
+  },
+  {
+    "id": "ivanmurzak-unity-mcp",
+    "stage": 4,
+    "terms": [
+      "ivanmurzak",
+      "ai game dev installer"
+    ],
+    "procedure": "Identify the project and allowed bridge tools. Read the scene first, apply one reversible serialized change and verify the result after recompilation and a test run.",
+    "source": "IvanMurzak/Unity-MCP",
+    "url": "https://github.com/IvanMurzak/Unity-MCP/tree/02e4b0c182c3d2e24ed2556c70b2ea2d3fd32f4d",
+    "engine": "unity",
+    "bridge": true,
+    "category": "Ivanmurzak"
+  },
+  {
+    "id": "sculptforge",
+    "stage": 5,
+    "terms": [
+      "sculptforge"
+    ],
+    "procedure": "Keep high-resolution sculpture separate from its runtime mesh. Compare silhouette and baked normals at target camera distances and measure reduced geometry cost.",
+    "source": "islandmed/SculptForge",
+    "url": "https://github.com/islandmed/SculptForge/tree/7ba1fb7b5014257717575dd5dcc56fd799c75e08",
+    "engine": null,
+    "bridge": false,
+    "category": "Sculptforge"
+  },
+  {
+    "id": "music-production",
+    "stage": 8,
+    "terms": [
+      "original score",
+      "adaptive music",
+      "game soundtrack"
+    ],
+    "procedure": "Plan original music by gameplay state with approved rights and a shared clock. Test stem boundaries and transitions on pause, combat entry and restart without acquiring external music.",
+    "source": "owoevan-dev/music-skill",
+    "url": "https://github.com/owoevan-dev/music-skill/blob/da0719593b330ec6505b740a1dc48d199a75dd93/skills/music-production/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Original score",
+    "listing": "music-production"
+  },
+  {
+    "id": "rigby2d",
+    "stage": 6,
+    "terms": [
+      "rigby2d",
+      "psd rig"
+    ],
+    "procedure": "Map named art layers to an ordered skeleton with neutral pivots. Sweep joint ranges and inspect mesh tearing and layer order in an exported clip.",
+    "source": "jaisurya-dev-art/rigby2d",
+    "url": "https://github.com/jaisurya-dev-art/rigby2d/blob/60bbd6a070858fc81e3883ea8d541e40a32a5591/skills/rigby2d/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Rigby2d"
+  },
+  {
+    "id": "sound-effects",
+    "stage": 8,
+    "terms": [
+      "game sound effects",
+      "foley layers",
+      "sound effect",
+      "sfx design"
+    ],
+    "procedure": "Design an original event as transient, body and tail with separate variation limits. Check clipping, repetition and loudness when many instances overlap.",
+    "source": "owoevan-dev/sfx-skill",
+    "url": "https://github.com/owoevan-dev/sfx-skill/blob/88f409451d2712498e9f5f8bb695cadfadf8475f/skills/sound-effects/SKILL.md",
+    "engine": null,
+    "bridge": false,
+    "category": "Game sound effects",
+    "listing": "sound-effects"
+  },
+  {
+    "id": "ue-mcp",
+    "stage": 4,
+    "terms": [
+      "ue mcp",
+      "db lyon"
+    ],
+    "procedure": "Confirm the active Unreal module and selected object. Snapshot dirty assets and validate a minimal Blueprint or animation edit by compiling and testing the affected map.",
+    "source": "db-lyon/ue-mcp",
+    "url": "https://github.com/db-lyon/ue-mcp/tree/8089ae133eeeda1020383a2594bae972b4409089",
+    "engine": "unreal",
+    "bridge": true,
+    "category": "Ue mcp"
+  },
+  {
+    "id": "roqer",
+    "stage": 4,
+    "terms": [
+      "roqer"
+    ],
+    "procedure": "Confirm the intended Roblox Studio place and project state. Use an isolated playtest to compare client visuals and server actions before accepting edits.",
+    "source": "S4US/Roqer",
+    "url": "https://github.com/S4US/Roqer/tree/c6499a9199b382992010e774be0afbeeb2c754da",
+    "engine": "roblox",
+    "bridge": false,
+    "category": "Roqer"
+  },
+  {
+    "id": "baku",
+    "stage": 5,
+    "terms": [
+      "baku",
+      "headless blender"
+    ],
+    "procedure": "Verify the headless session is isolated from live artist work. Rebuild a named collection twice, check deterministic bounds and export a clean preview.",
+    "source": "anomalyco/baku",
+    "url": "https://github.com/anomalyco/baku/tree/a4f113866f488659b6425f7885a34ca9d0943df0",
+    "engine": null,
+    "bridge": true,
+    "category": "Baku"
+  },
+  {
+    "id": "fennara-godot-ai",
+    "stage": 4,
+    "terms": [
+      "fennara"
+    ],
+    "procedure": "Confirm the local Godot bridge version and editor session. Read a selected node and test a reversible change after saving the scene and reconnecting.",
+    "source": "fennaraOfficial/fennara-godot-ai",
+    "url": "https://github.com/fennaraOfficial/fennara-godot-ai/tree/0abbac3b3a1cb46bbce4f90e8cebc6a3e5d61ec6",
+    "engine": "godot",
+    "bridge": true,
+    "category": "Fennara"
+  },
+  {
+    "id": "genex-desktop",
+    "stage": 4,
+    "terms": [
+      "genex"
+    ],
+    "procedure": "Check the selected runtime and game project. Test the core interaction in a development build and record differences from embedded or hosted previews.",
+    "source": "genex-games/genex-desktop",
+    "url": "https://github.com/genex-games/genex-desktop/tree/77dbc676ae9fe3964bb5ff3a0ee6f93645656a12",
+    "engine": null,
+    "bridge": false,
+    "category": "Genex"
+  },
+  {
+    "id": "dsh-blender-plugin",
+    "stage": 5,
+    "terms": [
+      "dsh blender"
+    ],
+    "procedure": "Confirm worker, viewport and collection ownership. Apply a bounded change to a duplicate collection and verify rollback and rendered output.",
+    "source": "sixtysevenlf/dsh-blender-plugin",
+    "url": "https://github.com/sixtysevenlf/dsh-blender-plugin/blob/5e07313790c30645a2a3c77ca5a6e9ea749f6fd7/skills/blender-modeling/SKILL.md",
+    "engine": null,
+    "bridge": true,
+    "category": "Dsh blender"
+  },
+  {
+    "id": "unreal-api-mcp",
+    "stage": 4,
+    "terms": [
+      "unreal api",
+      "ue api",
+      "unreal documentation"
+    ],
+    "procedure": "Select the exact engine version for API lookup. Verify signature, module dependency and header in the local SDK and compile a minimal usage site.",
+    "source": "fuatcankoseoglu/unreal-api-mcp",
+    "url": "https://github.com/fuatcankoseoglu/unreal-api-mcp/tree/b3d7b750c6ba7d1a7c2ddf040ce6928395c61f12",
+    "engine": "unreal",
+    "bridge": true,
+    "category": "Unreal api"
+  },
+  {
+    "id": "rust-blender-mcp",
+    "stage": 5,
+    "terms": [
+      "rust blender mcp"
+    ],
+    "procedure": "Inspect the active scene and bridge capabilities. Batch a bounded group of related edits and compare object counts and bounding boxes before saving.",
+    "source": "EL4CTEO/rust-blender-mcp",
+    "url": "https://github.com/EL4CTEO/rust-blender-mcp/tree/531d46893ca0fafb81dd072b60ead4795e48c072",
+    "engine": null,
+    "bridge": true,
+    "category": "Rust blender mcp"
+  },
+  {
+    "id": "hybridindie-godot-mcp",
+    "stage": 4,
+    "terms": [
+      "hybridindie",
+      "godot playtest and debug"
+    ],
+    "procedure": "Identify the saved project, launch a controlled scene and inspect debugger output during input replay. Confirm editor and runtime state agree after stopping.",
+    "source": "hybridindie/godot-mcp",
+    "url": "https://github.com/hybridindie/godot-mcp/tree/d94bc827d18d2050ccdecc0fcfc0974fcbd256fe",
+    "engine": "godot",
+    "bridge": true,
+    "category": "Hybridindie"
+  },
+  {
+    "id": "isuzu-unity-cli",
+    "stage": 4,
+    "terms": [
+      "isuzu unity",
+      "isuzu cli"
+    ],
+    "procedure": "Verify the editor-hosted bridge is scoped to the expected project. Capture a scene query and compare editor diagnostics before and after a reversible edit.",
+    "source": "isuzu-shiranui/UnityMCP",
+    "url": "https://github.com/isuzu-shiranui/UnityMCP/blob/8b120305b68489fb5fa30ec3b448434e08b90ad3/isuzu-unity-cli/skills/isuzu-unity-cli/SKILL.md",
+    "engine": "unity",
+    "bridge": false,
+    "category": "Isuzu unity"
+  },
+  {
+    "id": "godot-mcp-native",
+    "stage": 4,
+    "terms": [
+      "gdmcp",
+      "godot mcp native"
+    ],
+    "procedure": "Check the native plugin and target scene without editing. Inspect ownership and signal wiring after a test mutation and verify local session closure.",
+    "source": "yurineko73/Godot-MCP-Native",
+    "url": "https://github.com/yurineko73/Godot-MCP-Native/blob/c237a705c7362c55a9e09cc2e5f8076fdfa6c0e4/skills/gdmcp/SKILL.md",
+    "engine": "godot",
+    "bridge": true,
+    "category": "Gdmcp"
+  },
+  {
+    "id": "unreal-monolith",
+    "stage": 4,
+    "terms": [
+      "monolith unreal",
+      "ue monolith"
+    ],
+    "procedure": "Check installed engine and plugin versions and limit the tool set to the affected subsystem. Validate a duplicated asset before touching shared packages.",
+    "source": "tumourlove/monolith",
+    "url": "https://github.com/tumourlove/monolith/tree/cdd0dafca22337bcc35af6bd842226c1b8bcb434",
+    "engine": "unreal",
+    "bridge": true,
+    "category": "Monolith unreal"
+  },
+  {
+    "id": "scenario-blender-plugin",
+    "stage": 5,
+    "terms": [
+      "scenario blender"
+    ],
+    "procedure": "Keep an editable material and a local preview. Verify external access, costs and rights before any generation and check UV alignment on imported results.",
+    "source": "scenario-labs/blender-plugin",
+    "url": "https://github.com/scenario-labs/blender-plugin/tree/b0c191447ed85c77eaf28fe5cc7ee4ae47962553",
+    "engine": null,
+    "bridge": true,
+    "category": "Scenario blender"
+  },
+  {
+    "id": "godot-mcp-toolkit",
+    "stage": 4,
+    "terms": [
+      "godot mcp toolkit",
+      "npgamedev"
+    ],
+    "procedure": "Inspect the tool inventory and version compatibility. Verify a node operation survives save and reload and report unsupported extensions explicitly.",
+    "source": "NPGameDev/godot-mcp-toolkit",
+    "url": "https://github.com/NPGameDev/godot-mcp-toolkit/tree/3ae2d2d0c7ffca159bd1e67ffcb3e5d195018672",
+    "engine": "godot",
+    "bridge": true,
+    "category": "Godot mcp toolkit"
+  },
+  {
+    "id": "tsubunova",
+    "stage": 9,
+    "terms": [
+      "tsubunova",
+      "particle flipbook"
+    ],
+    "procedure": "Design a bounded effect and export a flipbook with padding. Inspect alpha edges, timing and texture memory in the intended target renderer.",
+    "source": "HarukiExplorer/TsubuNova",
+    "url": "https://github.com/HarukiExplorer/TsubuNova/tree/734af236eab2a00272dfeb6c2b29a7c9bfcf2cb8",
+    "engine": null,
+    "bridge": false,
+    "category": "Tsubunova"
+  },
+  {
+    "id": "blenderwright",
+    "stage": 5,
+    "terms": [
+      "blenderwright"
+    ],
+    "procedure": "Inspect the current selection and file before modifying a test object. Capture a reference view, apply one requested operation and compare the resulting mesh and undo history.",
+    "source": "HoldMyBeer-gg/blenderwright",
+    "url": "https://github.com/HoldMyBeer-gg/blenderwright/tree/04b10e5bd66809d1bf46148eeef345447522e0d8",
+    "engine": null,
+    "bridge": true,
+    "category": "Blenderwright"
+  },
+  {
+    "id": "threejs-r3f",
+    "stage": 11,
+    "terms": [
+      "r3f performance",
+      "r3f audit",
+      "genjutsu"
+    ],
+    "procedure": "Compare React commits with rendered frames under idle, pointer motion and sustained gameplay. Trace unnecessary invalidations and confirm the scene wakes correctly after a demand-render pause.",
+    "source": "AThevon/genjutsu",
+    "url": "https://github.com/AThevon/genjutsu/blob/f42b9ab8bfe094df825a4c2d11def049ee9cd8a6/skills/_jutsu/threejs-r3f/SKILL.md",
+    "engine": "threejs",
+    "bridge": false,
+    "category": "R3f performance",
+    "listing": "threejs-r3f"
+  }
+]

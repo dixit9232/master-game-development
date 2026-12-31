@@ -81,11 +81,39 @@ function main(){
   }
  }
  const ready=t=>t.deps.every(k=>tasks[k].status==='verified')
+ // Read-only handoff. Resume interrupted work before starting another task.
+ function assign(key,focus=''){
+  const phase=phases.some(([name])=>name===key)?key:''
+  return route(focus||(phase?'':tasks[key].title),state.idea,phase)
+ }
+ if(cmd==='next'){
+  const available=Object.keys(tasks).filter(k=>ready(tasks[k])&&['running','pending','stale'].includes(tasks[k].status))
+  const downstream=new Map(Object.keys(tasks).map(k=>[k,[]]))
+  for(const [key,task] of Object.entries(tasks))for(const dep of task.deps)downstream.get(dep).push(key)
+  function reach(key){
+   const visited=new Set(downstream.get(key))
+   for(const k of visited)for(const child of downstream.get(k))visited.add(child)
+   return visited.size
+  }
+  const priority={running:0,stale:1,pending:2}
+  const rank=available.map(key=>({key,unlocks:reach(key),priority:priority[tasks[key].status]}))
+   .sort((a,b)=>a.priority-b.priority||b.unlocks-a.unlocks)
+  const key=rank[0]?.key
+  const blocked=Object.keys(tasks).filter(k=>tasks[k].status==='blocked')
+  const result={rev:state.rev,recovered,blocked,complete:Object.values(tasks).every(v=>v.status==='verified')}
+  if(key){
+   const task=tasks[key],resume=task.status==='running'
+   Object.assign(result,{task:key,status:task.status,title:task.title,downstream:rank[0].unlocks,
+    action:(resume?'brief ':'start ')+key,assignment:resume&&task.assignment||assign(key)})
+  }
+  console.log(JSON.stringify(result,null,2))
+  return
+ }
  const t=tasks[id]
  if(cmd==='brief'){
   requireThat(has(id)&&t.status==='running','Expected a running task')
-  const assignment=t.assignment||route(t.title,state.idea,id)
-  console.log(JSON.stringify({assignment,procedures:brief(assignment)},null,2))
+  const assignment=t.assignment||assign(id)
+  console.log(JSON.stringify({assignment,procedures:brief(assignment,Number(args[0]??1))},null,2))
   return
  }
  let failed=false
@@ -111,8 +139,7 @@ function main(){
    requireThat(ready(t),'Prerequisites incomplete')
    if(cmd==='start'){
     requireThat(t.status!=='verified','Reopen first')
-    const phase=phases.some(([key])=>key===id)?id:''
-    t.assignment=route(args.join(' ')||(phase?'':t.title),state.idea,phase)
+    t.assignment=assign(id,args.join(' '))
     t.status='running';delete t.reason;delete t.check;delete t.inputs
    }else{
     requireThat(t.status==='running','Start task first')

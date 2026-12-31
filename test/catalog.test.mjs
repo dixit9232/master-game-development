@@ -21,8 +21,10 @@ function sandbox(t){
 test('all directory rows have distinct runnable instructions and traceable local references',()=>{
  const source=read('tools/directory.json')
  assert.equal(source.length,294)
- assert.deepEqual(catalog.map(x=>x.id),source.map(x=>x.id))
- assert.equal(new Set(catalog.map(x=>x.id)).size,294)
+ const additions=read('tools/expansion.json')
+ assert.equal(additions.length,200)
+ assert.deepEqual(catalog.map(x=>x.id),[...source,...additions].map(x=>x.id))
+ assert.equal(new Set(catalog.map(x=>x.id)).size,catalog.length)
  assert.equal(new Set(catalog.map(x=>x.stage)).size,12)
  const unique=new Set()
  for(const x of catalog){
@@ -33,7 +35,7 @@ test('all directory rows have distinct runnable instructions and traceable local
   unique.add(body.split('## Handoff')[0].trim().split('\n').pop())
   for(const [,link] of body.matchAll(/\]\((\.\.\/[^)]+)\)/g))assert(fs.existsSync(path.resolve(path.dirname(file),link)),link)
  }
- assert.equal(unique.size,294)
+ assert.equal(unique.size,catalog.length)
  const lock=read(home+'/library/lock.json')
  for(const x of lock){
   assert.equal(createHash('sha256').update(fs.readFileSync(home+'/library/'+x.path)).digest('hex'),x.sha256)
@@ -50,7 +52,7 @@ test('all hosts get the library, including upgrades from v1',t=>{
  for(const root of ['.agents','.cursor','.github','.claude','.gemini']){
   const target=path.join(cwd,root,home)
   for(const x of catalog) assert(fs.existsSync(path.join(target,x.file)),x.id)
-  assert.equal(read(target+'/catalog.json').length,294)
+  assert.equal(read(target+'/catalog.json').length,catalog.length)
  }
 })
 test('router resolves every ID, limits context and respects engine and task',t=>{
@@ -91,4 +93,25 @@ test('brief uses the saved assignment and source lookup stays scoped',t=>{
  assert(s('guides','godotprompter','animation').some(p=>p.includes('animation-system')))
  assert.deepEqual(s('guides','godotprompter','billing'),[])
  assert.throws(()=>s('read','../../package.json'))
+})
+test('next resumes safely, handles blocked work and exposes overflow procedures',t=>{
+ const {s}=sandbox(t)
+ s('init','Build a Godot tower defense game')
+ s('add','map','design','-','Level design')
+ s('add','controls','research','-','Godot movement, camera, gamepad, dialogue, physics, shaders, audio, co-op, save migration and quests')
+ const next=s('next')
+ assert.equal(next.task,'controls')
+ assert.equal(s('show').rev,next.rev)
+ const start=s('start',next.task)
+ const running=s('next')
+ assert.equal(running.action,'brief controls')
+ assert.deepEqual(start.assignments.controls,running.assignment)
+ const second=s('brief','controls','2')
+ assert.deepEqual(second.procedures.map(x=>x.id),running.assignment.deferred.slice(0,5))
+ assert.throws(()=>s('brief','controls','999'))
+ s('block','controls','device offline')
+ assert.equal(s('next').task,'map')
+ s('block','map','editor unavailable')
+ assert.equal(s('next').complete,false)
+ assert.equal(s('next').task,undefined)
 })

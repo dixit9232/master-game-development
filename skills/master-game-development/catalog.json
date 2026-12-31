@@ -564,7 +564,7 @@
     ],
     "bridge": true,
     "file": "specialists/roblox-luau/SKILL.md",
-    "guides": 1
+    "guides": 2
   },
   {
     "id": "luau-best-practices",
@@ -2946,7 +2946,7 @@
     ],
     "bridge": false,
     "file": "specialists/threejs-animation/SKILL.md",
-    "guides": 1
+    "guides": 2
   },
   {
     "id": "animation-tree-summer",
@@ -3881,5 +3881,2959 @@
     "bridge": true,
     "file": "specialists/dcc-itchio/SKILL.md",
     "guides": 0
+  },
+  {
+    "id": "camera-systems",
+    "name": "camera-systems",
+    "stage": 3,
+    "category": "Camera follow",
+    "terms": [
+      "camera follow",
+      "camera shake",
+      "camera",
+      "dead zone",
+      "screen shake"
+    ],
+    "bridge": false,
+    "file": "specialists/camera-systems/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "input-systems",
+    "name": "input-systems",
+    "stage": 3,
+    "category": "Input",
+    "terms": [
+      "input",
+      "controls",
+      "rebind",
+      "remap",
+      "controller",
+      "gamepad",
+      "touch input"
+    ],
+    "bridge": false,
+    "file": "specialists/input-systems/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "save-systems",
+    "name": "save-systems",
+    "stage": 3,
+    "category": "Save game",
+    "terms": [
+      "save game",
+      "saves",
+      "save system",
+      "save file",
+      "autosave",
+      "persistence",
+      "save migration"
+    ],
+    "bridge": false,
+    "file": "specialists/save-systems/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "ebitengine-game",
+    "name": "ebitengine-game",
+    "stage": 4,
+    "category": "Layout",
+    "terms": [
+      "layout",
+      "go game",
+      "ebiten game"
+    ],
+    "bridge": false,
+    "file": "specialists/ebitengine-game/SKILL.md",
+    "guides": 1,
+    "engine": "ebitengine"
+  },
+  {
+    "id": "card-game",
+    "name": "card-game",
+    "stage": 1,
+    "category": "Card game",
+    "terms": [
+      "card game",
+      "deckbuilder",
+      "deck building",
+      "deckbuilding",
+      "tcg"
+    ],
+    "bridge": false,
+    "file": "specialists/card-game/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "fps-shooter",
+    "name": "fps-shooter",
+    "stage": 1,
+    "category": "Fps shooter",
+    "terms": [
+      "fps shooter",
+      "first person shooter",
+      "shooter",
+      "gunplay",
+      "hitscan"
+    ],
+    "bridge": false,
+    "file": "specialists/fps-shooter/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "puzzle",
+    "name": "puzzle",
+    "stage": 1,
+    "category": "Puzzle",
+    "terms": [
+      "puzzle",
+      "puzzles",
+      "sokoban",
+      "match 3"
+    ],
+    "bridge": false,
+    "file": "specialists/puzzle/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "survival-crafting",
+    "name": "survival-crafting",
+    "stage": 1,
+    "category": "Survival",
+    "terms": [
+      "survival",
+      "crafting",
+      "recipe tree",
+      "hunger"
+    ],
+    "bridge": false,
+    "file": "specialists/survival-crafting/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "tower-defense",
+    "name": "tower-defense",
+    "stage": 1,
+    "category": "Tower defense",
+    "terms": [
+      "tower defense",
+      "tower defence",
+      "creep waves",
+      "td game"
+    ],
+    "bridge": false,
+    "file": "specialists/tower-defense/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "game-jam",
+    "name": "game-jam",
+    "stage": 1,
+    "category": "Game jam",
+    "terms": [
+      "game jam",
+      "gamejam",
+      "ludum dare"
+    ],
+    "bridge": false,
+    "file": "specialists/game-jam/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "prototype-fast",
+    "name": "prototype-fast",
+    "stage": 1,
+    "category": "Quick prototype",
+    "terms": [
+      "quick prototype",
+      "rapid prototype",
+      "proof of concept"
+    ],
+    "bridge": false,
+    "file": "specialists/prototype-fast/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "godot-2d-movement",
+    "name": "godot-2d-movement",
+    "stage": 4,
+    "category": "2d movement",
+    "terms": [
+      "2d movement",
+      "characterbody2d",
+      "platforming",
+      "movement",
+      "jump"
+    ],
+    "bridge": false,
+    "file": "specialists/godot-2d-movement/SKILL.md",
+    "guides": 1,
+    "engine": "godot"
+  },
+  {
+    "id": "godot-audio",
+    "name": "godot-audio",
+    "stage": 8,
+    "category": "Audio",
+    "terms": [
+      "audio",
+      "sound effects",
+      "audio bus",
+      "sfx"
+    ],
+    "bridge": false,
+    "file": "specialists/godot-audio/SKILL.md",
+    "guides": 1,
+    "engine": "godot"
+  },
+  {
+    "id": "godot-gdscript",
+    "name": "godot-gdscript",
+    "stage": 4,
+    "category": "Gdscript",
+    "terms": [
+      "gdscript",
+      "script errors",
+      "typed arrays"
+    ],
+    "bridge": false,
+    "file": "specialists/godot-gdscript/SKILL.md",
+    "guides": 1,
+    "engine": "godot"
+  },
+  {
+    "id": "godot-nodes-scenes",
+    "name": "godot-nodes-scenes",
+    "stage": 4,
+    "category": "Nodes",
+    "terms": [
+      "nodes",
+      "scene tree",
+      "packedscene",
+      "scene ownership"
+    ],
+    "bridge": false,
+    "file": "specialists/godot-nodes-scenes/SKILL.md",
+    "guides": 1,
+    "engine": "godot"
+  },
+  {
+    "id": "godot-resources",
+    "name": "godot-resources",
+    "stage": 4,
+    "category": "Resources",
+    "terms": [
+      "resources",
+      "tres",
+      "resource loader"
+    ],
+    "bridge": false,
+    "file": "specialists/godot-resources/SKILL.md",
+    "guides": 1,
+    "engine": "godot"
+  },
+  {
+    "id": "godot-signals-groups",
+    "name": "godot-signals-groups",
+    "stage": 4,
+    "category": "Signals",
+    "terms": [
+      "signals",
+      "signal connection",
+      "groups",
+      "events"
+    ],
+    "bridge": false,
+    "file": "specialists/godot-signals-groups/SKILL.md",
+    "guides": 1,
+    "engine": "godot"
+  },
+  {
+    "id": "godot-tilemap",
+    "name": "godot-tilemap",
+    "stage": 4,
+    "category": "Tilemap",
+    "terms": [
+      "tilemap",
+      "tilemaplayer",
+      "tileset",
+      "terrain set"
+    ],
+    "bridge": false,
+    "file": "specialists/godot-tilemap/SKILL.md",
+    "guides": 1,
+    "engine": "godot"
+  },
+  {
+    "id": "defold-core",
+    "name": "defold-core",
+    "stage": 4,
+    "category": "Collection proxy",
+    "terms": [
+      "collection proxy",
+      "defold game",
+      "defold lifecycle"
+    ],
+    "bridge": false,
+    "file": "specialists/defold-core/SKILL.md",
+    "guides": 1,
+    "engine": "defold"
+  },
+  {
+    "id": "love2d-core",
+    "name": "love2d-core",
+    "stage": 4,
+    "category": "Love game",
+    "terms": [
+      "love game",
+      "love2d game",
+      "lua game"
+    ],
+    "bridge": false,
+    "file": "specialists/love2d-core/SKILL.md",
+    "guides": 1,
+    "engine": "love2d"
+  },
+  {
+    "id": "roblox-characters",
+    "name": "roblox-characters",
+    "stage": 4,
+    "category": "Characters",
+    "terms": [
+      "characters",
+      "humanoid",
+      "respawn",
+      "avatar"
+    ],
+    "bridge": false,
+    "file": "specialists/roblox-characters/SKILL.md",
+    "guides": 1,
+    "engine": "roblox"
+  },
+  {
+    "id": "roblox-physics",
+    "name": "roblox-physics",
+    "stage": 9,
+    "category": "Physics",
+    "terms": [
+      "physics",
+      "network ownership",
+      "collision groups"
+    ],
+    "bridge": false,
+    "file": "specialists/roblox-physics/SKILL.md",
+    "guides": 2,
+    "engine": "roblox"
+  },
+  {
+    "id": "roblox-simulator-economy",
+    "name": "roblox-simulator-economy",
+    "stage": 1,
+    "category": "Simulator economy",
+    "terms": [
+      "simulator economy",
+      "rebirth",
+      "prestige"
+    ],
+    "bridge": false,
+    "file": "specialists/roblox-simulator-economy/SKILL.md",
+    "guides": 1,
+    "engine": "roblox"
+  },
+  {
+    "id": "roblox-studio-workflow",
+    "name": "roblox-studio-workflow",
+    "stage": 4,
+    "category": "Roblox studio",
+    "terms": [
+      "roblox studio",
+      "rojo",
+      "place file"
+    ],
+    "bridge": false,
+    "file": "specialists/roblox-studio-workflow/SKILL.md",
+    "guides": 1,
+    "engine": "roblox"
+  },
+  {
+    "id": "roblox-ui",
+    "name": "roblox-ui",
+    "stage": 7,
+    "category": "Gui",
+    "terms": [
+      "gui",
+      "screengui",
+      "hud",
+      "ui",
+      "mobile ui"
+    ],
+    "bridge": false,
+    "file": "specialists/roblox-ui/SKILL.md",
+    "guides": 2,
+    "engine": "roblox"
+  },
+  {
+    "id": "unity-csharp-scripting",
+    "name": "unity-csharp-scripting",
+    "stage": 4,
+    "category": "C#",
+    "terms": [
+      "csharp",
+      "monobehaviour",
+      "unity scripting",
+      "serializedfield"
+    ],
+    "bridge": false,
+    "file": "specialists/unity-csharp-scripting/SKILL.md",
+    "guides": 1,
+    "engine": "unity"
+  },
+  {
+    "id": "unity-input-system",
+    "name": "unity-input-system",
+    "stage": 4,
+    "category": "Input",
+    "terms": [
+      "input",
+      "controls",
+      "input actions",
+      "new input system",
+      "action map"
+    ],
+    "bridge": false,
+    "file": "specialists/unity-input-system/SKILL.md",
+    "guides": 1,
+    "engine": "unity"
+  },
+  {
+    "id": "unity-navmesh",
+    "name": "unity-navmesh",
+    "stage": 9,
+    "category": "Navmesh",
+    "terms": [
+      "navmesh",
+      "agent navigation",
+      "pathfinding"
+    ],
+    "bridge": false,
+    "file": "specialists/unity-navmesh/SKILL.md",
+    "guides": 1,
+    "engine": "unity"
+  },
+  {
+    "id": "unity-scriptableobjects",
+    "name": "unity-scriptableobjects",
+    "stage": 3,
+    "category": "Scriptableobject",
+    "terms": [
+      "scriptableobject",
+      "scriptableobjects",
+      "asset data"
+    ],
+    "bridge": false,
+    "file": "specialists/unity-scriptableobjects/SKILL.md",
+    "guides": 1,
+    "engine": "unity"
+  },
+  {
+    "id": "unity-tilemap-2d",
+    "name": "unity-tilemap-2d",
+    "stage": 4,
+    "category": "Tilemap",
+    "terms": [
+      "tilemap",
+      "tile palette",
+      "rule tile",
+      "2d tiles"
+    ],
+    "bridge": false,
+    "file": "specialists/unity-tilemap-2d/SKILL.md",
+    "guides": 1,
+    "engine": "unity"
+  },
+  {
+    "id": "unreal-enhanced-input",
+    "name": "unreal-enhanced-input",
+    "stage": 4,
+    "category": "Enhanced input",
+    "terms": [
+      "enhanced input",
+      "input mapping context",
+      "input actions",
+      "controls"
+    ],
+    "bridge": false,
+    "file": "specialists/unreal-enhanced-input/SKILL.md",
+    "guides": 1,
+    "engine": "unreal"
+  },
+  {
+    "id": "phaser-arcade-physics",
+    "name": "phaser-arcade-physics",
+    "stage": 9,
+    "category": "Arcade physics",
+    "terms": [
+      "arcade physics",
+      "arcade body",
+      "collider",
+      "collision"
+    ],
+    "bridge": false,
+    "file": "specialists/phaser-arcade-physics/SKILL.md",
+    "guides": 1,
+    "engine": "phaser"
+  },
+  {
+    "id": "phaser-core",
+    "name": "phaser-core",
+    "stage": 4,
+    "category": "Phaser game",
+    "terms": [
+      "phaser game",
+      "scenes",
+      "scene restart",
+      "preload"
+    ],
+    "bridge": false,
+    "file": "specialists/phaser-core/SKILL.md",
+    "guides": 1,
+    "engine": "phaser"
+  },
+  {
+    "id": "pixijs-rendering",
+    "name": "pixijs-rendering",
+    "stage": 4,
+    "category": "Renderer",
+    "terms": [
+      "renderer",
+      "rendering",
+      "render texture",
+      "batching"
+    ],
+    "bridge": false,
+    "file": "specialists/pixijs-rendering/SKILL.md",
+    "guides": 1,
+    "engine": "pixijs"
+  },
+  {
+    "id": "threejs-materials-lighting",
+    "name": "threejs-materials-lighting",
+    "stage": 9,
+    "category": "Pbr",
+    "terms": [
+      "pbr",
+      "material lighting",
+      "environment map",
+      "hdri"
+    ],
+    "bridge": false,
+    "file": "specialists/threejs-materials-lighting/SKILL.md",
+    "guides": 1,
+    "engine": "threejs"
+  },
+  {
+    "id": "threejs-scene-setup",
+    "name": "threejs-scene-setup",
+    "stage": 4,
+    "category": "Scene setup",
+    "terms": [
+      "scene setup",
+      "renderer setup",
+      "perspective camera"
+    ],
+    "bridge": false,
+    "file": "specialists/threejs-scene-setup/SKILL.md",
+    "guides": 1,
+    "engine": "threejs"
+  },
+  {
+    "id": "threejs-fundamentals",
+    "name": "threejs-fundamentals",
+    "stage": 4,
+    "category": "Threejs basics",
+    "terms": [
+      "threejs basics",
+      "scene graph",
+      "threejs game",
+      "object3d"
+    ],
+    "bridge": false,
+    "file": "specialists/threejs-fundamentals/SKILL.md",
+    "guides": 1,
+    "engine": "threejs"
+  },
+  {
+    "id": "threejs-shaders",
+    "name": "threejs-shaders",
+    "stage": 9,
+    "category": "Shader",
+    "terms": [
+      "shader",
+      "shaders",
+      "shadermaterial",
+      "glsl"
+    ],
+    "bridge": false,
+    "file": "specialists/threejs-shaders/SKILL.md",
+    "guides": 1,
+    "engine": "threejs"
+  },
+  {
+    "id": "threejs-materials",
+    "name": "threejs-materials",
+    "stage": 9,
+    "category": "Materials",
+    "terms": [
+      "materials",
+      "material",
+      "meshstandardmaterial",
+      "transparency"
+    ],
+    "bridge": false,
+    "file": "specialists/threejs-materials/SKILL.md",
+    "guides": 1,
+    "engine": "threejs"
+  },
+  {
+    "id": "threejs-geometry",
+    "name": "threejs-geometry",
+    "stage": 9,
+    "category": "Geometry",
+    "terms": [
+      "geometry",
+      "buffergeometry",
+      "instancing",
+      "instancedmesh"
+    ],
+    "bridge": false,
+    "file": "specialists/threejs-geometry/SKILL.md",
+    "guides": 1,
+    "engine": "threejs"
+  },
+  {
+    "id": "threejs-lighting",
+    "name": "threejs-lighting",
+    "stage": 9,
+    "category": "Lighting",
+    "terms": [
+      "lighting",
+      "shadows",
+      "light probes",
+      "directional light"
+    ],
+    "bridge": false,
+    "file": "specialists/threejs-lighting/SKILL.md",
+    "guides": 1,
+    "engine": "threejs"
+  },
+  {
+    "id": "threejs-postprocessing",
+    "name": "threejs-postprocessing",
+    "stage": 9,
+    "category": "Post processing",
+    "terms": [
+      "post processing",
+      "postprocessing",
+      "bloom",
+      "effectcomposer"
+    ],
+    "bridge": false,
+    "file": "specialists/threejs-postprocessing/SKILL.md",
+    "guides": 1,
+    "engine": "threejs"
+  },
+  {
+    "id": "threejs-interaction",
+    "name": "threejs-interaction",
+    "stage": 7,
+    "category": "Raycast",
+    "terms": [
+      "raycast",
+      "raycaster",
+      "picking",
+      "pointer",
+      "drag"
+    ],
+    "bridge": false,
+    "file": "specialists/threejs-interaction/SKILL.md",
+    "guides": 1,
+    "engine": "threejs"
+  },
+  {
+    "id": "threejs-loaders",
+    "name": "threejs-loaders",
+    "stage": 4,
+    "category": "Loading",
+    "terms": [
+      "loading",
+      "gltf loader",
+      "asset loading",
+      "loadingmanager"
+    ],
+    "bridge": false,
+    "file": "specialists/threejs-loaders/SKILL.md",
+    "guides": 1,
+    "engine": "threejs"
+  },
+  {
+    "id": "threejs-textures",
+    "name": "threejs-textures",
+    "stage": 5,
+    "category": "Textures",
+    "terms": [
+      "textures",
+      "texture",
+      "anisotropy",
+      "uv"
+    ],
+    "bridge": false,
+    "file": "specialists/threejs-textures/SKILL.md",
+    "guides": 1,
+    "engine": "threejs"
+  },
+  {
+    "id": "threejs-performance",
+    "name": "threejs-performance",
+    "stage": 11,
+    "category": "Optimization",
+    "terms": [
+      "optimization",
+      "performance",
+      "draw calls",
+      "webgl memory"
+    ],
+    "bridge": false,
+    "file": "specialists/threejs-performance/SKILL.md",
+    "guides": 1,
+    "engine": "threejs"
+  },
+  {
+    "id": "threejs-react-three-fiber",
+    "name": "threejs-react-three-fiber",
+    "stage": 4,
+    "category": "R3f",
+    "terms": [
+      "r3f",
+      "react three fiber",
+      "useframe",
+      "react three drei"
+    ],
+    "bridge": false,
+    "file": "specialists/threejs-react-three-fiber/SKILL.md",
+    "guides": 1,
+    "engine": "threejs"
+  },
+  {
+    "id": "threejs-labels",
+    "name": "threejs-labels",
+    "stage": 7,
+    "category": "Labels",
+    "terms": [
+      "labels",
+      "css2drenderer",
+      "billboards",
+      "nameplates"
+    ],
+    "bridge": false,
+    "file": "specialists/threejs-labels/SKILL.md",
+    "guides": 1,
+    "engine": "threejs"
+  },
+  {
+    "id": "threejs-physics",
+    "name": "threejs-physics",
+    "stage": 9,
+    "category": "Physics",
+    "terms": [
+      "physics",
+      "rapier",
+      "cannon",
+      "rigid bodies"
+    ],
+    "bridge": false,
+    "file": "specialists/threejs-physics/SKILL.md",
+    "guides": 1,
+    "engine": "threejs"
+  },
+  {
+    "id": "threejs-audio",
+    "name": "threejs-audio",
+    "stage": 8,
+    "category": "Positional audio",
+    "terms": [
+      "positional audio",
+      "audio",
+      "listener",
+      "sound"
+    ],
+    "bridge": false,
+    "file": "specialists/threejs-audio/SKILL.md",
+    "guides": 1,
+    "engine": "threejs"
+  },
+  {
+    "id": "threejs-exporters",
+    "name": "threejs-exporters",
+    "stage": 5,
+    "category": "Exporter",
+    "terms": [
+      "exporter",
+      "gltfexporter",
+      "export glb"
+    ],
+    "bridge": false,
+    "file": "specialists/threejs-exporters/SKILL.md",
+    "guides": 1,
+    "engine": "threejs"
+  },
+  {
+    "id": "threejs-webxr",
+    "name": "threejs-webxr",
+    "stage": 4,
+    "category": "Webxr",
+    "terms": [
+      "webxr",
+      "xr",
+      "vr",
+      "ar"
+    ],
+    "bridge": false,
+    "file": "specialists/threejs-webxr/SKILL.md",
+    "guides": 1,
+    "engine": "threejs"
+  },
+  {
+    "id": "pixijs-performance",
+    "name": "pixijs-performance",
+    "stage": 11,
+    "category": "Performance",
+    "terms": [
+      "performance",
+      "slow frames",
+      "batches"
+    ],
+    "bridge": false,
+    "file": "specialists/pixijs-performance/SKILL.md",
+    "guides": 1,
+    "engine": "pixijs"
+  },
+  {
+    "id": "pixijs-application",
+    "name": "pixijs-application",
+    "stage": 4,
+    "category": "Application",
+    "terms": [
+      "application",
+      "app init",
+      "app destroy"
+    ],
+    "bridge": false,
+    "file": "specialists/pixijs-application/SKILL.md",
+    "guides": 1,
+    "engine": "pixijs"
+  },
+  {
+    "id": "pixijs-scene-graphics",
+    "name": "pixijs-scene-graphics",
+    "stage": 5,
+    "category": "Graphics",
+    "terms": [
+      "graphics",
+      "vector shapes",
+      "paths"
+    ],
+    "bridge": false,
+    "file": "specialists/pixijs-scene-graphics/SKILL.md",
+    "guides": 1,
+    "engine": "pixijs"
+  },
+  {
+    "id": "pixijs-core-concepts",
+    "name": "pixijs-core-concepts",
+    "stage": 4,
+    "category": "Renderer options",
+    "terms": [
+      "renderer options",
+      "webgl backend",
+      "webgpu backend"
+    ],
+    "bridge": false,
+    "file": "specialists/pixijs-core-concepts/SKILL.md",
+    "guides": 1,
+    "engine": "pixijs"
+  },
+  {
+    "id": "pixijs-assets",
+    "name": "pixijs-assets",
+    "stage": 4,
+    "category": "Assets",
+    "terms": [
+      "assets",
+      "atlas loading",
+      "bundles"
+    ],
+    "bridge": false,
+    "file": "specialists/pixijs-assets/SKILL.md",
+    "guides": 1,
+    "engine": "pixijs"
+  },
+  {
+    "id": "pixijs-scene-sprite",
+    "name": "pixijs-scene-sprite",
+    "stage": 5,
+    "category": "Sprite",
+    "terms": [
+      "sprite",
+      "sprites",
+      "animatedsprite"
+    ],
+    "bridge": false,
+    "file": "specialists/pixijs-scene-sprite/SKILL.md",
+    "guides": 1,
+    "engine": "pixijs"
+  },
+  {
+    "id": "pixijs-events",
+    "name": "pixijs-events",
+    "stage": 7,
+    "category": "Pointer events",
+    "terms": [
+      "pointer events",
+      "hit area",
+      "pointer",
+      "events"
+    ],
+    "bridge": false,
+    "file": "specialists/pixijs-events/SKILL.md",
+    "guides": 1,
+    "engine": "pixijs"
+  },
+  {
+    "id": "pixijs-scene-container",
+    "name": "pixijs-scene-container",
+    "stage": 4,
+    "category": "Container",
+    "terms": [
+      "container",
+      "containers",
+      "sorting"
+    ],
+    "bridge": false,
+    "file": "specialists/pixijs-scene-container/SKILL.md",
+    "guides": 1,
+    "engine": "pixijs"
+  },
+  {
+    "id": "pixijs-math",
+    "name": "pixijs-math",
+    "stage": 3,
+    "category": "Point",
+    "terms": [
+      "point",
+      "local coordinates",
+      "coordinate conversion"
+    ],
+    "bridge": false,
+    "file": "specialists/pixijs-math/SKILL.md",
+    "guides": 1,
+    "engine": "pixijs"
+  },
+  {
+    "id": "pixijs-scene-core-concepts",
+    "name": "pixijs-scene-core-concepts",
+    "stage": 4,
+    "category": "Render groups",
+    "terms": [
+      "render groups",
+      "scene graph",
+      "masking"
+    ],
+    "bridge": false,
+    "file": "specialists/pixijs-scene-core-concepts/SKILL.md",
+    "guides": 1,
+    "engine": "pixijs"
+  },
+  {
+    "id": "pixijs-scene-text",
+    "name": "pixijs-scene-text",
+    "stage": 7,
+    "category": "Text",
+    "terms": [
+      "text",
+      "bitmaptext",
+      "fonts"
+    ],
+    "bridge": false,
+    "file": "specialists/pixijs-scene-text/SKILL.md",
+    "guides": 1,
+    "engine": "pixijs"
+  },
+  {
+    "id": "pixijs-ticker",
+    "name": "pixijs-ticker",
+    "stage": 3,
+    "category": "Ticker",
+    "terms": [
+      "ticker",
+      "delta time",
+      "game loop"
+    ],
+    "bridge": false,
+    "file": "specialists/pixijs-ticker/SKILL.md",
+    "guides": 1,
+    "engine": "pixijs"
+  },
+  {
+    "id": "pixijs-filters",
+    "name": "pixijs-filters",
+    "stage": 9,
+    "category": "Filter",
+    "terms": [
+      "filter",
+      "filters",
+      "blur"
+    ],
+    "bridge": false,
+    "file": "specialists/pixijs-filters/SKILL.md",
+    "guides": 1,
+    "engine": "pixijs"
+  },
+  {
+    "id": "pixijs-scene-particle-container",
+    "name": "pixijs-scene-particle-container",
+    "stage": 9,
+    "category": "Particles",
+    "terms": [
+      "particles",
+      "particle container"
+    ],
+    "bridge": false,
+    "file": "specialists/pixijs-scene-particle-container/SKILL.md",
+    "guides": 1,
+    "engine": "pixijs"
+  },
+  {
+    "id": "pixijs-custom-rendering",
+    "name": "pixijs-custom-rendering",
+    "stage": 9,
+    "category": "Custom render",
+    "terms": [
+      "custom render",
+      "render pipe",
+      "uniforms"
+    ],
+    "bridge": false,
+    "file": "specialists/pixijs-custom-rendering/SKILL.md",
+    "guides": 1,
+    "engine": "pixijs"
+  },
+  {
+    "id": "pixijs-create",
+    "name": "pixijs-create",
+    "stage": 4,
+    "category": "New project",
+    "terms": [
+      "new project",
+      "scaffold",
+      "starter"
+    ],
+    "bridge": false,
+    "file": "specialists/pixijs-create/SKILL.md",
+    "guides": 1,
+    "engine": "pixijs"
+  },
+  {
+    "id": "pixijs-color",
+    "name": "pixijs-color",
+    "stage": 5,
+    "category": "Color",
+    "terms": [
+      "color",
+      "tint",
+      "colour"
+    ],
+    "bridge": false,
+    "file": "specialists/pixijs-color/SKILL.md",
+    "guides": 1,
+    "engine": "pixijs"
+  },
+  {
+    "id": "pixijs-blend-modes",
+    "name": "pixijs-blend-modes",
+    "stage": 9,
+    "category": "Blend mode",
+    "terms": [
+      "blend mode",
+      "additive",
+      "blending"
+    ],
+    "bridge": false,
+    "file": "specialists/pixijs-blend-modes/SKILL.md",
+    "guides": 1,
+    "engine": "pixijs"
+  },
+  {
+    "id": "pixijs-scene-dom-container",
+    "name": "pixijs-scene-dom-container",
+    "stage": 7,
+    "category": "Dom container",
+    "terms": [
+      "dom container",
+      "dom overlay"
+    ],
+    "bridge": false,
+    "file": "specialists/pixijs-scene-dom-container/SKILL.md",
+    "guides": 1,
+    "engine": "pixijs"
+  },
+  {
+    "id": "pixijs-scene-mesh",
+    "name": "pixijs-scene-mesh",
+    "stage": 9,
+    "category": "Mesh",
+    "terms": [
+      "mesh",
+      "meshplane",
+      "rope"
+    ],
+    "bridge": false,
+    "file": "specialists/pixijs-scene-mesh/SKILL.md",
+    "guides": 1,
+    "engine": "pixijs"
+  },
+  {
+    "id": "pixijs-environments",
+    "name": "pixijs-environments",
+    "stage": 4,
+    "category": "Headless",
+    "terms": [
+      "headless",
+      "worker",
+      "offscreen"
+    ],
+    "bridge": false,
+    "file": "specialists/pixijs-environments/SKILL.md",
+    "guides": 1,
+    "engine": "pixijs"
+  },
+  {
+    "id": "pixijs-scene-gif",
+    "name": "pixijs-scene-gif",
+    "stage": 6,
+    "category": "Gif",
+    "terms": [
+      "gif",
+      "animated gif"
+    ],
+    "bridge": false,
+    "file": "specialists/pixijs-scene-gif/SKILL.md",
+    "guides": 1,
+    "engine": "pixijs"
+  },
+  {
+    "id": "pixijs-accessibility",
+    "name": "pixijs-accessibility",
+    "stage": 7,
+    "category": "Accessibility",
+    "terms": [
+      "accessibility",
+      "keyboard",
+      "screen reader"
+    ],
+    "bridge": false,
+    "file": "specialists/pixijs-accessibility/SKILL.md",
+    "guides": 1,
+    "engine": "pixijs"
+  },
+  {
+    "id": "pixijs-migration-v8",
+    "name": "pixijs-migration-v8",
+    "stage": 4,
+    "category": "Pixi v8",
+    "terms": [
+      "pixi v8",
+      "migrate",
+      "migration",
+      "v8 upgrade"
+    ],
+    "bridge": false,
+    "file": "specialists/pixijs-migration-v8/SKILL.md",
+    "guides": 1,
+    "engine": "pixijs"
+  },
+  {
+    "id": "pixijs-html-source",
+    "name": "pixijs-html-source",
+    "stage": 5,
+    "category": "Html source",
+    "terms": [
+      "html source",
+      "html texture"
+    ],
+    "bridge": false,
+    "file": "specialists/pixijs-html-source/SKILL.md",
+    "guides": 1,
+    "engine": "pixijs"
+  },
+  {
+    "id": "unity-cli",
+    "name": "unity-cli",
+    "stage": 4,
+    "category": "Unity cli",
+    "terms": [
+      "unity cli",
+      "editor automation"
+    ],
+    "bridge": false,
+    "file": "specialists/unity-cli/SKILL.md",
+    "guides": 0,
+    "engine": "unity"
+  },
+  {
+    "id": "unity-package-management",
+    "name": "unity-package-management",
+    "stage": 4,
+    "category": "Package manager",
+    "terms": [
+      "package manager",
+      "upm",
+      "unity packages"
+    ],
+    "bridge": false,
+    "file": "specialists/unity-package-management/SKILL.md",
+    "guides": 0,
+    "engine": "unity"
+  },
+  {
+    "id": "new-unity-project",
+    "name": "new-unity-project",
+    "stage": 4,
+    "category": "New unity project",
+    "terms": [
+      "new unity project",
+      "unity template"
+    ],
+    "bridge": false,
+    "file": "specialists/new-unity-project/SKILL.md",
+    "guides": 0,
+    "engine": "unity"
+  },
+  {
+    "id": "unity-urp-postprocessing",
+    "name": "unity-urp-postprocessing",
+    "stage": 9,
+    "category": "Post processing",
+    "terms": [
+      "post processing",
+      "postprocessing",
+      "volumes"
+    ],
+    "bridge": false,
+    "file": "specialists/unity-urp-postprocessing/SKILL.md",
+    "guides": 0,
+    "engine": "unity"
+  },
+  {
+    "id": "unity-optimize-text-mesh-pro",
+    "name": "unity-optimize-text-mesh-pro",
+    "stage": 7,
+    "category": "Tmp",
+    "terms": [
+      "tmp",
+      "textmeshpro",
+      "text mesh pro"
+    ],
+    "bridge": false,
+    "file": "specialists/unity-optimize-text-mesh-pro/SKILL.md",
+    "guides": 0,
+    "engine": "unity"
+  },
+  {
+    "id": "unity-optimize-audio",
+    "name": "unity-optimize-audio",
+    "stage": 8,
+    "category": "Optimize audio",
+    "terms": [
+      "optimize audio",
+      "audio compression",
+      "voice limits"
+    ],
+    "bridge": false,
+    "file": "specialists/unity-optimize-audio/SKILL.md",
+    "guides": 0,
+    "engine": "unity"
+  },
+  {
+    "id": "unity-build-live-game",
+    "name": "unity-build-live-game",
+    "stage": 4,
+    "category": "Build live game",
+    "terms": [
+      "build live game",
+      "live build"
+    ],
+    "bridge": false,
+    "file": "specialists/unity-build-live-game/SKILL.md",
+    "guides": 0,
+    "engine": "unity"
+  },
+  {
+    "id": "unity-shader-graph-create-custom-node",
+    "name": "unity-shader-graph-create-custom-node",
+    "stage": 9,
+    "category": "Custom function node",
+    "terms": [
+      "custom function node",
+      "custom shader node"
+    ],
+    "bridge": false,
+    "file": "specialists/unity-shader-graph-create-custom-node/SKILL.md",
+    "guides": 0,
+    "engine": "unity"
+  },
+  {
+    "id": "unity-levelplay-unity-integration",
+    "name": "unity-levelplay-unity-integration",
+    "stage": 12,
+    "category": "Levelplay",
+    "terms": [
+      "levelplay",
+      "ad mediation"
+    ],
+    "bridge": false,
+    "file": "specialists/unity-levelplay-unity-integration/SKILL.md",
+    "guides": 0,
+    "engine": "unity"
+  },
+  {
+    "id": "unity-sprite-editor",
+    "name": "unity-sprite-editor",
+    "stage": 5,
+    "category": "Sprite editor",
+    "terms": [
+      "sprite editor",
+      "sprite slicing"
+    ],
+    "bridge": false,
+    "file": "specialists/unity-sprite-editor/SKILL.md",
+    "guides": 0,
+    "engine": "unity"
+  },
+  {
+    "id": "unity-implement-in-app-purchases",
+    "name": "unity-implement-in-app-purchases",
+    "stage": 12,
+    "category": "Unity iap",
+    "terms": [
+      "unity iap",
+      "in app purchase",
+      "purchases"
+    ],
+    "bridge": false,
+    "file": "specialists/unity-implement-in-app-purchases/SKILL.md",
+    "guides": 0,
+    "engine": "unity"
+  },
+  {
+    "id": "unity-validate-urp-render-graph-renderer-feature",
+    "name": "unity-validate-urp-render-graph-renderer-feature",
+    "stage": 9,
+    "category": "Render graph",
+    "terms": [
+      "render graph",
+      "renderer feature"
+    ],
+    "bridge": false,
+    "file": "specialists/unity-validate-urp-render-graph-renderer-feature/SKILL.md",
+    "guides": 0,
+    "engine": "unity"
+  },
+  {
+    "id": "unity-initialize-ai-navigation",
+    "name": "unity-initialize-ai-navigation",
+    "stage": 9,
+    "category": "Ai navigation",
+    "terms": [
+      "ai navigation",
+      "navmesh surface"
+    ],
+    "bridge": false,
+    "file": "specialists/unity-initialize-ai-navigation/SKILL.md",
+    "guides": 0,
+    "engine": "unity"
+  },
+  {
+    "id": "unity-optimize-web",
+    "name": "unity-optimize-web",
+    "stage": 11,
+    "category": "Unity webgl",
+    "terms": [
+      "unity webgl",
+      "web build",
+      "web optimization"
+    ],
+    "bridge": false,
+    "file": "specialists/unity-optimize-web/SKILL.md",
+    "guides": 0,
+    "engine": "unity"
+  },
+  {
+    "id": "unity-ui-ugui",
+    "name": "unity-ui-ugui",
+    "stage": 7,
+    "category": "Ugui",
+    "terms": [
+      "ugui",
+      "canvas scaler",
+      "recttransform"
+    ],
+    "bridge": false,
+    "file": "specialists/unity-ui-ugui/SKILL.md",
+    "guides": 0,
+    "engine": "unity"
+  },
+  {
+    "id": "unity-setup-vivox-voice-chat",
+    "name": "unity-setup-vivox-voice-chat",
+    "stage": 10,
+    "category": "Vivox",
+    "terms": [
+      "vivox",
+      "voice chat"
+    ],
+    "bridge": false,
+    "file": "specialists/unity-setup-vivox-voice-chat/SKILL.md",
+    "guides": 0,
+    "engine": "unity"
+  },
+  {
+    "id": "unity-ui-uitk",
+    "name": "unity-ui-uitk",
+    "stage": 7,
+    "category": "Ui toolkit",
+    "terms": [
+      "ui toolkit",
+      "uitk",
+      "uxml",
+      "uss"
+    ],
+    "bridge": false,
+    "file": "specialists/unity-ui-uitk/SKILL.md",
+    "guides": 0,
+    "engine": "unity"
+  },
+  {
+    "id": "unity-generate-editor-search-query",
+    "name": "unity-generate-editor-search-query",
+    "stage": 4,
+    "category": "Editor search",
+    "terms": [
+      "editor search",
+      "asset search"
+    ],
+    "bridge": false,
+    "file": "specialists/unity-generate-editor-search-query/SKILL.md",
+    "guides": 0,
+    "engine": "unity"
+  },
+  {
+    "id": "unity-manage-sprite-atlas",
+    "name": "unity-manage-sprite-atlas",
+    "stage": 5,
+    "category": "Sprite atlas",
+    "terms": [
+      "sprite atlas",
+      "atlas packing"
+    ],
+    "bridge": false,
+    "file": "specialists/unity-manage-sprite-atlas/SKILL.md",
+    "guides": 0,
+    "engine": "unity"
+  },
+  {
+    "id": "unity-ui",
+    "name": "unity-ui",
+    "stage": 7,
+    "category": "Unity ui",
+    "terms": [
+      "unity ui",
+      "ui architecture"
+    ],
+    "bridge": false,
+    "file": "specialists/unity-ui/SKILL.md",
+    "guides": 0,
+    "engine": "unity"
+  },
+  {
+    "id": "unity-setup-multiplayer-services",
+    "name": "unity-setup-multiplayer-services",
+    "stage": 10,
+    "category": "Multiplayer services",
+    "terms": [
+      "multiplayer services",
+      "unity lobby",
+      "relay"
+    ],
+    "bridge": false,
+    "file": "specialists/unity-setup-multiplayer-services/SKILL.md",
+    "guides": 0,
+    "engine": "unity"
+  },
+  {
+    "id": "unity-sprite-segment-3x3grid",
+    "name": "unity-sprite-segment-3x3grid",
+    "stage": 5,
+    "category": "Nine slice",
+    "terms": [
+      "nine slice",
+      "9 slice",
+      "3x3 grid"
+    ],
+    "bridge": false,
+    "file": "specialists/unity-sprite-segment-3x3grid/SKILL.md",
+    "guides": 0,
+    "engine": "unity"
+  },
+  {
+    "id": "unity-localization",
+    "name": "unity-localization",
+    "stage": 7,
+    "category": "Localization",
+    "terms": [
+      "localization",
+      "localisation",
+      "language switch"
+    ],
+    "bridge": false,
+    "file": "specialists/unity-localization/SKILL.md",
+    "guides": 0,
+    "engine": "unity"
+  },
+  {
+    "id": "unity-ui-imgui",
+    "name": "unity-ui-imgui",
+    "stage": 7,
+    "category": "Imgui",
+    "terms": [
+      "imgui",
+      "ongui"
+    ],
+    "bridge": false,
+    "file": "specialists/unity-ui-imgui/SKILL.md",
+    "guides": 0,
+    "engine": "unity"
+  },
+  {
+    "id": "unity-project-auditor-fixes",
+    "name": "unity-project-auditor-fixes",
+    "stage": 11,
+    "category": "Project auditor",
+    "terms": [
+      "project auditor",
+      "audit fixes"
+    ],
+    "bridge": false,
+    "file": "specialists/unity-project-auditor-fixes/SKILL.md",
+    "guides": 0,
+    "engine": "unity"
+  },
+  {
+    "id": "msw-search",
+    "name": "msw-search",
+    "stage": 4,
+    "category": "Msw search",
+    "terms": [
+      "msw search",
+      "maplestory asset search"
+    ],
+    "bridge": false,
+    "file": "specialists/msw-search/SKILL.md",
+    "guides": 0,
+    "engine": "msw"
+  },
+  {
+    "id": "msw-avatar",
+    "name": "msw-avatar",
+    "stage": 4,
+    "category": "Msw avatar",
+    "terms": [
+      "msw avatar",
+      "maplestory avatar"
+    ],
+    "bridge": false,
+    "file": "specialists/msw-avatar/SKILL.md",
+    "guides": 0,
+    "engine": "msw"
+  },
+  {
+    "id": "msw-combat-system",
+    "name": "msw-combat-system",
+    "stage": 4,
+    "category": "Msw combat",
+    "terms": [
+      "msw combat",
+      "maplestory combat"
+    ],
+    "bridge": false,
+    "file": "specialists/msw-combat-system/SKILL.md",
+    "guides": 0,
+    "engine": "msw"
+  },
+  {
+    "id": "msw-painter",
+    "name": "msw-painter",
+    "stage": 5,
+    "category": "Msw painter",
+    "terms": [
+      "msw painter",
+      "maplestory painter"
+    ],
+    "bridge": false,
+    "file": "specialists/msw-painter/SKILL.md",
+    "guides": 0,
+    "engine": "msw"
+  },
+  {
+    "id": "msw-ui-system",
+    "name": "msw-ui-system",
+    "stage": 7,
+    "category": "Msw ui",
+    "terms": [
+      "msw ui",
+      "maplestory ui"
+    ],
+    "bridge": false,
+    "file": "specialists/msw-ui-system/SKILL.md",
+    "guides": 0,
+    "engine": "msw"
+  },
+  {
+    "id": "msw-packages",
+    "name": "msw-packages",
+    "stage": 4,
+    "category": "Msw packages",
+    "terms": [
+      "msw packages",
+      "maplestory packages"
+    ],
+    "bridge": false,
+    "file": "specialists/msw-packages/SKILL.md",
+    "guides": 0,
+    "engine": "msw"
+  },
+  {
+    "id": "msw-sprite-ruid",
+    "name": "msw-sprite-ruid",
+    "stage": 5,
+    "category": "Ruid",
+    "terms": [
+      "ruid",
+      "msw sprite"
+    ],
+    "bridge": false,
+    "file": "specialists/msw-sprite-ruid/SKILL.md",
+    "guides": 0,
+    "engine": "msw"
+  },
+  {
+    "id": "msw-planning",
+    "name": "msw-planning",
+    "stage": 1,
+    "category": "Msw plan",
+    "terms": [
+      "msw plan",
+      "maplestory worlds design"
+    ],
+    "bridge": false,
+    "file": "specialists/msw-planning/SKILL.md",
+    "guides": 0,
+    "engine": "msw"
+  },
+  {
+    "id": "msw-ui-kit",
+    "name": "msw-ui-kit",
+    "stage": 7,
+    "category": "Msw ui kit",
+    "terms": [
+      "msw ui kit"
+    ],
+    "bridge": false,
+    "file": "specialists/msw-ui-kit/SKILL.md",
+    "guides": 0,
+    "engine": "msw"
+  },
+  {
+    "id": "roblox-analytics",
+    "name": "roblox-analytics",
+    "stage": 12,
+    "category": "Analytics",
+    "terms": [
+      "analytics",
+      "retention",
+      "funnel"
+    ],
+    "bridge": false,
+    "file": "specialists/roblox-analytics/SKILL.md",
+    "guides": 1,
+    "engine": "roblox"
+  },
+  {
+    "id": "roblox-animation-vfx",
+    "name": "roblox-animation-vfx",
+    "stage": 6,
+    "category": "Animation",
+    "terms": [
+      "animation",
+      "vfx",
+      "animation track"
+    ],
+    "bridge": false,
+    "file": "specialists/roblox-animation-vfx/SKILL.md",
+    "guides": 1,
+    "engine": "roblox"
+  },
+  {
+    "id": "roblox-architecture",
+    "name": "roblox-architecture",
+    "stage": 3,
+    "category": "Architecture",
+    "terms": [
+      "architecture",
+      "module scripts"
+    ],
+    "bridge": false,
+    "file": "specialists/roblox-architecture/SKILL.md",
+    "guides": 1,
+    "engine": "roblox"
+  },
+  {
+    "id": "roblox-audio",
+    "name": "roblox-audio",
+    "stage": 8,
+    "category": "Audio",
+    "terms": [
+      "audio",
+      "sound"
+    ],
+    "bridge": false,
+    "file": "specialists/roblox-audio/SKILL.md",
+    "guides": 1,
+    "engine": "roblox"
+  },
+  {
+    "id": "roblox-building",
+    "name": "roblox-building",
+    "stage": 5,
+    "category": "Building",
+    "terms": [
+      "building",
+      "world building",
+      "models"
+    ],
+    "bridge": false,
+    "file": "specialists/roblox-building/SKILL.md",
+    "guides": 1,
+    "engine": "roblox"
+  },
+  {
+    "id": "roblox-camera",
+    "name": "roblox-camera",
+    "stage": 4,
+    "category": "Camera",
+    "terms": [
+      "camera",
+      "first person"
+    ],
+    "bridge": false,
+    "file": "specialists/roblox-camera/SKILL.md",
+    "guides": 1,
+    "engine": "roblox"
+  },
+  {
+    "id": "roblox-cloud",
+    "name": "roblox-cloud",
+    "stage": 10,
+    "category": "Open cloud",
+    "terms": [
+      "open cloud",
+      "cloud"
+    ],
+    "bridge": false,
+    "file": "specialists/roblox-cloud/SKILL.md",
+    "guides": 1,
+    "engine": "roblox"
+  },
+  {
+    "id": "roblox-data",
+    "name": "roblox-data",
+    "stage": 10,
+    "category": "Data store",
+    "terms": [
+      "data store",
+      "datastore",
+      "saving"
+    ],
+    "bridge": false,
+    "file": "specialists/roblox-data/SKILL.md",
+    "guides": 1,
+    "engine": "roblox"
+  },
+  {
+    "id": "roblox-debugging",
+    "name": "roblox-debugging",
+    "stage": 11,
+    "category": "Debug",
+    "terms": [
+      "debug",
+      "output console"
+    ],
+    "bridge": false,
+    "file": "specialists/roblox-debugging/SKILL.md",
+    "guides": 1,
+    "engine": "roblox"
+  },
+  {
+    "id": "roblox-growth",
+    "name": "roblox-growth",
+    "stage": 12,
+    "category": "Onboarding",
+    "terms": [
+      "onboarding",
+      "retention",
+      "discovery"
+    ],
+    "bridge": false,
+    "file": "specialists/roblox-growth/SKILL.md",
+    "guides": 1,
+    "engine": "roblox"
+  },
+  {
+    "id": "roblox-input",
+    "name": "roblox-input",
+    "stage": 4,
+    "category": "Input",
+    "terms": [
+      "input",
+      "controls",
+      "touch"
+    ],
+    "bridge": false,
+    "file": "specialists/roblox-input/SKILL.md",
+    "guides": 1,
+    "engine": "roblox"
+  },
+  {
+    "id": "roblox-monetization",
+    "name": "roblox-monetization",
+    "stage": 12,
+    "category": "Monetization",
+    "terms": [
+      "monetization",
+      "gamepass",
+      "developer products"
+    ],
+    "bridge": false,
+    "file": "specialists/roblox-monetization/SKILL.md",
+    "guides": 1,
+    "engine": "roblox"
+  },
+  {
+    "id": "roblox-networking",
+    "name": "roblox-networking",
+    "stage": 10,
+    "category": "Remotes",
+    "terms": [
+      "remotes",
+      "networking",
+      "remote function"
+    ],
+    "bridge": false,
+    "file": "specialists/roblox-networking/SKILL.md",
+    "guides": 1,
+    "engine": "roblox"
+  },
+  {
+    "id": "roblox-npc-ai",
+    "name": "roblox-npc-ai",
+    "stage": 9,
+    "category": "Npc",
+    "terms": [
+      "npc",
+      "npc ai",
+      "pathfinding"
+    ],
+    "bridge": false,
+    "file": "specialists/roblox-npc-ai/SKILL.md",
+    "guides": 1,
+    "engine": "roblox"
+  },
+  {
+    "id": "roblox-performance",
+    "name": "roblox-performance",
+    "stage": 11,
+    "category": "Performance",
+    "terms": [
+      "performance",
+      "microprofiler"
+    ],
+    "bridge": false,
+    "file": "specialists/roblox-performance/SKILL.md",
+    "guides": 1,
+    "engine": "roblox"
+  },
+  {
+    "id": "roblox-publish-checklist",
+    "name": "roblox-publish-checklist",
+    "stage": 12,
+    "category": "Publish",
+    "terms": [
+      "publish",
+      "release"
+    ],
+    "bridge": false,
+    "file": "specialists/roblox-publish-checklist/SKILL.md",
+    "guides": 1,
+    "engine": "roblox"
+  },
+  {
+    "id": "roblox-security",
+    "name": "roblox-security",
+    "stage": 11,
+    "category": "Security",
+    "terms": [
+      "security",
+      "server validation"
+    ],
+    "bridge": false,
+    "file": "specialists/roblox-security/SKILL.md",
+    "guides": 1,
+    "engine": "roblox"
+  },
+  {
+    "id": "roblox-studio-mcp",
+    "name": "roblox-studio-mcp",
+    "stage": 4,
+    "category": "Studio mcp",
+    "terms": [
+      "studio mcp",
+      "roblox bridge"
+    ],
+    "bridge": true,
+    "file": "specialists/roblox-studio-mcp/SKILL.md",
+    "guides": 1,
+    "engine": "roblox"
+  },
+  {
+    "id": "roblox-text",
+    "name": "roblox-text",
+    "stage": 7,
+    "category": "Text",
+    "terms": [
+      "text",
+      "chat",
+      "textchatservice"
+    ],
+    "bridge": false,
+    "file": "specialists/roblox-text/SKILL.md",
+    "guides": 1,
+    "engine": "roblox"
+  },
+  {
+    "id": "roblox-tooling",
+    "name": "roblox-tooling",
+    "stage": 4,
+    "category": "Tooling",
+    "terms": [
+      "tooling",
+      "luau lint"
+    ],
+    "bridge": false,
+    "file": "specialists/roblox-tooling/SKILL.md",
+    "guides": 1,
+    "engine": "roblox"
+  },
+  {
+    "id": "roblox-studio-production",
+    "name": "roblox-studio-production",
+    "stage": 4,
+    "category": "Roblox production",
+    "terms": [
+      "roblox production",
+      "roblox code review"
+    ],
+    "bridge": false,
+    "file": "specialists/roblox-studio-production/SKILL.md",
+    "guides": 23,
+    "engine": "roblox"
+  },
+  {
+    "id": "blender-motion-state-inspection",
+    "name": "blender-motion-state-inspection",
+    "stage": 6,
+    "category": "Motion state",
+    "terms": [
+      "motion state",
+      "blender animation inspection"
+    ],
+    "bridge": false,
+    "file": "specialists/blender-motion-state-inspection/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "blender-modeling",
+    "name": "blender-modeling",
+    "stage": 5,
+    "category": "Blender modeling",
+    "terms": [
+      "blender modeling",
+      "mesh modeling"
+    ],
+    "bridge": false,
+    "file": "specialists/blender-modeling/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "blender-materials",
+    "name": "blender-materials",
+    "stage": 5,
+    "category": "Blender materials",
+    "terms": [
+      "blender materials",
+      "material nodes"
+    ],
+    "bridge": false,
+    "file": "specialists/blender-materials/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "blender-animation",
+    "name": "blender-animation",
+    "stage": 6,
+    "category": "Blender animation",
+    "terms": [
+      "blender animation",
+      "action editor"
+    ],
+    "bridge": false,
+    "file": "specialists/blender-animation/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "blender-export",
+    "name": "blender-export",
+    "stage": 5,
+    "category": "Blender export",
+    "terms": [
+      "blender export",
+      "export fbx"
+    ],
+    "bridge": false,
+    "file": "specialists/blender-export/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "blender-rendering",
+    "name": "blender-rendering",
+    "stage": 5,
+    "category": "Blender rendering",
+    "terms": [
+      "blender rendering",
+      "render preview"
+    ],
+    "bridge": false,
+    "file": "specialists/blender-rendering/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "blender-uv-texturing",
+    "name": "blender-uv-texturing",
+    "stage": 5,
+    "category": "Uv unwrap",
+    "terms": [
+      "uv unwrap",
+      "blender uv"
+    ],
+    "bridge": false,
+    "file": "specialists/blender-uv-texturing/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "blender-lighting",
+    "name": "blender-lighting",
+    "stage": 5,
+    "category": "Blender lighting",
+    "terms": [
+      "blender lighting",
+      "light rig"
+    ],
+    "bridge": false,
+    "file": "specialists/blender-lighting/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "blender-cameras",
+    "name": "blender-cameras",
+    "stage": 5,
+    "category": "Blender camera",
+    "terms": [
+      "blender camera",
+      "focal length"
+    ],
+    "bridge": false,
+    "file": "specialists/blender-cameras/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "blender-web-pipeline",
+    "name": "blender-web-pipeline",
+    "stage": 5,
+    "category": "Blender to web",
+    "terms": [
+      "blender to web",
+      "blender web",
+      "blender gltf"
+    ],
+    "bridge": false,
+    "file": "specialists/blender-web-pipeline/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "reference-to-3d",
+    "name": "reference-to-3d",
+    "stage": 5,
+    "category": "Reference to 3d",
+    "terms": [
+      "reference to 3d",
+      "model from reference"
+    ],
+    "bridge": false,
+    "file": "specialists/reference-to-3d/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "animation-quality-gate",
+    "name": "animation-quality-gate",
+    "stage": 6,
+    "category": "Animation qa",
+    "terms": [
+      "animation qa",
+      "foot sliding",
+      "animation quality"
+    ],
+    "bridge": false,
+    "file": "specialists/animation-quality-gate/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "blender-game-production",
+    "name": "blender-game-production",
+    "stage": 5,
+    "category": "Blender game assets",
+    "terms": [
+      "blender game assets",
+      "collision proxy",
+      "low poly assets"
+    ],
+    "bridge": false,
+    "file": "specialists/blender-game-production/SKILL.md",
+    "guides": 17,
+    "engine": null
+  },
+  {
+    "id": "aseprite-ai-artist",
+    "name": "aseprite-ai-artist",
+    "stage": 5,
+    "category": "Aseprite",
+    "terms": [
+      "aseprite",
+      "aseprite tileset"
+    ],
+    "bridge": false,
+    "file": "specialists/aseprite-ai-artist/SKILL.md",
+    "guides": 8,
+    "engine": null
+  },
+  {
+    "id": "pixelcore",
+    "name": "pixelcore",
+    "stage": 5,
+    "category": "Pixelcore",
+    "terms": [
+      "pixelcore",
+      "pixel art pipeline"
+    ],
+    "bridge": false,
+    "file": "specialists/pixelcore/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "sprite-gen",
+    "name": "sprite-gen",
+    "stage": 6,
+    "category": "Sprite gen",
+    "terms": [
+      "sprite gen",
+      "animation atlas",
+      "sprite sheet"
+    ],
+    "bridge": false,
+    "file": "specialists/sprite-gen/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "sprite-stacking",
+    "name": "sprite-stacking",
+    "stage": 5,
+    "category": "Sprite stacking",
+    "terms": [
+      "sprite stacking",
+      "stacked sprites"
+    ],
+    "bridge": false,
+    "file": "specialists/sprite-stacking/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "wet-pixels",
+    "name": "wet-pixels",
+    "stage": 5,
+    "category": "Wet pixels",
+    "terms": [
+      "wet pixels",
+      "pixel clusters"
+    ],
+    "bridge": false,
+    "file": "specialists/wet-pixels/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "develop-web-game",
+    "name": "develop-web-game",
+    "stage": 4,
+    "category": "Web game",
+    "terms": [
+      "web game",
+      "browser game",
+      "html5 game",
+      "playwright game"
+    ],
+    "bridge": false,
+    "file": "specialists/develop-web-game/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "game-ui-design",
+    "name": "game-ui-design",
+    "stage": 7,
+    "category": "Ui design",
+    "terms": [
+      "ui design",
+      "game hud",
+      "menu design"
+    ],
+    "bridge": false,
+    "file": "specialists/game-ui-design/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "opengame",
+    "name": "opengame",
+    "stage": 4,
+    "category": "Opengame",
+    "terms": [
+      "opengame",
+      "open game project"
+    ],
+    "bridge": false,
+    "file": "specialists/opengame/SKILL.md",
+    "guides": 2,
+    "engine": null
+  },
+  {
+    "id": "multiplayer-game",
+    "name": "multiplayer-game",
+    "stage": 10,
+    "category": "Rivet",
+    "terms": [
+      "rivet",
+      "actor room",
+      "room authority"
+    ],
+    "bridge": false,
+    "file": "specialists/multiplayer-game/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "particle-system",
+    "name": "particle-system",
+    "stage": 9,
+    "category": "Particle system",
+    "terms": [
+      "particle system",
+      "particles",
+      "particle effects"
+    ],
+    "bridge": false,
+    "file": "specialists/particle-system/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "shader-glsl",
+    "name": "shader-glsl",
+    "stage": 9,
+    "category": "Glsl shader",
+    "terms": [
+      "glsl shader",
+      "fragment shader"
+    ],
+    "bridge": false,
+    "file": "specialists/shader-glsl/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "react-three-fiber",
+    "name": "react-three-fiber",
+    "stage": 4,
+    "category": "React three fiber",
+    "terms": [
+      "react three fiber",
+      "react 3 fiber",
+      "r3f"
+    ],
+    "bridge": false,
+    "file": "specialists/react-three-fiber/SKILL.md",
+    "guides": 1,
+    "engine": "threejs"
+  },
+  {
+    "id": "threejs-webgl",
+    "name": "threejs-webgl",
+    "stage": 4,
+    "category": "Webgl renderer",
+    "terms": [
+      "webgl renderer",
+      "webgl2"
+    ],
+    "bridge": false,
+    "file": "specialists/threejs-webgl/SKILL.md",
+    "guides": 1,
+    "engine": "threejs"
+  },
+  {
+    "id": "threejs-advanced-graphics",
+    "name": "threejs-advanced-graphics",
+    "stage": 9,
+    "category": "Volumetric clouds",
+    "terms": [
+      "volumetric clouds",
+      "ocean",
+      "atmospheric scattering",
+      "temporal stability",
+      "ssao"
+    ],
+    "bridge": false,
+    "file": "specialists/threejs-advanced-graphics/SKILL.md",
+    "guides": 31,
+    "engine": "threejs"
+  },
+  {
+    "id": "threejs-3d-generator",
+    "name": "threejs-3d-generator",
+    "stage": 5,
+    "category": "Procedural mesh",
+    "terms": [
+      "procedural mesh",
+      "3d generator"
+    ],
+    "bridge": false,
+    "file": "specialists/threejs-3d-generator/SKILL.md",
+    "guides": 1,
+    "engine": "threejs"
+  },
+  {
+    "id": "threejs-aaa-vfx-builder",
+    "name": "threejs-aaa-vfx-builder",
+    "stage": 9,
+    "category": "Vfx",
+    "terms": [
+      "vfx",
+      "impact effects"
+    ],
+    "bridge": false,
+    "file": "specialists/threejs-aaa-vfx-builder/SKILL.md",
+    "guides": 1,
+    "engine": "threejs"
+  },
+  {
+    "id": "threejs-audio-generator",
+    "name": "threejs-audio-generator",
+    "stage": 8,
+    "category": "Audio generator",
+    "terms": [
+      "audio generator",
+      "spatial sound"
+    ],
+    "bridge": false,
+    "file": "specialists/threejs-audio-generator/SKILL.md",
+    "guides": 1,
+    "engine": "threejs"
+  },
+  {
+    "id": "threejs-debug-profiler",
+    "name": "threejs-debug-profiler",
+    "stage": 11,
+    "category": "Profile",
+    "terms": [
+      "profile",
+      "memory leak",
+      "renderer info"
+    ],
+    "bridge": false,
+    "file": "specialists/threejs-debug-profiler/SKILL.md",
+    "guides": 1,
+    "engine": "threejs"
+  },
+  {
+    "id": "threejs-game-director",
+    "name": "threejs-game-director",
+    "stage": 1,
+    "category": "Threejs game design",
+    "terms": [
+      "threejs game design",
+      "threejs prototype"
+    ],
+    "bridge": false,
+    "file": "specialists/threejs-game-director/SKILL.md",
+    "guides": 1,
+    "engine": "threejs"
+  },
+  {
+    "id": "threejs-game-ui-designer",
+    "name": "threejs-game-ui-designer",
+    "stage": 7,
+    "category": "Hud",
+    "terms": [
+      "hud",
+      "ui",
+      "menu"
+    ],
+    "bridge": false,
+    "file": "specialists/threejs-game-ui-designer/SKILL.md",
+    "guides": 1,
+    "engine": "threejs"
+  },
+  {
+    "id": "threejs-image-generator",
+    "name": "threejs-image-generator",
+    "stage": 5,
+    "category": "Texture generation",
+    "terms": [
+      "texture generation",
+      "image assets"
+    ],
+    "bridge": false,
+    "file": "specialists/threejs-image-generator/SKILL.md",
+    "guides": 1,
+    "engine": "threejs"
+  },
+  {
+    "id": "threejs-qa-release",
+    "name": "threejs-qa-release",
+    "stage": 11,
+    "category": "Release",
+    "terms": [
+      "release",
+      "qa",
+      "smoke test"
+    ],
+    "bridge": false,
+    "file": "specialists/threejs-qa-release/SKILL.md",
+    "guides": 1,
+    "engine": "threejs"
+  },
+  {
+    "id": "higgsfield-game-generation",
+    "name": "higgsfield-game-generation",
+    "stage": 5,
+    "category": "Higgsfield",
+    "terms": [
+      "higgsfield"
+    ],
+    "bridge": false,
+    "file": "specialists/higgsfield-game-generation/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "layer",
+    "name": "layer",
+    "stage": 5,
+    "category": "Layer ai",
+    "terms": [
+      "layer ai",
+      "layerai"
+    ],
+    "bridge": false,
+    "file": "specialists/layer/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "layer-3d",
+    "name": "layer-3d",
+    "stage": 5,
+    "category": "Layer 3d",
+    "terms": [
+      "layer 3d"
+    ],
+    "bridge": false,
+    "file": "specialists/layer-3d/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "layer-audio",
+    "name": "layer-audio",
+    "stage": 8,
+    "category": "Layer audio",
+    "terms": [
+      "layer audio"
+    ],
+    "bridge": false,
+    "file": "specialists/layer-audio/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "layer-game-assets",
+    "name": "layer-game-assets",
+    "stage": 5,
+    "category": "Layer game assets",
+    "terms": [
+      "layer game assets"
+    ],
+    "bridge": false,
+    "file": "specialists/layer-game-assets/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "layer-pixel-art",
+    "name": "layer-pixel-art",
+    "stage": 5,
+    "category": "Layer pixel art",
+    "terms": [
+      "layer pixel art"
+    ],
+    "bridge": false,
+    "file": "specialists/layer-pixel-art/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "layer-textures",
+    "name": "layer-textures",
+    "stage": 5,
+    "category": "Layer textures",
+    "terms": [
+      "layer textures"
+    ],
+    "bridge": false,
+    "file": "specialists/layer-textures/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "meshy-3d-generation",
+    "name": "meshy-3d-generation",
+    "stage": 5,
+    "category": "Meshy",
+    "terms": [
+      "meshy"
+    ],
+    "bridge": false,
+    "file": "specialists/meshy-3d-generation/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "scenario-engine-workflows",
+    "name": "scenario-engine-workflows",
+    "stage": 5,
+    "category": "Scenario labs",
+    "terms": [
+      "scenario labs",
+      "scenario engine",
+      "scenario assets"
+    ],
+    "bridge": false,
+    "file": "specialists/scenario-engine-workflows/SKILL.md",
+    "guides": 75,
+    "engine": null
+  },
+  {
+    "id": "unity-cli-loop",
+    "name": "unity-cli-loop",
+    "stage": 4,
+    "category": "Uloop",
+    "terms": [
+      "uloop",
+      "unity cli loop",
+      "play mode automation"
+    ],
+    "bridge": false,
+    "file": "specialists/unity-cli-loop/SKILL.md",
+    "guides": 10,
+    "engine": "unity"
+  },
+  {
+    "id": "sculta",
+    "name": "sculta",
+    "stage": 5,
+    "category": "Sculta",
+    "terms": [
+      "sculta"
+    ],
+    "bridge": false,
+    "file": "specialists/sculta/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "ivanmurzak-unity-mcp",
+    "name": "ivanmurzak-unity-mcp",
+    "stage": 4,
+    "category": "Ivanmurzak",
+    "terms": [
+      "ivanmurzak",
+      "ai game dev installer"
+    ],
+    "bridge": true,
+    "file": "specialists/ivanmurzak-unity-mcp/SKILL.md",
+    "guides": 0,
+    "engine": "unity"
+  },
+  {
+    "id": "sculptforge",
+    "name": "sculptforge",
+    "stage": 5,
+    "category": "Sculptforge",
+    "terms": [
+      "sculptforge"
+    ],
+    "bridge": false,
+    "file": "specialists/sculptforge/SKILL.md",
+    "guides": 0,
+    "engine": null
+  },
+  {
+    "id": "music-production",
+    "name": "music-production",
+    "stage": 8,
+    "category": "Original score",
+    "terms": [
+      "original score",
+      "adaptive music",
+      "game soundtrack"
+    ],
+    "bridge": false,
+    "file": "specialists/music-production/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "rigby2d",
+    "name": "rigby2d",
+    "stage": 6,
+    "category": "Rigby2d",
+    "terms": [
+      "rigby2d",
+      "psd rig"
+    ],
+    "bridge": false,
+    "file": "specialists/rigby2d/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "sound-effects",
+    "name": "sound-effects",
+    "stage": 8,
+    "category": "Game sound effects",
+    "terms": [
+      "game sound effects",
+      "foley layers",
+      "sound effect",
+      "sfx design"
+    ],
+    "bridge": false,
+    "file": "specialists/sound-effects/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "ue-mcp",
+    "name": "ue-mcp",
+    "stage": 4,
+    "category": "Ue mcp",
+    "terms": [
+      "ue mcp",
+      "db lyon"
+    ],
+    "bridge": true,
+    "file": "specialists/ue-mcp/SKILL.md",
+    "guides": 6,
+    "engine": "unreal"
+  },
+  {
+    "id": "roqer",
+    "name": "roqer",
+    "stage": 4,
+    "category": "Roqer",
+    "terms": [
+      "roqer"
+    ],
+    "bridge": false,
+    "file": "specialists/roqer/SKILL.md",
+    "guides": 0,
+    "engine": "roblox"
+  },
+  {
+    "id": "baku",
+    "name": "baku",
+    "stage": 5,
+    "category": "Baku",
+    "terms": [
+      "baku",
+      "headless blender"
+    ],
+    "bridge": true,
+    "file": "specialists/baku/SKILL.md",
+    "guides": 0,
+    "engine": null
+  },
+  {
+    "id": "fennara-godot-ai",
+    "name": "fennara-godot-ai",
+    "stage": 4,
+    "category": "Fennara",
+    "terms": [
+      "fennara"
+    ],
+    "bridge": true,
+    "file": "specialists/fennara-godot-ai/SKILL.md",
+    "guides": 0,
+    "engine": "godot"
+  },
+  {
+    "id": "genex-desktop",
+    "name": "genex-desktop",
+    "stage": 4,
+    "category": "Genex",
+    "terms": [
+      "genex"
+    ],
+    "bridge": false,
+    "file": "specialists/genex-desktop/SKILL.md",
+    "guides": 5,
+    "engine": null
+  },
+  {
+    "id": "dsh-blender-plugin",
+    "name": "dsh-blender-plugin",
+    "stage": 5,
+    "category": "Dsh blender",
+    "terms": [
+      "dsh blender"
+    ],
+    "bridge": true,
+    "file": "specialists/dsh-blender-plugin/SKILL.md",
+    "guides": 1,
+    "engine": null
+  },
+  {
+    "id": "unreal-api-mcp",
+    "name": "unreal-api-mcp",
+    "stage": 4,
+    "category": "Unreal api",
+    "terms": [
+      "unreal api",
+      "ue api",
+      "unreal documentation"
+    ],
+    "bridge": true,
+    "file": "specialists/unreal-api-mcp/SKILL.md",
+    "guides": 0,
+    "engine": "unreal"
+  },
+  {
+    "id": "rust-blender-mcp",
+    "name": "rust-blender-mcp",
+    "stage": 5,
+    "category": "Rust blender mcp",
+    "terms": [
+      "rust blender mcp"
+    ],
+    "bridge": true,
+    "file": "specialists/rust-blender-mcp/SKILL.md",
+    "guides": 0,
+    "engine": null
+  },
+  {
+    "id": "hybridindie-godot-mcp",
+    "name": "hybridindie-godot-mcp",
+    "stage": 4,
+    "category": "Hybridindie",
+    "terms": [
+      "hybridindie",
+      "godot playtest and debug"
+    ],
+    "bridge": true,
+    "file": "specialists/hybridindie-godot-mcp/SKILL.md",
+    "guides": 3,
+    "engine": "godot"
+  },
+  {
+    "id": "isuzu-unity-cli",
+    "name": "isuzu-unity-cli",
+    "stage": 4,
+    "category": "Isuzu unity",
+    "terms": [
+      "isuzu unity",
+      "isuzu cli"
+    ],
+    "bridge": false,
+    "file": "specialists/isuzu-unity-cli/SKILL.md",
+    "guides": 1,
+    "engine": "unity"
+  },
+  {
+    "id": "godot-mcp-native",
+    "name": "godot-mcp-native",
+    "stage": 4,
+    "category": "Gdmcp",
+    "terms": [
+      "gdmcp",
+      "godot mcp native"
+    ],
+    "bridge": true,
+    "file": "specialists/godot-mcp-native/SKILL.md",
+    "guides": 1,
+    "engine": "godot"
+  },
+  {
+    "id": "unreal-monolith",
+    "name": "unreal-monolith",
+    "stage": 4,
+    "category": "Monolith unreal",
+    "terms": [
+      "monolith unreal",
+      "ue monolith"
+    ],
+    "bridge": true,
+    "file": "specialists/unreal-monolith/SKILL.md",
+    "guides": 0,
+    "engine": "unreal"
+  },
+  {
+    "id": "scenario-blender-plugin",
+    "name": "scenario-blender-plugin",
+    "stage": 5,
+    "category": "Scenario blender",
+    "terms": [
+      "scenario blender"
+    ],
+    "bridge": true,
+    "file": "specialists/scenario-blender-plugin/SKILL.md",
+    "guides": 0,
+    "engine": null
+  },
+  {
+    "id": "godot-mcp-toolkit",
+    "name": "godot-mcp-toolkit",
+    "stage": 4,
+    "category": "Godot mcp toolkit",
+    "terms": [
+      "godot mcp toolkit",
+      "npgamedev"
+    ],
+    "bridge": true,
+    "file": "specialists/godot-mcp-toolkit/SKILL.md",
+    "guides": 0,
+    "engine": "godot"
+  },
+  {
+    "id": "tsubunova",
+    "name": "tsubunova",
+    "stage": 9,
+    "category": "Tsubunova",
+    "terms": [
+      "tsubunova",
+      "particle flipbook"
+    ],
+    "bridge": false,
+    "file": "specialists/tsubunova/SKILL.md",
+    "guides": 0,
+    "engine": null
+  },
+  {
+    "id": "blenderwright",
+    "name": "blenderwright",
+    "stage": 5,
+    "category": "Blenderwright",
+    "terms": [
+      "blenderwright"
+    ],
+    "bridge": true,
+    "file": "specialists/blenderwright/SKILL.md",
+    "guides": 0,
+    "engine": null
+  },
+  {
+    "id": "threejs-r3f",
+    "name": "threejs-r3f",
+    "stage": 11,
+    "category": "R3f performance",
+    "terms": [
+      "r3f performance",
+      "r3f audit",
+      "genjutsu"
+    ],
+    "bridge": false,
+    "file": "specialists/threejs-r3f/SKILL.md",
+    "guides": 0,
+    "engine": "threejs"
   }
 ]

@@ -66,3 +66,9 @@ S note routing "focus | unity-mcp-ui-layout via native editor | bridge unavailab
 ```
 
 Use the actual task report to distinguish assigned, applied, substituted and blocked work. For example, a menu test can list the selected UI skill, the observed focus sequence, platform and build, capture path, missed controls and next fix. Supplying a guide does not constitute a successful test. Preserve the full evidence files when transferring projects.
+
+## Choosing and resuming work
+
+Run `S next` to inspect the next action. It favors a ready running task, then stale work, then pending work. For equally ready candidates the number of downstream tasks breaks ties. This is a scheduling hint. Check priority, budget and actual changes first. If no task is available, review blocked IDs and the complete flag. Do not reopen a finished gate just to produce work.
+
+Start and brief return at most five procedures at once. Check the reasons and deferred IDs. For example, use `S brief movement 2` to inspect matches six through ten of an existing movement task. The command reads that task’s saved assignment. Turn any distinct outstanding feature into its own task. A reference path points to a document under the skill folder and conveys no permission to run setup steps.
